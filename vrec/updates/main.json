@@ -1,0 +1,14 @@
+{
+  "channel": "stable",
+  "tag": "v8.3",
+  "versionName": "8.3",
+  "versionCode": 101449,
+  "apkName": "VREC-8.3.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.3/VREC-8.3.apk",
+  "apkSize": 12947241,
+  "sha256": "46f7ce84e6f00c247ed09f5778c08e37dd82bd39b0a191e632a916e266bc10ad",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.3",
+  "notes": [
+    "Use main push as the only automatic stable APK trigger (#106)"
+  ]
+}

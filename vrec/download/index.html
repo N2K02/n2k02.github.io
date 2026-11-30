@@ -42,7 +42,6 @@
     footer .wrap { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
     .app-icon { width:32px; height:32px; vertical-align:middle; margin-right:8px; }
   </style>
-  <link rel="stylesheet" href="/assets/css/architecture-downloads.css">
 </head>
 <body>
   <nav class="wrap">
@@ -53,38 +52,17 @@
     <span class="eyebrow">Official Android APK</span>
     <h1>Download VREC<br>for Android.</h1>
     <p class="lead">Install the official signed VREC APK directly from GitHub.</p>
-    <p class="meta" id="vrec-release-status" role="status">Checking published APKs…</p>
-    <p id="vrec-release-fallback" class="meta" hidden><a href="https://github.com/N2K02/VREC/releases">Browse VREC’s official GitHub releases</a></p>
-    <section class="panel" id="unified-download" aria-label="Latest stable download" hidden>
+    <section class="panel" aria-label="Latest stable download">
       <div class="info">
         <div>
           <strong id="version">Latest stable APK</strong>
-          <div class="meta" id="details" role="status" aria-live="polite">Stable release</div>
+          <div class="meta" id="details" role="status" aria-live="polite">Official GitHub release</div>
         </div>
         <span class="meta"><span class="dot" aria-hidden="true"></span>Stable release</span>
       </div>
-      <a id="download" class="button">↓ Download APK</a>
-      <p class="note" id="note">One APK includes ADB and Shizuku. Choose your connection in VREC after installing.</p>
+      <a id="download" class="button" href="https://github.com/N2K02/VREC/releases/latest">Open latest stable release</a>
+      <p class="note" id="note">Official build from main. Experimental builds are excluded.</p>
     </section>
-    <section class="panel" id="legacy-downloads" aria-labelledby="download-heading" hidden>
-      <h2 id="download-heading">Stable downloads</h2>
-      <p class="meta">For an in-place update, choose the build you already installed.</p>
-      <div class="apk-options">
-        <article class="apk-option">
-          <h3>ADB</h3>
-          <p id="adb-description" class="muted">Uses Android’s built-in Wireless debugging. Enable it in Developer options and pair the app.</p>
-          <a id="download-adb" class="button" aria-describedby="adb-description" aria-disabled="true">Download ADB</a>
-        </article>
-        <article class="apk-option">
-          <h3>Shizuku</h3>
-          <p id="shizuku-description" class="muted">Requires a running Shizuku server. Start it first, then grant the app permission.</p>
-          <a id="download-shizuku" class="button" aria-describedby="shizuku-description" aria-disabled="true">Download Shizuku</a>
-        </article>
-      </div>
-      <p id="download-status" class="meta" role="status">Checking published APKs…</p>
-      <a class="meta" href="https://github.com/N2K02/VREC/releases">All GitHub releases</a>
-    </section>
-    <noscript><p class="meta">Enable JavaScript to verify the latest APK, or <a href="https://github.com/N2K02/VREC/releases">browse VREC’s official releases</a>.</p></noscript>
     <section class="steps">
       <h2>How to install</h2>
       <ol>
@@ -96,6 +74,6 @@
     </section>
   </main>
   <footer><div class="wrap"><span>VREC · An independent N2K02 project</span><a href="/vrec/">About VREC</a></div></footer>
-  <script src="/assets/js/vrec-download.js" data-repo="N2K02/VREC"></script>
+  <script src="/assets/js/vrec-download.js?v=2" data-repo="N2K02/VREC"></script>
 </body>
 </html>
