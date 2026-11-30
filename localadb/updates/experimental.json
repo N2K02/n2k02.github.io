@@ -1,14 +1,19 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-35-run-391",
-  "versionName": "experimental-pr-35-run-391",
-  "versionCode": 100391,
-  "apkName": "LocalAdb-3.8-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-35-run-391/LocalAdb-3.8-experimental.1.apk",
-  "apkSize": 40531552,
-  "sha256": "647d12bb7a26b2f379fdd2d541444dcc25513b993cb6d1e678bd8f6fc51b45e2",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-35-run-391",
+  "tag": "experimental-pr-36-run-397",
+  "versionName": "experimental-pr-36-run-397",
+  "versionCode": 100397,
+  "apkName": "LocalAdb-3.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-36-run-397/LocalAdb-3.9-experimental.1.apk",
+  "apkSize": 40547936,
+  "sha256": "ea907de5f1daf5b7342044c720d62ad9d4b7997ad4839487545c44eaee97b135",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-36-run-397",
   "notes": [
-    "Use main push as the only automatic stable APK trigger"
+    "Align regression assertions with explicit startup and ADB status labels",
+    "Close lifecycle races and add regression contracts for reviewed issues",
+    "Serialize APK installs, verify selected versions and bound shell subprocesses",
+    "Harden Shizuku lifecycle, ADB cancellation and recovery preferences",
+    "test(deps): assert latest shared package versions",
+    "chore(deps): align shared theme, updater and Compose SDK compatibility"
   ]
 }

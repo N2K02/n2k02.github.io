@@ -1,23 +1,27 @@
 {
   "channel": "experimental",
-  "tag": "experimental-adb-pr-101-run-1430",
-  "versionName": "experimental-adb-pr-101-run-1430",
-  "versionCode": 101430,
-  "apkName": "VREC-ADB-8.3-experimental.17.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-adb-pr-101-run-1430/VREC-ADB-8.3-experimental.17.apk",
-  "apkSize": 12948509,
-  "sha256": "817a8757353a90d9c010f4c0192025513077c1cee4d6e116b8af66a98859f82a",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-adb-pr-101-run-1430",
+  "tag": "experimental-pr-108-run-1461",
+  "versionName": "8.4-experimental.5",
+  "versionCode": 101461,
+  "apkName": "VREC-8.4-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-108-run-1461/VREC-8.4-experimental.5.apk",
+  "apkSize": 13000713,
+  "sha256": "7a50c62f12131fff49acc25e0803b704ef7fe7226262b119eff29d2980944ae1",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-108-run-1461",
   "notes": [
-    "test(deps): align VREC variant dependency regression guards",
-    "test(deps): align VREC variant dependency regression guards",
+    "Experimental: choose ADB or Shizuku in one VREC APK (#107)",
     "test(deps): align VREC variant dependency regression guards",
     "fix(deps): align shared updater 0.1.39 across VREC variants",
     "fix(deps): update VREC variant dependencies and Android SDK compatibility",
     "fix(deps): update VREC variant dependencies and Android SDK compatibility",
     "fix(deps): update VREC variant dependencies and Android SDK compatibility",
-    "ADB: add \"Survive Wi-Fi loss\" switch next to \"Keep pairing past 7 days\"",
-    "Remove the Logs submenu from Settings",
-    "Adopt JemRec's resilience fixes; drop ineffective cgroup escape"
+    "Shizuku: remove Logs submenu and the 7-day pairing switch",
+    "Shizuku: adopt JemRec's resilience fixes; drop ineffective cgroup escape",
+    "Shizuku: auto-start helper after verified shell, detach helper cgroup",
+    "Update cleanup safety assertion for bounded idempotent retry behavior"
+  ],
+  "backends": [
+    "adb",
+    "shizuku"
   ]
 }

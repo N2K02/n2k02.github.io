@@ -1,23 +1,18 @@
 {
   "channel": "stable",
-  "tag": "adb-v8.7",
-  "versionName": "adb-v8.7",
-  "versionCode": 101432,
-  "apkName": "VREC-ADB-8.7.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/adb-v8.7/VREC-ADB-8.7.apk",
-  "apkSize": 12948505,
-  "sha256": "5c1dd62eabbbe1abf2227ebfb924c164a00d89f81256b269eafe97a6ddb2d08c",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/adb-v8.7",
+  "tag": "v8.5",
+  "versionName": "8.5",
+  "versionCode": 101462,
+  "apkName": "VREC-8.5.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.5/VREC-8.5.apk",
+  "apkSize": 13000709,
+  "sha256": "08e329f794c18b8dba57842657b0177be790f52c898cbc2d953c40c46948984a",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.5",
   "notes": [
-    "fix(deps): update ADB variant build and regression guards (#101)",
-    "ADB: add \"Survive Wi-Fi loss\" switch next to \"Keep pairing past 7 days\"",
-    "Remove the Logs submenu from Settings",
-    "Adopt JemRec's resilience fixes; drop ineffective cgroup escape",
-    "Keep the ADB recording helper alive across adbd restarts",
-    "Update cleanup safety assertion for bounded idempotent retry behavior",
-    "Fix Java shell daemon declaration after idempotent delete comment",
-    "Test idempotent shell cleanup for duplicate requests and lost ACKs",
-    "Make shell recording deletion idempotent after lost cleanup ACK",
-    "Guard durability bounded cleanup retries metadata preservation and long-import efficiency"
+    "Use radio-button connection selection in VREC (#108)"
+  ],
+  "backends": [
+    "adb",
+    "shizuku"
   ]
 }
