@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v3.8",
-  "versionName": "v3.8",
-  "versionCode": 100392,
-  "apkName": "LocalAdb-3.8.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v3.8/LocalAdb-3.8.apk",
+  "tag": "v3.9",
+  "versionName": "v3.9",
+  "versionCode": 100398,
+  "apkName": "LocalAdb-3.9.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v3.9/LocalAdb-3.9.apk",
   "apkSize": 17606398,
-  "sha256": "7752778eac8c5d97b024262bb222946078fc48313882428689033e79d334333c",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v3.8",
+  "sha256": "12613e3f7111fcee6a7af3ac79fd197fbfafea93205244ab6eb6722d72595d6c",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v3.9",
   "notes": [
-    "Use main push as the only automatic stable APK trigger (#35)"
+    "Experimental: distinguish ADB connection and Shizuku server throughout the UI (#36)"
   ]
 }

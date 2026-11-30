@@ -1,15 +1,24 @@
 {
   "channel": "stable",
-  "tag": "v8.5",
-  "versionName": "8.5",
-  "versionCode": 101462,
-  "apkName": "VREC-8.5.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.5/VREC-8.5.apk",
-  "apkSize": 13000709,
-  "sha256": "08e329f794c18b8dba57842657b0177be790f52c898cbc2d953c40c46948984a",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.5",
+  "tag": "v8.6",
+  "versionName": "8.6",
+  "versionCode": 101465,
+  "apkName": "VREC-8.6.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.6/VREC-8.6.apk",
+  "apkSize": 13017097,
+  "sha256": "1b36fb5564190e7fac18a6eca535591137df792b620fbb1044ab10bdc4f3cbbc",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.6",
   "notes": [
-    "Use radio-button connection selection in VREC (#108)"
+    "Add VRec library statistics and Recordings bottom navigation",
+    "Harden device-wide resilience controls and add lifecycle contracts",
+    "Harden device-wide resilience controls and add lifecycle contracts",
+    "Harden device-wide resilience controls and add lifecycle contracts",
+    "Harden device-wide resilience controls and add lifecycle contracts",
+    "Wire LocalAdb resilience into native connection settings and lifecycle",
+    "Wire LocalAdb resilience into native connection settings and lifecycle",
+    "Wire LocalAdb resilience into native connection settings and lifecycle",
+    "Add LocalAdb native ADB resilience parity",
+    "Add LocalAdb native ADB resilience parity"
   ],
   "backends": [
     "adb",
