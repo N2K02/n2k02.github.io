@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v3.9",
-  "versionName": "v3.9",
-  "versionCode": 100398,
-  "apkName": "LocalAdb-3.9.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v3.9/LocalAdb-3.9.apk",
+  "tag": "v4.0",
+  "versionName": "v4.0",
+  "versionCode": 100400,
+  "apkName": "LocalAdb-4.0.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.0/LocalAdb-4.0.apk",
   "apkSize": 17606398,
-  "sha256": "12613e3f7111fcee6a7af3ac79fd197fbfafea93205244ab6eb6722d72595d6c",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v3.9",
+  "sha256": "51e64f21dd1d38dc5aac9c16c3404d0740df22182e9c72820624e9255f8d5691",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.0",
   "notes": [
-    "Experimental: distinguish ADB connection and Shizuku server throughout the UI (#36)"
+    "Show Shizuku approval as a floating dialog (#37)"
   ]
 }

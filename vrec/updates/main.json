@@ -1,24 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v8.6",
-  "versionName": "8.6",
-  "versionCode": 101465,
-  "apkName": "VREC-8.6.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.6/VREC-8.6.apk",
-  "apkSize": 13017097,
-  "sha256": "1b36fb5564190e7fac18a6eca535591137df792b620fbb1044ab10bdc4f3cbbc",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.6",
+  "tag": "v8.7",
+  "versionName": "8.7",
+  "versionCode": 101468,
+  "apkName": "VREC-8.7.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.7/VREC-8.7.apk",
+  "apkSize": 13017093,
+  "sha256": "74135de5b85b1dbcbbffd142193735f8b7f09623c11fa90f289581f67e7abc4d",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.7",
   "notes": [
-    "Add VRec library statistics and Recordings bottom navigation",
-    "Harden device-wide resilience controls and add lifecycle contracts",
-    "Harden device-wide resilience controls and add lifecycle contracts",
-    "Harden device-wide resilience controls and add lifecycle contracts",
-    "Harden device-wide resilience controls and add lifecycle contracts",
-    "Wire LocalAdb resilience into native connection settings and lifecycle",
-    "Wire LocalAdb resilience into native connection settings and lifecycle",
-    "Wire LocalAdb resilience into native connection settings and lifecycle",
-    "Add LocalAdb native ADB resilience parity",
-    "Add LocalAdb native ADB resilience parity"
+    "Experimental: start VREC helper with an existing Shizuku grant (#110)"
   ],
   "backends": [
     "adb",

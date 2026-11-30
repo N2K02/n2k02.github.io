@@ -1,19 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-36-run-397",
-  "versionName": "experimental-pr-36-run-397",
-  "versionCode": 100397,
-  "apkName": "LocalAdb-3.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-36-run-397/LocalAdb-3.9-experimental.1.apk",
+  "tag": "experimental-pr-37-run-399",
+  "versionName": "experimental-pr-37-run-399",
+  "versionCode": 100399,
+  "apkName": "LocalAdb-4.0-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-37-run-399/LocalAdb-4.0-experimental.1.apk",
   "apkSize": 40547936,
-  "sha256": "ea907de5f1daf5b7342044c720d62ad9d4b7997ad4839487545c44eaee97b135",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-36-run-397",
+  "sha256": "d65f2640b3b1e4267167358d0bc0303ae6b8ef15bfe082cbe064e1a6b8d893da",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-37-run-399",
   "notes": [
-    "Align regression assertions with explicit startup and ADB status labels",
-    "Close lifecycle races and add regression contracts for reviewed issues",
-    "Serialize APK installs, verify selected versions and bound shell subprocesses",
-    "Harden Shizuku lifecycle, ADB cancellation and recovery preferences",
-    "test(deps): assert latest shared package versions",
-    "chore(deps): align shared theme, updater and Compose SDK compatibility"
+    "Show Shizuku approval as a floating dialog"
   ]
 }
