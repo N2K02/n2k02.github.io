@@ -152,11 +152,14 @@ class VrecCutoverTest(unittest.TestCase):
                 with patch('sync_legacy_updates.api', side_effect=[latest, releases]):
                     return sync('VREC', '')
             run(stable_old, stable)  # A marked stable that is not Latest cannot cut over.
+            self.assertEqual('v8.3', content_for('main')['tag'])
+            self.assertNotIn('backends', content_for('main'))
             self.assertEqual('adb-v8.7', content_for('stable')['tag'])
             self.assertEqual(101430, content_for('experimental')['versionCode'])
             saved_catalog = catalog.read_bytes()
             self.assertEqual([], run(insufficient))
-            self.assertEqual(['stable', 'experimental'], run(stable))
+            self.assertEqual(['main-download', 'stable', 'experimental'], run(stable))
+            self.assertEqual('v8.9', content_for('main')['tag'])
             self.assertEqual(['adb', 'shizuku'], content_for('stable')['backends'])
             self.assertEqual('8.9', content_for('stable')['versionName'])
             self.assertEqual('experimental-pr-107-run-1455', content_for('experimental')['tag'])
@@ -164,6 +167,8 @@ class VrecCutoverTest(unittest.TestCase):
             # Reverting Latest or losing its API response must not restore legacy feeds.
             self.assertEqual([], run(stable_old))
             self.assertEqual([], run(None))
+            self.assertEqual([], run(shizuku))
+            self.assertEqual('v8.9', content_for('main')['tag'])
             self.assertEqual('v8.9', content_for('stable')['tag'])
 
 if __name__ == '__main__': unittest.main()

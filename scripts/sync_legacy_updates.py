@@ -64,7 +64,7 @@ def select(repo, releases, channel, track=None):
     candidates = [value for item in releases if (value := manifest(repo, item, channel, track))]
     return max(candidates, key=lambda x: x['versionCode'], default=None)
 
-def vrec_unified_manifest(release, channel):
+def vrec_unified_manifest(release, channel, *, require_marker=True):
     """A canonical VREC release is not necessarily the unified app (older stable tags exist)."""
     if (not isinstance(release, dict) or release.get('draft') is not False or
             release.get('prerelease') is not (channel == 'experimental')):
@@ -74,7 +74,8 @@ def vrec_unified_manifest(release, channel):
     if not isinstance(tag, str) or not isinstance(body, str):
         return None
     codes = CODE.findall(body)
-    if body.splitlines().count(VREC_MARKER) != 1 or len(codes) != 1:
+    marked = body.splitlines().count(VREC_MARKER) == 1
+    if (require_marker and not marked) or len(codes) != 1:
         return None
     code = int(codes[0])
     if not 0 < code <= 2100000000:
@@ -109,7 +110,7 @@ def vrec_unified_manifest(release, channel):
                 versionCode=code, apkName=name, apkUrl=url, apkSize=size, sha256=digest,
                 pageUrl=f'https://github.com/N2K02/VREC/releases/tag/{tag}',
                 notes=[line.strip()[2:] for line in body.splitlines() if line.strip().startswith('- ')][:10],
-                backends=VREC_BACKENDS)
+                **({"backends": VREC_BACKENDS} if marked else {}))
 
 
 def sync_vrec_unified(base, latest, releases):
@@ -209,9 +210,12 @@ def sync(repo, token):
         if len(page) == 100:
             raise ValueError('Could not scan all releases')
         if repo == 'VREC':
+            public_apk = vrec_unified_manifest(stable, 'stable', require_marker=False)
+            if update(base / 'main.json', public_apk):
+                changes.append('main-download')
             unified = sync_vrec_unified(base, stable, [stable, *(releases or [])])
             if unified is not None:
-                return unified
+                return changes + unified
         if sync_download_catalog(repo, [stable, *(releases or [])]):
             changes.append('downloads')
     stable_value = select(repo, [stable, *(releases or [])], 'stable') if adb_bridge else manifest(repo, stable, 'stable')
