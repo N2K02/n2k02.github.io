@@ -40,6 +40,8 @@ async function check(response) {
 (async () => {
   const resolver = fs.readFileSync('assets/js/vrec-download.js', 'utf8');
   const stable = JSON.parse(fs.readFileSync('vrec/updates/main.json', 'utf8'));
+  // The unmarked case must not depend on which release Pages just synchronized.
+  delete stable.backends;
   const ids = ['version', 'details', 'download', 'note'];
   const latest = 'https://github.com/N2K02/VREC/releases/latest';
   async function run(manifest, ok = true) {
