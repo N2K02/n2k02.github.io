@@ -101,7 +101,7 @@ async function check(response) {
   assert.equal(landing['download-experimental-shizuku'].href, experimental.apkUrl);
   assert.equal(landing['download-experimental-adb'].attributes['aria-disabled'], 'true');
   const homepage = fs.readFileSync('vrec/index.html', 'utf8');
-  assert.match(homepage, /data-catalog="\/vrec\/download\/apks\.json"/);
+  assert.match(homepage, /src="\/assets\/js\/vrec-download\.js"/);
   for (const id of [...ids, 'download-experimental-adb', 'download-experimental-shizuku']) {
     assert.ok(homepage.includes('id="' + id + '"'), id + ' missing on VREC home');
   }
@@ -109,4 +109,70 @@ async function check(response) {
   assert.equal(offline['download-adb'].href, '');
   assert.match(offline['download-status'].textContent, /could not be loaded/);
   console.log('Architecture downloads passed: stable choices, invalid URLs, and offline behavior.');
+})().catch(error => { console.error(error); process.exitCode = 1; });
+
+(async () => {
+  const resolver = fs.readFileSync('assets/js/vrec-download.js', 'utf8');
+  const stable = {
+    channel: 'stable', tag: 'v8.9', versionName: '8.9', versionCode: 101456,
+    apkName: 'VREC-8.9.apk', apkSize: 1200000, sha256: 'a'.repeat(64),
+    apkUrl: 'https://github.com/N2K02/VREC/releases/download/v8.9/VREC-8.9.apk',
+    backends: ['adb', 'shizuku'],
+  };
+  const legacy = {
+    channel: 'stable', tag: 'adb-v8.7', versionCode: 101432, apkSize: 1200000, sha256: 'b'.repeat(64),
+    apkName: 'VREC-ADB-8.7.apk',
+    apkUrl: 'https://github.com/N2K02/VREC/releases/download/adb-v8.7/VREC-ADB-8.7.apk',
+  };
+  const ids = ['unified-download', 'legacy-downloads', 'vrec-release-status', 'vrec-release-fallback', 'version', 'details', 'download'];
+  async function run(manifest, {ok = true, landing = false} = {}) {
+    const scripts = [];
+    const elements = Object.fromEntries((landing ? ids.slice(0, 4) : ids).map(id => [id, {
+      hidden: id !== 'vrec-release-status', href: '', textContent: '',
+    }]));
+    vm.runInNewContext(resolver, {
+      document: {
+        getElementById: id => elements[id],
+        createElement: () => ({dataset: {}, addEventListener() {}}),
+        body: {appendChild: script => scripts.push(script)},
+      },
+      fetch: async url => {
+        assert.equal(url, '/vrec/updates/stable.json');
+        return {ok, json: async () => manifest};
+      },
+    });
+    await new Promise(resolve => setImmediate(resolve));
+    return {elements, scripts};
+  }
+  const result = await run(stable);
+  assert.equal(result.elements['unified-download'].hidden, false);
+  assert.equal(result.elements['legacy-downloads'].hidden, true);
+  assert.equal(result.elements.download.href, stable.apkUrl);
+  assert.equal(result.scripts.length, 0);
+  const landing = await run(stable, {landing: true});
+  assert.equal(landing.elements['unified-download'].hidden, false);
+  assert.equal(landing.elements['legacy-downloads'].hidden, true);
+  const before = await run(legacy);
+  assert.equal(before.elements['unified-download'].hidden, true);
+  assert.equal(before.elements['legacy-downloads'].hidden, false);
+  assert.equal(before.scripts.length, 1);
+  assert.equal(before.scripts[0].dataset.catalog, '/vrec/download/apks.json');
+  for (const manifest of [
+    null, {...stable, backends: undefined}, {...stable, sha256: null}, {...stable, versionCode: 0},
+    {...stable, apkUrl: stable.apkUrl + '?x=1'}, {...stable, channel: 'experimental'},
+    {...legacy, backends: ['adb', 'shizuku']},
+  ]) {
+    const invalid = await run(manifest);
+    assert.equal(invalid.elements['unified-download'].hidden, true);
+    assert.equal(invalid.elements['legacy-downloads'].hidden, true);
+    assert.equal(invalid.scripts.length, 0);
+  }
+  const offline = await run(null, {ok: false});
+  assert.match(offline.elements['vrec-release-status'].textContent, /Could not verify/);
+  assert.equal(offline.elements['vrec-release-fallback'].hidden, false);
+  const html = fs.readFileSync('vrec/download/index.html', 'utf8');
+  assert.equal((html.match(/id="download"/g) || []).length, 1);
+  assert.match(html, /id="legacy-downloads"[^>]* hidden/);
+  assert.match(html, /id="unified-download"[^>]* hidden/);
+  console.log('VREC cutover passed: one verified stable APK, safe legacy fallback, and invalid data rejection.');
 })().catch(error => { console.error(error); process.exitCode = 1; });
