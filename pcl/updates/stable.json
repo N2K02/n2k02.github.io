@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.9",
-  "versionName": "v7.9",
-  "versionCode": 100634,
-  "apkName": "PCL-7.9.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/v7.9/PCL-7.9.apk",
+  "tag": "v8.0",
+  "versionName": "v8.0",
+  "versionCode": 100636,
+  "apkName": "PCL-8.0.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/v8.0/PCL-8.0.apk",
   "apkSize": 1571345,
-  "sha256": "723e8ef1dee0af6fa31bc979be108bb8c1232ae1ea7b278e6c544b92eb3c47d8",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/v7.9",
+  "sha256": "60d1b244d5a53161d1c54d55c8e6e2bff56098011597a0e746dd8afe9980d0f9",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/v8.0",
   "notes": [
-    "ci: expire temporary shared-library verification APKs after seven days (#88)"
+    "Use main push as the only automatic stable APK trigger (#89)"
   ]
 }

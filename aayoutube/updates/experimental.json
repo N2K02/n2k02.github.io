@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-1125",
-  "versionName": "experimental-pr-58-run-1125",
-  "versionCode": 101125,
-  "apkName": "AAYoutube-9.5-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-58-run-1125/AAYoutube-9.5-experimental.1.apk",
+  "tag": "experimental-pr-58-run-1126",
+  "versionName": "experimental-pr-58-run-1126",
+  "versionCode": 101126,
+  "apkName": "AAYoutube-9.5-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-58-run-1126/AAYoutube-9.5-experimental.2.apk",
   "apkSize": 27008302,
-  "sha256": "f245d8af6fba60d48b520c7993881592bc6a8b7f298ae20519fbd56e11c99c29",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-58-run-1125",
+  "sha256": "3918e5116f680cde977b3573d0ce4a700865730ad8ec84ecdf700793a44cbeb5",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-58-run-1126",
   "notes": [
+    "Use main push as the only automatic stable APK trigger",
     "Fix Android Auto cold-start updater crash and guard optional updater UI",
     "test: match hold/recovery contracts to quality-reload deferral and typed recovery runnables",
     "Fix recursive type inference in playback recovery callbacks",
@@ -17,7 +18,6 @@
     "Fail fast on rejected SABR sessions and suppress repeated native attempts",
     "Verify actual web playback independently of ownership marker",
     "Protect SABR session data and cancel stale transport requests",
-    "Harden playback ownership and repair regression contracts",
-    "Add opt-in on-device SABR session bootstrap and direct audio fallback"
+    "Harden playback ownership and repair regression contracts"
   ]
 }

@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.7",
-  "versionName": "v7.7",
-  "versionCode": 100421,
-  "apkName": "MRadio-7.7.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v7.7/MRadio-7.7.apk",
+  "tag": "v7.8",
+  "versionName": "v7.8",
+  "versionCode": 100423,
+  "apkName": "MRadio-7.8.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v7.8/MRadio-7.8.apk",
   "apkSize": 2765882,
-  "sha256": "11f9fb7bd085800a1fa0522c7cf9746ba9c800f2446bfa27542766bfc85ed52d",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v7.7",
+  "sha256": "9999a87dc93f775d01e171cb2c080cf2aeb56f09f35e77ec462328ba7f94c179",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v7.8",
   "notes": [
-    "ci: daily APK, artifact, run, tag and cache retention (#52)"
+    "Use main push as the only automatic stable APK trigger (#53)"
   ]
 }

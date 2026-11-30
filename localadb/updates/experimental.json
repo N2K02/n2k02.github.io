@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-34-run-388",
-  "versionName": "experimental-pr-34-run-388",
-  "versionCode": 100388,
-  "apkName": "LocalAdb-3.7-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-34-run-388/LocalAdb-3.7-experimental.1.apk",
+  "tag": "experimental-pr-35-run-391",
+  "versionName": "experimental-pr-35-run-391",
+  "versionCode": 100391,
+  "apkName": "LocalAdb-3.8-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-35-run-391/LocalAdb-3.8-experimental.1.apk",
   "apkSize": 40531552,
-  "sha256": "8965052ab966028d36b2cf306d7b8ab6900d61544cffc38023dc9db5da9df2f4",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-34-run-388",
+  "sha256": "647d12bb7a26b2f379fdd2d541444dcc25513b993cb6d1e678bd8f6fc51b45e2",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-35-run-391",
   "notes": [
-    "ci: daily APK, artifact, run, tag and cache retention"
+    "Use main push as the only automatic stable APK trigger"
   ]
 }

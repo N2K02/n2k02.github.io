@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-22-run-137",
-  "versionName": "experimental-pr-22-run-137",
-  "versionCode": 100137,
-  "apkName": "ChargeWatt-2.8-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-22-run-137/ChargeWatt-2.8-experimental.1.apk",
+  "tag": "experimental-pr-23-run-140",
+  "versionName": "experimental-pr-23-run-140",
+  "versionCode": 100140,
+  "apkName": "ChargeWatt-2.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-23-run-140/ChargeWatt-2.9-experimental.1.apk",
   "apkSize": 1365485,
-  "sha256": "0824be425f693c1a400d70da9c141e74ddf477a8207331e58a3a1da72ce6af1d",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-22-run-137",
+  "sha256": "43b81cae398b07885b6f3245f550943ab79b1d93df37a49458b3df0cf58ae89a",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-23-run-140",
   "notes": [
-    "Merge 3a0b148fd46ac88ff60cc10dee31e02fcadad20c into bc039900c12fef467e6b3ad2e25c9454876cd5a6",
-    "ci: expire transient verification artifacts after seven days"
+    "Merge cefdae257ffc1c0ba969223bd9f0f4c4f2613358 into b8fae4b61234e994221d4bc7aa3cedd77a61c4ec",
+    "Use main push as the only automatic stable APK trigger"
   ]
 }

@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-250",
-  "versionName": "experimental-pr-74-run-250",
-  "versionCode": 100250,
-  "apkName": "PBar-7.9-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-74-run-250/PBar-7.9-experimental.2.apk",
+  "tag": "experimental-pr-75-run-253",
+  "versionName": "experimental-pr-75-run-253",
+  "versionCode": 100253,
+  "apkName": "PBar-8.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-75-run-253/PBar-8.1-experimental.1.apk",
   "apkSize": 20635364,
-  "sha256": "adc74802f5b0138e337aa8962ba3f46256cc969e487c92c1c4950946d879de6f",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-74-run-250",
+  "sha256": "f3906b4231ba2f89c3d69237dfef5ab880aa9be3011d247b7319717d81a8cbaa",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-75-run-253",
   "notes": [
-    "ci: expire temporary shared-library verification APKs after seven days",
-    "ci: daily APK, artifact, run, tag and cache retention (#73)"
+    "Use main push as the only automatic stable APK trigger"
   ]
 }

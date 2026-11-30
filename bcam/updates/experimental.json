@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-48-run-246",
-  "versionName": "experimental-pr-48-run-246",
-  "versionCode": 100246,
-  "apkName": "BCam-6.6-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-48-run-246/BCam-6.6-experimental.1.apk",
+  "tag": "experimental-pr-49-run-249",
+  "versionName": "experimental-pr-49-run-249",
+  "versionCode": 100249,
+  "apkName": "BCam-6.7-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-49-run-249/BCam-6.7-experimental.1.apk",
   "apkSize": 20328271,
-  "sha256": "a1d0628ba300a57e08cfa942a30983cc5bf6f7ed545729cd9cde7a08904ff083",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-48-run-246",
+  "sha256": "b00404d12f1dffdd326af4c27993f20b3d03747993eb515ea30a09f92005b7ad",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-49-run-249",
   "notes": [
-    "Fix BCam session auto-stop and save recordings at the limit"
+    "Use main push as the only automatic stable APK trigger"
   ]
 }

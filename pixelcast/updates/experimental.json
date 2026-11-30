@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-44-run-194",
-  "versionName": "experimental-pr-44-run-194",
-  "versionCode": 100194,
-  "apkName": "PixelCast-6.2-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-44-run-194/PixelCast-6.2-experimental.1.apk",
+  "tag": "experimental-pr-45-run-197",
+  "versionName": "experimental-pr-45-run-197",
+  "versionCode": 100197,
+  "apkName": "PixelCast-6.3-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-45-run-197/PixelCast-6.3-experimental.1.apk",
   "apkSize": 20344787,
-  "sha256": "4fc8ca725e3e7cba7b69eae9795db77e0361cbccdb5d4719d1e171fa34c3b997",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-44-run-194",
+  "sha256": "a8ede799aec5e8b32da105d5c71df18adb7aa8c1e04fdd57958ae43d5a179899",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-45-run-197",
   "notes": [
-    "ci: expire temporary shared-library verification APKs after seven days"
+    "Use main push as the only automatic stable APK trigger"
   ]
 }

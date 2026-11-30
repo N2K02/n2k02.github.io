@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v3.7",
-  "versionName": "v3.7",
-  "versionCode": 100390,
-  "apkName": "LocalAdb-3.7.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v3.7/LocalAdb-3.7.apk",
+  "tag": "v3.8",
+  "versionName": "v3.8",
+  "versionCode": 100392,
+  "apkName": "LocalAdb-3.8.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v3.8/LocalAdb-3.8.apk",
   "apkSize": 17606398,
-  "sha256": "f608521fbb377ac465593e0b032a1f9f649a206a2dc03206606eeb77c1a50328",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v3.7",
+  "sha256": "7752778eac8c5d97b024262bb222946078fc48313882428689033e79d334333c",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v3.8",
   "notes": [
-    "ci: daily APK, artifact, run, tag and cache retention (#34)"
+    "Use main push as the only automatic stable APK trigger (#35)"
   ]
 }

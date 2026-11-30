@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-52-run-419",
-  "versionName": "experimental-pr-52-run-419",
-  "versionCode": 100419,
-  "apkName": "MRadio-7.7-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-52-run-419/MRadio-7.7-experimental.1.apk",
+  "tag": "experimental-pr-53-run-422",
+  "versionName": "experimental-pr-53-run-422",
+  "versionCode": 100422,
+  "apkName": "MRadio-7.8-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-53-run-422/MRadio-7.8-experimental.1.apk",
   "apkSize": 25073435,
-  "sha256": "4960e0261fc9877f95b31ca878e34b3040bde9033943c098196536ed992a9c34",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-52-run-419",
+  "sha256": "e138006ecbe9474027e4b7092447258b10f21d158f38e8113f90d643d689386c",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-53-run-422",
   "notes": [
-    "ci: daily APK, artifact, run, tag and cache retention"
+    "Use main push as the only automatic stable APK trigger"
   ]
 }

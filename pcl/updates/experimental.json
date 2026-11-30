@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-88-run-632",
-  "versionName": "experimental-pr-88-run-632",
-  "versionCode": 100632,
-  "apkName": "PCL-7.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-88-run-632/PCL-7.9-experimental.1.apk",
+  "tag": "experimental-pr-89-run-635",
+  "versionName": "experimental-pr-89-run-635",
+  "versionCode": 100635,
+  "apkName": "PCL-8.0-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-89-run-635/PCL-8.0-experimental.1.apk",
   "apkSize": 20409073,
-  "sha256": "25acb91782414f97be762bea744690eba17316b15e7100e4aadaae8edebb7afb",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-88-run-632",
+  "sha256": "2f717e1a4b45f2f79a61899e773a372c34982de7361e5b6dd56f74718fda6631",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-89-run-635",
   "notes": [
-    "ci: expire temporary shared-library verification APKs after seven days"
+    "Use main push as the only automatic stable APK trigger"
   ]
 }

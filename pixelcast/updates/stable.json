@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v6.2",
-  "versionName": "v6.2",
-  "versionCode": 100196,
-  "apkName": "PixelCast-6.2.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.2/PixelCast-6.2.apk",
+  "tag": "v6.3",
+  "versionName": "v6.3",
+  "versionCode": 100198,
+  "apkName": "PixelCast-6.3.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.3/PixelCast-6.3.apk",
   "apkSize": 1302711,
-  "sha256": "c0b7afd49d00a66a72a45661e527a6b3a9f8575854af1f834d7719b7264975b0",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.2",
+  "sha256": "6ab333744e42f3bc8dac58d2c7aa41696f856a4e4c286aa5b0d0dc23007e2470",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.3",
   "notes": [
-    "ci: expire temporary shared-library verification APKs after seven days (#44)"
+    "Use main push as the only automatic stable APK trigger (#45)"
   ]
 }

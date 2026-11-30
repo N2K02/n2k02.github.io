@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-33-run-154",
-  "versionName": "experimental-pr-33-run-154",
-  "versionCode": 100154,
-  "apkName": "MovieTogether-4.0-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-33-run-154/MovieTogether-4.0-experimental.1.apk",
+  "tag": "experimental-pr-34-run-157",
+  "versionName": "experimental-pr-34-run-157",
+  "versionCode": 100157,
+  "apkName": "MovieTogether-4.0-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-34-run-157/MovieTogether-4.0-experimental.2.apk",
   "apkSize": 26933372,
-  "sha256": "4c241fb2bcf1aa2b978e33421e22a87edca93706b6aa4cd29532931cb628bc9f",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-33-run-154",
+  "sha256": "11dca5ab64e58bd5d39bb6b9ff1a2f044426dc6eb8961a10bec5067845c516c9",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-34-run-157",
   "notes": [
-    "ci: daily APK, artifact, run, tag and cache retention",
+    "Use main push as the only automatic stable APK trigger",
+    "ci: daily APK, artifact, run, tag and cache retention (#33)",
     "chore(deps): upgrade N2K02 theme and updater packages (#32)",
     "build(deps): bump the all-dependencies group with 4 updates (#31)",
     "CI: standardized stable and experimental APK release names (#30)",
@@ -17,7 +18,6 @@
     "Merge experimental updates and public release updater",
     "build(deps): bump the all-dependencies group with 3 updates (#27)",
     "Resolve releases from app repository, not website tags (#26)",
-    "Experimental: shared Material 3 Expressive updater 0.1.32 (#25)",
-    "Experimental: update shared updater to 0.1.30 (#24)"
+    "Experimental: shared Material 3 Expressive updater 0.1.32 (#25)"
   ]
 }

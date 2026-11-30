@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v2.8",
-  "versionName": "v2.8",
-  "versionCode": 100138,
-  "apkName": "ChargeWatt-2.8.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/v2.8/ChargeWatt-2.8.apk",
+  "tag": "v2.9",
+  "versionName": "v2.9",
+  "versionCode": 100141,
+  "apkName": "ChargeWatt-2.9.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/v2.9/ChargeWatt-2.9.apk",
   "apkSize": 1365485,
-  "sha256": "f8b8df2927c7af82e9b2b652367c422c423475ab360bb8ed9ae1dc8f0c7db5f4",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/v2.8",
+  "sha256": "a97b9176d97eb68a6839f3398f9621d619fe311fab680f48536e48665b6a6123",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/v2.9",
   "notes": [
-    "ci: expire transient verification artifacts after seven days (#22)"
+    "Use main push as the only automatic stable APK trigger (#23)"
   ]
 }
