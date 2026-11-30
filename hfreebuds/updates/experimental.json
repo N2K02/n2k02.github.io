@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-44-run-232",
-  "versionName": "experimental-pr-44-run-232",
-  "versionCode": 100232,
-  "apkName": "HFreebuds-7.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-44-run-232/HFreebuds-7.1-experimental.1.apk",
-  "apkSize": 20536734,
-  "sha256": "7dd2ef7181b21d668badf84bf9385bc865a38f44ade8fedd5397c9ef9a8ca71c",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-44-run-232",
+  "tag": "experimental-pr-47-run-238",
+  "versionName": "experimental-pr-47-run-238",
+  "versionCode": 100238,
+  "apkName": "HFreebuds-7.2-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-47-run-238/HFreebuds-7.2-experimental.1.apk",
+  "apkSize": 20553118,
+  "sha256": "eb39cb745bfb7d9eaa2064d907bd82b43ad8f8f1aee5020d6c492d48f73d79f2",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-47-run-238",
   "notes": [
-    "ci: expire temporary shared-library verification APKs after seven days"
+    "Pin voice-language writes to their original earbud connection",
+    "FreeBuds Pro 4 profile and opt-in English voice prompts (#46)"
   ]
 }
