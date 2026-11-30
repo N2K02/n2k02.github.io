@@ -16,6 +16,10 @@ APPS = ('AAYoutube','BCam','ChargeWatt','HFreebuds','LocalAdb','MRadio',
         'PixelCast','SEQ','SpeedTester','VREC')
 CODE = re.compile(r'^\s*Version code:\s*(\d+)\s*$', re.I | re.M)
 EXPERIMENTAL = re.compile(r'^experimental-pr-\d+-run-(\d+)$', re.I)
+VREC_MARKER = 'VREC backends: ADB + Shizuku'
+VREC_BACKENDS = ['adb', 'shizuku']
+VREC_STABLE_TAG = re.compile(r'v([0-9]+\.[0-9]+)')
+VREC_EXPERIMENTAL_TAG = re.compile(r'experimental-pr-\d+-run-\d+')
 
 def manifest(repo, release, channel, track=None):
     if not isinstance(release, dict) or release.get('draft') or bool(release.get('prerelease')) != (channel == 'experimental'):
@@ -59,6 +63,80 @@ def manifest(repo, release, channel, track=None):
 def select(repo, releases, channel, track=None):
     candidates = [value for item in releases if (value := manifest(repo, item, channel, track))]
     return max(candidates, key=lambda x: x['versionCode'], default=None)
+
+def vrec_unified_manifest(release, channel):
+    """A canonical VREC release is not necessarily the unified app (older stable tags exist)."""
+    if (not isinstance(release, dict) or release.get('draft') is not False or
+            release.get('prerelease') is not (channel == 'experimental')):
+        return None
+    tag = release.get('tag_name')
+    body = release.get('body')
+    if not isinstance(tag, str) or not isinstance(body, str):
+        return None
+    codes = CODE.findall(body)
+    if body.splitlines().count(VREC_MARKER) != 1 or len(codes) != 1:
+        return None
+    code = int(codes[0])
+    if not 0 < code <= 2100000000:
+        return None
+    if channel == 'stable':
+        match = VREC_STABLE_TAG.fullmatch(tag)
+        if not match:
+            return None
+        expected_name = re.escape(f'VREC-{match[1]}.apk')
+    else:
+        if not VREC_EXPERIMENTAL_TAG.fullmatch(tag):
+            return None
+        expected_name = r'VREC-\d+\.\d+-experimental\.\d+\.apk'
+    prefix = 'https://github.com/N2K02/VREC/releases/download/'
+    assets = []
+    for asset in release.get('assets') or []:
+        if not isinstance(asset, dict):
+            continue
+        name = asset.get('name')
+        url = asset.get('browser_download_url')
+        digest = asset.get('digest')
+        size = asset.get('size')
+        if (isinstance(name, str) and re.fullmatch(expected_name, name) and
+                url == f'{prefix}{tag}/{name}' and asset.get('state') == 'uploaded' and
+                isinstance(digest, str) and re.fullmatch(r'sha256:[0-9a-fA-F]{64}', digest) and
+                type(size) is int and size > 0):
+            assets.append((name, url, digest[7:].lower(), size))
+    if len(assets) != 1:
+        return None
+    name, url, digest, size = assets[0]
+    return dict(channel=channel, tag=tag, versionName=name.removeprefix('VREC-').removesuffix('.apk'),
+                versionCode=code, apkName=name, apkUrl=url, apkSize=size, sha256=digest,
+                pageUrl=f'https://github.com/N2K02/VREC/releases/tag/{tag}',
+                notes=[line.strip()[2:] for line in body.splitlines() if line.strip().startswith('- ')][:10],
+                backends=VREC_BACKENDS)
+
+
+def sync_vrec_unified(base, latest, releases):
+    """Switch only after a marked stable Latest, never on a prerelease alone."""
+    stable_path = base / 'stable.json'
+    try:
+        previous = json.loads(stable_path.read_text())
+    except FileNotFoundError:
+        previous = {}
+    stable = vrec_unified_manifest(latest, 'stable')
+    cut_over = previous.get('backends') == VREC_BACKENDS
+    # A release that Android will not treat as newer cannot begin migration.
+    legacy_versions = [previous.get('versionCode', 0)]
+    if not cut_over:
+        for track in ('adb', 'shizuku'):
+            variant = select('VREC', releases, 'stable', track)
+            if variant is not None:
+                legacy_versions.append(variant['versionCode'])
+        floor = max((code for code in legacy_versions if type(code) is int), default=0)
+        if stable is None or stable['versionCode'] <= floor:
+            return None
+    candidates = [value for release in releases
+                  if (value := vrec_unified_manifest(release, 'experimental'))]
+    experimental = max(candidates, key=lambda value: value['versionCode'], default=None)
+    return [channel for channel, value in [('stable', stable), ('experimental', experimental)]
+            if update(base / (channel + '.json'), value)]
+
 
 def update(path, value, adb_bridge=False):
     if value is None:
@@ -130,6 +208,10 @@ def sync(repo, token):
             releases.extend(page)
         if len(page) == 100:
             raise ValueError('Could not scan all releases')
+        if repo == 'VREC':
+            unified = sync_vrec_unified(base, stable, [stable, *(releases or [])])
+            if unified is not None:
+                return unified
         if sync_download_catalog(repo, [stable, *(releases or [])]):
             changes.append('downloads')
     stable_value = select(repo, [stable, *(releases or [])], 'stable') if adb_bridge else manifest(repo, stable, 'stable')

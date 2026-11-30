@@ -3,7 +3,9 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-from sync_legacy_updates import manifest, select, sync_download_catalog, update
+from sync_legacy_updates import (
+    VREC_MARKER, manifest, select, sync, sync_download_catalog, update, vrec_unified_manifest,
+)
 
 class LegacyBridgeTest(unittest.TestCase):
     def release(self, tag, code=None, pre=False):
@@ -92,5 +94,76 @@ class LegacyBridgeTest(unittest.TestCase):
             self.assertIsNone(json.loads(path.read_text())['stable']['adb'])
             self.assertFalse(sync_download_catalog('SEQ', [stable_shizuku]))
         self.assertEqual('adb-v0.9', select('SEQ', [stable_shizuku, stable_adb], 'stable')['tag'])
+
+
+class VrecCutoverTest(unittest.TestCase):
+    def release(self, tag, name, code, experimental=False, marked=False):
+        return {
+            'draft': False,
+            'prerelease': experimental,
+            'tag_name': tag,
+            'body': f'Version code: {code}\n' + (f'{VREC_MARKER}\n' if marked else ''),
+            'assets': [{
+                'name': name, 'state': 'uploaded',
+                'browser_download_url': f'https://github.com/N2K02/VREC/releases/download/{tag}/{name}',
+                'digest': 'sha256:' + 'a' * 64, 'size': 12,
+            }],
+        }
+
+    def test_unified_selector_requires_unique_code_marker_and_exact_uploaded_asset(self):
+        def stable():
+            return self.release('v8.9', 'VREC-8.9.apk', 101456, marked=True)
+        self.assertEqual('VREC-8.9.apk', vrec_unified_manifest(stable(), 'stable')['apkName'])
+        for mutate in (
+            lambda r: r.update(body='Version code: 101456'),
+            lambda r: r.update(body=r['body'] + 'Version code: 101457\n'),
+            lambda r: r.update(body=r['body'] + VREC_MARKER + '\n'),
+            lambda r: r.update(draft=True),
+            lambda r: r.update(prerelease=True),
+            lambda r: r.update(tag_name='adb-v8.9'),
+            lambda r: r['assets'][0].update(state='new'),
+            lambda r: r['assets'][0].update(name='VREC-ADB-8.9.apk'),
+            lambda r: r['assets'][0].update(digest=None),
+            lambda r: r['assets'][0].update(browser_download_url='https://other.example/VREC-8.9.apk'),
+            lambda r: r['assets'].append(dict(r['assets'][0])),
+        ):
+            release = stable()
+            mutate(release)
+            self.assertIsNone(vrec_unified_manifest(release, 'stable'))
+        self.assertIsNone(vrec_unified_manifest(stable(), 'experimental'))
+
+    def test_cutover_preserves_legacy_until_marked_stable_latest_clears_both_variant_codes(self):
+        adb = self.release('adb-v8.7', 'VREC-ADB-8.7.apk', 101432)
+        shizuku = self.release('shizuku-v8.8', 'VREC-SHIZUKU-8.8.apk', 101434)
+        legacy_exp = self.release('experimental-adb-pr-1-run-430', 'VREC-ADB-8.3-experimental.1.apk', 101430, True)
+        stable_old = self.release('v8.3', 'VREC-8.3.apk', 101449)
+        canonical_exp = self.release('experimental-pr-107-run-1455', 'VREC-8.4-experimental.3.apk', 101455, True, True)
+        insufficient = self.release('v8.4', 'VREC-8.4.apk', 101434, marked=True)
+        stable = self.release('v8.9', 'VREC-8.9.apk', 101456, marked=True)
+        with tempfile.TemporaryDirectory() as d, patch('sync_legacy_updates.ROOT', Path(d)):
+            root = Path(d) / 'vrec'
+            catalog = root / 'download' / 'apks.json'
+            catalog.parent.mkdir(parents=True)
+            updates = root / 'updates'
+            def content_for(channel):
+                return json.loads((updates / (channel + '.json')).read_text())
+            def run(latest, *additional):
+                releases = [canonical_exp, legacy_exp, shizuku, adb, *additional]
+                with patch('sync_legacy_updates.api', side_effect=[latest, releases]):
+                    return sync('VREC', '')
+            run(stable_old, stable)  # A marked stable that is not Latest cannot cut over.
+            self.assertEqual('adb-v8.7', content_for('stable')['tag'])
+            self.assertEqual(101430, content_for('experimental')['versionCode'])
+            saved_catalog = catalog.read_bytes()
+            self.assertEqual([], run(insufficient))
+            self.assertEqual(['stable', 'experimental'], run(stable))
+            self.assertEqual(['adb', 'shizuku'], content_for('stable')['backends'])
+            self.assertEqual('8.9', content_for('stable')['versionName'])
+            self.assertEqual('experimental-pr-107-run-1455', content_for('experimental')['tag'])
+            self.assertEqual(saved_catalog, catalog.read_bytes())
+            # Reverting Latest or losing its API response must not restore legacy feeds.
+            self.assertEqual([], run(stable_old))
+            self.assertEqual([], run(None))
+            self.assertEqual('v8.9', content_for('stable')['tag'])
 
 if __name__ == '__main__': unittest.main()
