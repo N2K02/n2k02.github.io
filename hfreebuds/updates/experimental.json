@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-47-run-239",
-  "versionName": "experimental-pr-47-run-239",
-  "versionCode": 100239,
-  "apkName": "HFreebuds-7.2-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-47-run-239/HFreebuds-7.2-experimental.2.apk",
+  "tag": "experimental-pr-47-run-240",
+  "versionName": "experimental-pr-47-run-240",
+  "versionCode": 100240,
+  "apkName": "HFreebuds-7.2-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-47-run-240/HFreebuds-7.2-experimental.3.apk",
   "apkSize": 20569502,
-  "sha256": "56eaddc0f26d62a8928efaf39d220098d6f5f9579f86f47bb2b8f66454c4980f",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-47-run-239",
+  "sha256": "2300d4c2ce70816c02e5b22dfbf3e48e2647e3aad6575271e12690652246fbf1",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-47-run-240",
   "notes": [
+    "Cover connection replacement, Pro 4 reports, audio route policy and battery tile",
     "Isolate earbud sessions, make Find Device route-safe, and restore stable publishing",
     "Pin voice-language writes to their original earbud connection",
     "FreeBuds Pro 4 profile and opt-in English voice prompts (#46)"
