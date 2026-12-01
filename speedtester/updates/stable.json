@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v10.3",
-  "versionName": "v10.3",
-  "versionCode": 100419,
-  "apkName": "SpeedTester-10.3.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.3/SpeedTester-10.3.apk",
+  "tag": "v10.4",
+  "versionName": "v10.4",
+  "versionCode": 100429,
+  "apkName": "SpeedTester-10.4.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.4/SpeedTester-10.4.apk",
   "apkSize": 2949110,
-  "sha256": "046f9b2c2e30d085309b5b13250080b554e469841c4ac8a67f5e62e142f1b74f",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.3",
+  "sha256": "243955dcf589b6cfcd5afe6671c2c9200c00e70baaac7121736f6e532609f41c",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.4",
   "notes": [
-    "CI: limit temporary artifact retention (#57)"
+    "Experimental: improve SpeedTester measurement accuracy and adaptive transfers (#58)"
   ]
 }

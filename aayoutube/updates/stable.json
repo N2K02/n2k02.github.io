@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v9.4",
-  "versionName": "v9.4",
-  "versionCode": 101124,
-  "apkName": "AAYoutube-9.4.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.4/AAYoutube-9.4.apk",
-  "apkSize": 16636857,
-  "sha256": "6c42508880eba54c982874aa5385dbb8fa1b803e087e33c60008e7c07e8bfaa5",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.4",
+  "tag": "v9.5",
+  "versionName": "v9.5",
+  "versionCode": 101127,
+  "apkName": "AAYoutube-9.5.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.5/AAYoutube-9.5.apk",
+  "apkSize": 18897692,
+  "sha256": "98da3d5b60abbc5ec7133e4b78e1cce7a0020b912c45a9f4fba5ffe9f55e0a38",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.5",
   "notes": [
-    "ci: expire temporary shared-library verification APKs after seven days (#60)"
+    "Experimental: native audio engine (Media3), off by default (#58)"
   ]
 }
