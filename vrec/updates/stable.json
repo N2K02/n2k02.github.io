@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v8.7",
-  "versionName": "8.7",
-  "versionCode": 101468,
-  "apkName": "VREC-8.7.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.7/VREC-8.7.apk",
-  "apkSize": 13017093,
-  "sha256": "74135de5b85b1dbcbbffd142193735f8b7f09623c11fa90f289581f67e7abc4d",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.7",
+  "tag": "v8.8",
+  "versionName": "8.8",
+  "versionCode": 101476,
+  "apkName": "VREC-8.8.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.8/VREC-8.8.apk",
+  "apkSize": 13018309,
+  "sha256": "c8e2a583d49d2ae8ac81e81e9d0d02d59ce9da00c41d53df5a109c55cce3e064",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.8",
   "notes": [
-    "Experimental: start VREC helper with an existing Shizuku grant (#110)"
+    "Make VREC switching, recording imports, and playback safer (#113)"
   ],
   "backends": [
     "adb",

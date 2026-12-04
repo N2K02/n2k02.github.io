@@ -1,16 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-110-run-1467",
-  "versionName": "8.7-experimental.1",
-  "versionCode": 101467,
-  "apkName": "VREC-8.7-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-110-run-1467/VREC-8.7-experimental.1.apk",
-  "apkSize": 13017097,
-  "sha256": "1620447b9c50b581e95f489d31e942bb0d64a5c9b218c254d54fa209090bd6b9",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-110-run-1467",
+  "tag": "experimental-pr-113-run-1475",
+  "versionName": "8.8-experimental.1",
+  "versionCode": 101475,
+  "apkName": "VREC-8.8-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-113-run-1475/VREC-8.8-experimental.1.apk",
+  "apkSize": 13018309,
+  "sha256": "5aeb9009b00288fbd69506a246e36821902e108089212c3cd2a6f367175fb435",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-113-run-1475",
   "notes": [
-    "Handle Shizuku server restart and safe Quit during startup",
-    "Start idle VREC helper with existing Shizuku authorization"
+    "Protect VREC recording imports and private playback; add regression tests",
+    "Protect VREC recording imports and private playback; add regression tests",
+    "Switch recorder connections safely without leaving VREC"
   ],
   "backends": [
     "adb",
