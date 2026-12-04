@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v8.8",
-  "versionName": "8.8",
-  "versionCode": 101476,
-  "apkName": "VREC-8.8.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.8/VREC-8.8.apk",
+  "tag": "v8.9",
+  "versionName": "8.9",
+  "versionCode": 101479,
+  "apkName": "VREC-8.9.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.9/VREC-8.9.apk",
   "apkSize": 13018309,
-  "sha256": "c8e2a583d49d2ae8ac81e81e9d0d02d59ce9da00c41d53df5a109c55cce3e064",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.8",
+  "sha256": "62fd29ba1ebcac2a45fd5a252b25a9f3371579606f55e4a03694d82784d3f5f9",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.9",
   "notes": [
-    "Make VREC switching, recording imports, and playback safer (#113)"
+    "Do not save confirmed unanswered outgoing WhatsApp calls (#114)"
   ],
   "backends": [
     "adb",
