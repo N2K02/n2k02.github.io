@@ -1,17 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-113-run-1475",
-  "versionName": "8.8-experimental.1",
-  "versionCode": 101475,
-  "apkName": "VREC-8.8-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-113-run-1475/VREC-8.8-experimental.1.apk",
+  "tag": "experimental-pr-114-run-1478",
+  "versionName": "8.9-experimental.1",
+  "versionCode": 101478,
+  "apkName": "VREC-8.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-114-run-1478/VREC-8.9-experimental.1.apk",
   "apkSize": 13018309,
-  "sha256": "5aeb9009b00288fbd69506a246e36821902e108089212c3cd2a6f367175fb435",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-113-run-1475",
+  "sha256": "6d5732657f6143330a8ddb012583ee7210e6b4aa9ebbe7d1564de020222885cf",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-114-run-1478",
   "notes": [
-    "Protect VREC recording imports and private playback; add regression tests",
-    "Protect VREC recording imports and private playback; add regression tests",
-    "Switch recorder connections safely without leaving VREC"
+    "Use VREC logging for skipped WhatsApp recordings",
+    "Skip saving confirmed unanswered outgoing WhatsApp calls"
   ],
   "backends": [
     "adb",
