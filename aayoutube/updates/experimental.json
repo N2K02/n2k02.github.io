@@ -1,23 +1,21 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-1126",
-  "versionName": "experimental-pr-58-run-1126",
-  "versionCode": 101126,
-  "apkName": "AAYoutube-9.5-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-58-run-1126/AAYoutube-9.5-experimental.2.apk",
+  "tag": "experimental-pr-61-run-1131",
+  "versionName": "experimental-pr-61-run-1131",
+  "versionCode": 101131,
+  "apkName": "AAYoutube-9.6-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-61-run-1131/AAYoutube-9.6-experimental.1.apk",
   "apkSize": 27008302,
-  "sha256": "3918e5116f680cde977b3573d0ce4a700865730ad8ec84ecdf700793a44cbeb5",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-58-run-1126",
+  "sha256": "ec458c46da2cac24d0b29b5c267f84640555c9c11a0c214e36ba95c1696e1ff7",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-61-run-1131",
   "notes": [
-    "Use main push as the only automatic stable APK trigger",
-    "Fix Android Auto cold-start updater crash and guard optional updater UI",
-    "test: match hold/recovery contracts to quality-reload deferral and typed recovery runnables",
-    "Fix recursive type inference in playback recovery callbacks",
-    "Validate frame-drop telemetry before throttling and ignore hidden rendering skips",
-    "Defer residual-audio focus judgement during background quality reloads",
-    "Fail fast on rejected SABR sessions and suppress repeated native attempts",
-    "Verify actual web playback independently of ownership marker",
-    "Protect SABR session data and cancel stale transport requests",
-    "Harden playback ownership and repair regression contracts"
+    "Align playback contracts with verified handoff behavior",
+    "Preserve playback when returning from background audio",
+    "Fix fullscreen settings, remembered speed, and background resume",
+    "Test native audio settings and legacy resolver cleanup",
+    "Retire external audio resolver: NATIVE_AUDIO.md",
+    "Retire external audio resolver: NativePlayback.kt",
+    "Retire external audio resolver: Features.kt",
+    "Retire external audio resolver: Screens.kt"
   ]
 }
