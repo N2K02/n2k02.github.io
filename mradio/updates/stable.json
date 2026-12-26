@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.9",
-  "versionName": "v7.9",
-  "versionCode": 100428,
-  "apkName": "MRadio-7.9.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v7.9/MRadio-7.9.apk",
-  "apkSize": 2765882,
-  "sha256": "b78a83daf92bcff0125f171a56b8cb59a2a5c7c034b6d351d7b5731444bdebf0",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v7.9",
+  "tag": "v8.0",
+  "versionName": "v8.0",
+  "versionCode": 100431,
+  "apkName": "MRadio-8.0.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v8.0/MRadio-8.0.apk",
+  "apkSize": 2823282,
+  "sha256": "bad6ac2f569a4b25275edbbb186b9927c2b71217284ee62190f6b725e6be25d1",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v8.0",
   "notes": [
-    "Keep live radio playing, make the alarm reliable and learn listening habits on the phone (#55)"
+    "Make sure the radio alarm always makes a sound (#56)"
   ]
 }

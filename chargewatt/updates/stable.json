@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v2.9",
-  "versionName": "v2.9",
-  "versionCode": 100141,
-  "apkName": "ChargeWatt-2.9.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/v2.9/ChargeWatt-2.9.apk",
+  "tag": "v3.0",
+  "versionName": "v3.0",
+  "versionCode": 100154,
+  "apkName": "ChargeWatt-3.0.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/v3.0/ChargeWatt-3.0.apk",
   "apkSize": 1365485,
-  "sha256": "a97b9176d97eb68a6839f3398f9621d619fe311fab680f48536e48665b6a6123",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/v2.9",
+  "sha256": "04dc11acdccb318af6b47dc88c658bd30dadc1075dca0f277bf36b8268e9aa48",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/v3.0",
   "notes": [
-    "Use main push as the only automatic stable APK trigger (#23)"
+    "Pause sampling with the screen off, learn usual charging speed, add the widget from the app (#25)"
   ]
 }

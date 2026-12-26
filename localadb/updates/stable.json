@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v4.0",
-  "versionName": "v4.0",
-  "versionCode": 100400,
-  "apkName": "LocalAdb-4.0.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.0/LocalAdb-4.0.apk",
-  "apkSize": 17606398,
-  "sha256": "51e64f21dd1d38dc5aac9c16c3404d0740df22182e9c72820624e9255f8d5691",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.0",
+  "tag": "v4.1",
+  "versionName": "v4.1",
+  "versionCode": 100411,
+  "apkName": "LocalAdb-4.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.1/LocalAdb-4.1.apk",
+  "apkSize": 17622782,
+  "sha256": "4a67186f3a31a930bf586a03a73528d6171e660f7963e6586aa68ef2e152e544",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.1",
   "notes": [
-    "Show Shizuku approval as a floating dialog (#37)"
+    "Start Shizuku from automation with ADB down, add smart command help, fix the console (#39)"
   ]
 }
