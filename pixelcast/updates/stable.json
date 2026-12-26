@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v6.3",
-  "versionName": "v6.3",
-  "versionCode": 100198,
-  "apkName": "PixelCast-6.3.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.3/PixelCast-6.3.apk",
-  "apkSize": 1302711,
-  "sha256": "6ab333744e42f3bc8dac58d2c7aa41696f856a4e4c286aa5b0d0dc23007e2470",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.3",
+  "tag": "v6.4",
+  "versionName": "v6.4",
+  "versionCode": 100209,
+  "apkName": "PixelCast-6.4.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.4/PixelCast-6.4.apk",
+  "apkSize": 31236758,
+  "sha256": "ddba5cbf2c7771b91521f66a0582d5bc16b063bc38aeaf28af382463b9431a45",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.4",
   "notes": [
-    "Use main push as the only automatic stable APK trigger (#45)"
+    "Casting works on Android 17, plus queue, resume and subtitles made on the phone (#47)"
   ]
 }

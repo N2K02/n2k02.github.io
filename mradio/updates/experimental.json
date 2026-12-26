@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-55-run-427",
-  "versionName": "experimental-pr-55-run-427",
-  "versionCode": 100427,
-  "apkName": "MRadio-7.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-55-run-427/MRadio-7.9-experimental.1.apk",
-  "apkSize": 25057051,
-  "sha256": "55e84ee27cd6018a9518b8506230789c677a82871083e69018511a78cf90c4a3",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-55-run-427",
+  "tag": "experimental-pr-56-run-430",
+  "versionName": "experimental-pr-56-run-430",
+  "versionCode": 100430,
+  "apkName": "MRadio-8.0-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-56-run-430/MRadio-8.0-experimental.2.apk",
+  "apkSize": 25118559,
+  "sha256": "6fb5c5dcada1782f6f87eda74e1370bfb7469e68495e7dd517aca85e097dcde5",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-56-run-430",
   "notes": [
-    "Keep live radio playing, make the alarm reliable and learn listening habits on the phone",
-    "Keep workflow-only PRs from publishing experimental releases",
-    "Separate Dependabot validation from APK signing"
+    "Answer the emulator launcher's own dialog in the release test",
+    "Always have an alarm sound to play",
+    "Test the alarm without a connection on the release build"
   ]
 }

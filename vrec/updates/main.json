@@ -1,15 +1,22 @@
 {
   "channel": "stable",
-  "tag": "v8.9",
-  "versionName": "8.9",
-  "versionCode": 101479,
-  "apkName": "VREC-8.9.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v8.9/VREC-8.9.apk",
-  "apkSize": 13018309,
-  "sha256": "62fd29ba1ebcac2a45fd5a252b25a9f3371579606f55e4a03694d82784d3f5f9",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v8.9",
+  "tag": "v9.0",
+  "versionName": "9.0",
+  "versionCode": 101485,
+  "apkName": "VREC-9.0.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.0/VREC-9.0.apk",
+  "apkSize": 21548702,
+  "sha256": "75a6a50ab94aff4bbd0631b87b4d58d00dc8e38f00b508a9692ea871e2a4f8d7",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.0",
   "notes": [
-    "Do not save confirmed unanswered outgoing WhatsApp calls (#114)"
+    "Keep the search hint on one line",
+    "Scroll the emulator check by the size of its screen",
+    "Keep screenshots of the emulator check and stop it tripping over its own pipes",
+    "Let Quit end transcript work, and start the helper the way a phone does in the check",
+    "Record a call VREC lost track of, and write down calls on the phone",
+    "Guard Android 27–29 APIs and retain Android 8.0 alternatives",
+    "Gate Telecom observer to Android 12 and surface lint errors",
+    "Separate dependency PR validation from APK publishing"
   ],
   "backends": [
     "adb",

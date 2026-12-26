@@ -1,21 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-25-run-149",
-  "versionName": "experimental-pr-25-run-149",
-  "versionCode": 100149,
-  "apkName": "ChargeWatt-3.0-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-25-run-149/ChargeWatt-3.0-experimental.2.apk",
+  "tag": "experimental-pr-25-run-153",
+  "versionName": "experimental-pr-25-run-153",
+  "versionCode": 100153,
+  "apkName": "ChargeWatt-3.0-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-25-run-153/ChargeWatt-3.0-experimental.3.apk",
   "apkSize": 1365485,
-  "sha256": "b5834ff604f494e1477fab1f4006bda84d3e595fb3b93f0a1dc4ef378092b2c5",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-25-run-149",
+  "sha256": "144b4769bd154b5d9b407b650a833b9ed5ce3a433c832508b7000a128f3dbddd",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-25-run-153",
   "notes": [
-    "Merge df59b9caf09491da938e9dc0c4f8c3d354f6395e into dcb63111ecd48906693d783ded8e3445b1515ca0",
+    "Merge a6a81bf0fb3257de383f6c5f2bc47e5c7a08f395 into dcb63111ecd48906693d783ded8e3445b1515ca0",
+    "Let the emulator's own launcher recover during the page walk",
+    "Take the widget offer away as soon as the widget is placed",
+    "Wait for a steady page before placing the widget in the emulator test",
+    "Offer to place the widget from the app and test the real widget on the emulator",
     "Use a phone-sized screen and size-independent scrolling in the emulator check",
     "Scroll to entries further down the page in the emulator check",
     "Walk to Battery details through Settings in the emulator check",
     "Start the minified release on an emulator and walk through its pages in CI",
-    "Learn usual charging speed on the phone, adapt the refresh rate, predict time left",
-    "Pause widget sampling while the screen is off, add time to full, fix Settings pages",
-    "Validate dependency updates without release signing"
+    "Learn usual charging speed on the phone, adapt the refresh rate, predict time left"
   ]
 }
