@@ -1,15 +1,20 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-25-run-144",
-  "versionName": "experimental-pr-25-run-144",
-  "versionCode": 100144,
-  "apkName": "ChargeWatt-3.0-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-25-run-144/ChargeWatt-3.0-experimental.1.apk",
+  "tag": "experimental-pr-25-run-149",
+  "versionName": "experimental-pr-25-run-149",
+  "versionCode": 100149,
+  "apkName": "ChargeWatt-3.0-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-25-run-149/ChargeWatt-3.0-experimental.2.apk",
   "apkSize": 1365485,
-  "sha256": "bf104fa92104d059dd6e800eaac4728bc5d4cdc1935979af0eecf67e2817c5be",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-25-run-144",
+  "sha256": "b5834ff604f494e1477fab1f4006bda84d3e595fb3b93f0a1dc4ef378092b2c5",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-25-run-149",
   "notes": [
-    "Merge 649759ee7f036f5d4e827a151583bc0161aa4cf2 into dcb63111ecd48906693d783ded8e3445b1515ca0",
+    "Merge df59b9caf09491da938e9dc0c4f8c3d354f6395e into dcb63111ecd48906693d783ded8e3445b1515ca0",
+    "Use a phone-sized screen and size-independent scrolling in the emulator check",
+    "Scroll to entries further down the page in the emulator check",
+    "Walk to Battery details through Settings in the emulator check",
+    "Start the minified release on an emulator and walk through its pages in CI",
+    "Learn usual charging speed on the phone, adapt the refresh rate, predict time left",
     "Pause widget sampling while the screen is off, add time to full, fix Settings pages",
     "Validate dependency updates without release signing"
   ]

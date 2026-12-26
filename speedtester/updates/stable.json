@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v10.4",
-  "versionName": "v10.4",
-  "versionCode": 100429,
-  "apkName": "SpeedTester-10.4.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.4/SpeedTester-10.4.apk",
-  "apkSize": 2949110,
-  "sha256": "243955dcf589b6cfcd5afe6671c2c9200c00e70baaac7121736f6e532609f41c",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.4",
+  "tag": "v10.5",
+  "versionName": "v10.5",
+  "versionCode": 100434,
+  "apkName": "SpeedTester-10.5.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.5/SpeedTester-10.5.apk",
+  "apkSize": 2965494,
+  "sha256": "87d8e04aa39a3e8b726466931241f8349544fdf589beae1060d29d789937511a",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.5",
   "notes": [
-    "Experimental: improve SpeedTester measurement accuracy and adaptive transfers (#58)"
+    "Start and Stop always in reach, results explained, asks before using mobile data (#60)"
   ]
 }

@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-89-run-635",
-  "versionName": "experimental-pr-89-run-635",
-  "versionCode": 100635,
-  "apkName": "PCL-8.0-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-89-run-635/PCL-8.0-experimental.1.apk",
-  "apkSize": 20409073,
-  "sha256": "2f717e1a4b45f2f79a61899e773a372c34982de7361e5b6dd56f74718fda6631",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-89-run-635",
+  "tag": "experimental-pr-91-run-640",
+  "versionName": "experimental-pr-91-run-640",
+  "versionCode": 100640,
+  "apkName": "PCL-8.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-91-run-640/PCL-8.1-experimental.1.apk",
+  "apkSize": 20729765,
+  "sha256": "fc7fa53234cb4ba812e3a3ad11c0957637d044ba9dd1b959ed24eac49d3b6f1d",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-91-run-640",
   "notes": [
-    "Use main push as the only automatic stable APK trigger"
+    "Rank unreturned missed calls first and keep the one-tap answer guard",
+    "Dial service numbers, reconnect at once and suggest who to call",
+    "Validate dependency updates without release signing"
   ]
 }

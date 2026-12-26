@@ -1,14 +1,16 @@
 {
   "channel": "stable",
-  "tag": "v8.0",
-  "versionName": "v8.0",
-  "versionCode": 100636,
-  "apkName": "PCL-8.0.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/v8.0/PCL-8.0.apk",
-  "apkSize": 1571345,
-  "sha256": "60d1b244d5a53161d1c54d55c8e6e2bff56098011597a0e746dd8afe9980d0f9",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/v8.0",
+  "tag": "v8.1",
+  "versionName": "v8.1",
+  "versionCode": 100641,
+  "apkName": "PCL-8.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/v8.1/PCL-8.1.apk",
+  "apkSize": 1580837,
+  "sha256": "33b252af2aae1c1fa4eba22e353495c98e03e8e2c8084ad052ccc7a93695bb98",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/v8.1",
   "notes": [
-    "Use main push as the only automatic stable APK trigger (#89)"
+    "Rank unreturned missed calls first and keep the one-tap answer guard",
+    "Dial service numbers, reconnect at once and suggest who to call",
+    "Validate dependency updates without release signing"
   ]
 }

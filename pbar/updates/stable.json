@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v8.1",
-  "versionName": "v8.1",
-  "versionCode": 100254,
-  "apkName": "PBar-8.1.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.1/PBar-8.1.apk",
-  "apkSize": 1543972,
-  "sha256": "b46f3c91a7292ae6a1c73e6ee644b73565346c264dfd0d825ce5973e7d6c523a",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.1",
+  "tag": "v8.2",
+  "versionName": "v8.2",
+  "versionCode": 100263,
+  "apkName": "PBar-8.2.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.2/PBar-8.2.apk",
+  "apkSize": 1560356,
+  "sha256": "e88cf81d6f20ecc8783ac354b7f22d9a707ba3b873cc94b6a0b3172e125f1589",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.2",
   "notes": [
-    "Use main push as the only automatic stable APK trigger (#75)"
+    "Stop stuck and flickering bars, find apps automatically and show the time left (#77)"
   ]
 }

@@ -1,14 +1,18 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-49-run-249",
-  "versionName": "experimental-pr-49-run-249",
-  "versionCode": 100249,
-  "apkName": "BCam-6.7-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-49-run-249/BCam-6.7-experimental.1.apk",
-  "apkSize": 20328271,
-  "sha256": "b00404d12f1dffdd326af4c27993f20b3d03747993eb515ea30a09f92005b7ad",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-49-run-249",
+  "tag": "experimental-pr-51-run-256",
+  "versionName": "experimental-pr-51-run-256",
+  "versionCode": 100256,
+  "apkName": "BCam-6.8-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-51-run-256/BCam-6.8-experimental.1.apk",
+  "apkSize": 28360901,
+  "sha256": "f35d00a03214e5003b07b0cd78e75c7bc9a99bffa3533acabc47d809e0e08878",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-51-run-256",
   "notes": [
-    "Use main push as the only automatic stable APK trigger"
+    "Note what is in each video and ease off before the phone gives up",
+    "Give BCam's video provider its own name and use current build tools",
+    "Add Home, quick tile and safer recording",
+    "Keep workflow-only PRs from publishing experimental releases",
+    "Separate Dependabot validation from APK signing"
   ]
 }

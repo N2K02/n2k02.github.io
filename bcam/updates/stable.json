@@ -1,14 +1,18 @@
 {
   "channel": "stable",
-  "tag": "v6.7",
-  "versionName": "v6.7",
-  "versionCode": 100250,
-  "apkName": "BCam-6.7.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v6.7/BCam-6.7.apk",
-  "apkSize": 1224719,
-  "sha256": "6735de06515b13b42d4d0483560548860ae56b4e62965c2f82a8b5692d505814",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v6.7",
+  "tag": "v6.8",
+  "versionName": "v6.8",
+  "versionCode": 100257,
+  "apkName": "BCam-6.8.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v6.8/BCam-6.8.apk",
+  "apkSize": 9093435,
+  "sha256": "06f05e8744d670de139717052a1681ba250bae461e7ebb01591c2dde0928a7bf",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v6.8",
   "notes": [
-    "Use main push as the only automatic stable APK trigger (#49)"
+    "Note what is in each video and ease off before the phone gives up",
+    "Give BCam's video provider its own name and use current build tools",
+    "Add Home, quick tile and safer recording",
+    "Keep workflow-only PRs from publishing experimental releases",
+    "Separate Dependabot validation from APK signing"
   ]
 }

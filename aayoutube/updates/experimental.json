@@ -1,22 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-61-run-1132",
-  "versionName": "experimental-pr-61-run-1132",
-  "versionCode": 101132,
-  "apkName": "AAYoutube-9.6-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-61-run-1132/AAYoutube-9.6-experimental.2.apk",
+  "tag": "experimental-pr-62-run-1135",
+  "versionName": "experimental-pr-62-run-1135",
+  "versionCode": 101135,
+  "apkName": "AAYoutube-9.7-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-62-run-1135/AAYoutube-9.7-experimental.2.apk",
   "apkSize": 27008302,
-  "sha256": "b2342ce4cab7a25d6848f83ac1e6f972cc508de0babab4d00b15226a0ada20de",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-61-run-1132",
+  "sha256": "7f29187711aa17b1463c4515a629b5de26db21d041c4b2a270e22c568e1a1ea2",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-62-run-1135",
   "notes": [
+    "Emulator check: press the Settings button while it is shown",
+    "Emulator check: give the virtual device a moment to appear",
+    "Learn the speed per channel, separate mobile quality, better lyrics search",
     "Pause playback when Android Auto disconnects",
     "Align playback contracts with verified handoff behavior",
     "Preserve playback when returning from background audio",
     "Fix fullscreen settings, remembered speed, and background resume",
     "Test native audio settings and legacy resolver cleanup",
     "Retire external audio resolver: NATIVE_AUDIO.md",
-    "Retire external audio resolver: NativePlayback.kt",
-    "Retire external audio resolver: Features.kt",
-    "Retire external audio resolver: Screens.kt"
+    "Retire external audio resolver: NativePlayback.kt"
   ]
 }
