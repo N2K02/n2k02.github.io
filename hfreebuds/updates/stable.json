@@ -1,15 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.2",
-  "versionName": "v7.2",
-  "versionCode": 100244,
-  "apkName": "HFreebuds-7.2.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/v7.2/HFreebuds-7.2.apk",
+  "tag": "v7.3",
+  "versionName": "v7.3",
+  "versionCode": 100251,
+  "apkName": "HFreebuds-7.3.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/v7.3/HFreebuds-7.3.apk",
   "apkSize": 1437429,
-  "sha256": "6c8cb4d73280b3d7162d6d55fb435e0f8777f927e54a56dcf65ff8500c583f15",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/v7.2",
+  "sha256": "68bae7f3e019913bd368e99f8f21e90931bf8321c676cd757bfccb6d777005a9",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/v7.3",
   "notes": [
-    "Fix voice prompt language writes across disconnects (#47)",
-    "FreeBuds Pro 4 profile and opt-in English voice prompts (#46)"
+    "Fix auto reconnect and tile links, add battery rings and Smart noise control (#49)"
   ]
 }
