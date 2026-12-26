@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-75-run-253",
-  "versionName": "experimental-pr-75-run-253",
-  "versionCode": 100253,
-  "apkName": "PBar-8.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-75-run-253/PBar-8.1-experimental.1.apk",
-  "apkSize": 20635364,
-  "sha256": "f3906b4231ba2f89c3d69237dfef5ab880aa9be3011d247b7319717d81a8cbaa",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-75-run-253",
+  "tag": "experimental-pr-77-run-258",
+  "versionName": "experimental-pr-77-run-258",
+  "versionCode": 100258,
+  "apkName": "PBar-8.2-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-77-run-258/PBar-8.2-experimental.1.apk",
+  "apkSize": 20618980,
+  "sha256": "468316c1edbc26f1f86823b1ac77c9115c226a4dcb72babbf26f74ebf41e70cf",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-77-run-258",
   "notes": [
-    "Use main push as the only automatic stable APK trigger"
+    "Stop stuck and flickering bars, find apps automatically and show the time left",
+    "Keep CI maintenance APKs out of experimental releases",
+    "Keep Dependabot out of APK release signing"
   ]
 }

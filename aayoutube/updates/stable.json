@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v9.5",
-  "versionName": "v9.5",
-  "versionCode": 101127,
-  "apkName": "AAYoutube-9.5.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.5/AAYoutube-9.5.apk",
+  "tag": "v9.6",
+  "versionName": "v9.6",
+  "versionCode": 101133,
+  "apkName": "AAYoutube-9.6.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.6/AAYoutube-9.6.apk",
   "apkSize": 18897692,
-  "sha256": "98da3d5b60abbc5ec7133e4b78e1cce7a0020b912c45a9f4fba5ffe9f55e0a38",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.5",
+  "sha256": "136cd22ea9b84401bcd638fa12b84dbe54e3e827685badb2c6b939c83c82e6bd",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.6",
   "notes": [
-    "Experimental: native audio engine (Media3), off by default (#58)"
+    "Experimental: simplify native audio settings and fix playback recovery (#61)"
   ]
 }

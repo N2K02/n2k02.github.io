@@ -1,14 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-37-run-399",
-  "versionName": "experimental-pr-37-run-399",
-  "versionCode": 100399,
-  "apkName": "LocalAdb-4.0-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-37-run-399/LocalAdb-4.0-experimental.1.apk",
-  "apkSize": 40547936,
-  "sha256": "d65f2640b3b1e4267167358d0bc0303ae6b8ef15bfe082cbe064e1a6b8d893da",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-37-run-399",
+  "tag": "experimental-pr-39-run-405",
+  "versionName": "experimental-pr-39-run-405",
+  "versionCode": 100405,
+  "apkName": "LocalAdb-4.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-39-run-405/LocalAdb-4.1-experimental.1.apk",
+  "apkSize": 40564320,
+  "sha256": "d8ba4f252790b780bae20daf2b9fdc2461f8d96773b9c4fb8d4b0636800607fa",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-39-run-405",
   "notes": [
-    "Show Shizuku approval as a floating dialog"
+    "Start the minified release on an emulator and walk through its pages in CI",
+    "Add offline smart command suggestions and failure help, slow healthy checks",
+    "Start ADB for Shizuku automation, fix console history and saved commands",
+    "Separate dependency PR validation from APK publishing"
   ]
 }

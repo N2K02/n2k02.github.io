@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.0",
-  "versionName": "v7.0",
-  "versionCode": 100237,
-  "apkName": "NetSpeed-7.0.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/v7.0/NetSpeed-7.0.apk",
+  "tag": "v7.1",
+  "versionName": "v7.1",
+  "versionCode": 100242,
+  "apkName": "NetSpeed-7.1.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/v7.1/NetSpeed-7.1.apk",
   "apkSize": 1265343,
-  "sha256": "3144e882e5a53e927eb119d28cc8129547c41401b7b1d79562b89d13ba8dbfc4",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/v7.0",
+  "sha256": "a954da5c3f53971bd055a26de7557e9973841e5f957dd90fb3b2de31d235d422",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/v7.1",
   "notes": [
-    "Use main push as the only automatic stable APK trigger (#52)"
+    "Fix wrong speed readings, keep Quit through updates and save battery automatically (#54)"
   ]
 }

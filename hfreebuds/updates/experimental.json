@@ -1,17 +1,18 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-47-run-240",
-  "versionName": "experimental-pr-47-run-240",
-  "versionCode": 100240,
-  "apkName": "HFreebuds-7.2-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-47-run-240/HFreebuds-7.2-experimental.3.apk",
-  "apkSize": 20569502,
-  "sha256": "2300d4c2ce70816c02e5b22dfbf3e48e2647e3aad6575271e12690652246fbf1",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-47-run-240",
+  "tag": "experimental-pr-49-run-248",
+  "versionName": "experimental-pr-49-run-248",
+  "versionCode": 100248,
+  "apkName": "HFreebuds-7.3-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-49-run-248/HFreebuds-7.3-experimental.3.apk",
+  "apkSize": 20585886,
+  "sha256": "bb28cd9ff13bb58ae31f8dcc6d73fe2e88a8efc645f788410d9c2a1f9113d841",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-49-run-248",
   "notes": [
-    "Cover connection replacement, Pro 4 reports, audio route policy and battery tile",
-    "Isolate earbud sessions, make Find Device route-safe, and restore stable publishing",
-    "Pin voice-language writes to their original earbud connection",
-    "FreeBuds Pro 4 profile and opt-in English voice prompts (#46)"
+    "Start the minified release on an emulator and walk through its pages in CI",
+    "Add Smart noise control that learns on the phone",
+    "Fix auto reconnect and tile Bluetooth links, add battery rings, update dependencies",
+    "Keep CI maintenance APKs out of experimental releases",
+    "Keep Dependabot out of APK release signing"
   ]
 }

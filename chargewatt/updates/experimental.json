@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-23-run-140",
-  "versionName": "experimental-pr-23-run-140",
-  "versionCode": 100140,
-  "apkName": "ChargeWatt-2.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-23-run-140/ChargeWatt-2.9-experimental.1.apk",
+  "tag": "experimental-pr-25-run-144",
+  "versionName": "experimental-pr-25-run-144",
+  "versionCode": 100144,
+  "apkName": "ChargeWatt-3.0-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-25-run-144/ChargeWatt-3.0-experimental.1.apk",
   "apkSize": 1365485,
-  "sha256": "43b81cae398b07885b6f3245f550943ab79b1d93df37a49458b3df0cf58ae89a",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-23-run-140",
+  "sha256": "bf104fa92104d059dd6e800eaac4728bc5d4cdc1935979af0eecf67e2817c5be",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-25-run-144",
   "notes": [
-    "Merge cefdae257ffc1c0ba969223bd9f0f4c4f2613358 into b8fae4b61234e994221d4bc7aa3cedd77a61c4ec",
-    "Use main push as the only automatic stable APK trigger"
+    "Merge 649759ee7f036f5d4e827a151583bc0161aa4cf2 into dcb63111ecd48906693d783ded8e3445b1515ca0",
+    "Pause widget sampling while the screen is off, add time to full, fix Settings pages",
+    "Validate dependency updates without release signing"
   ]
 }

@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-53-run-422",
-  "versionName": "experimental-pr-53-run-422",
-  "versionCode": 100422,
-  "apkName": "MRadio-7.8-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-53-run-422/MRadio-7.8-experimental.1.apk",
-  "apkSize": 25073435,
-  "sha256": "e138006ecbe9474027e4b7092447258b10f21d158f38e8113f90d643d689386c",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-53-run-422",
+  "tag": "experimental-pr-55-run-427",
+  "versionName": "experimental-pr-55-run-427",
+  "versionCode": 100427,
+  "apkName": "MRadio-7.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-55-run-427/MRadio-7.9-experimental.1.apk",
+  "apkSize": 25057051,
+  "sha256": "55e84ee27cd6018a9518b8506230789c677a82871083e69018511a78cf90c4a3",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-55-run-427",
   "notes": [
-    "Use main push as the only automatic stable APK trigger"
+    "Keep live radio playing, make the alarm reliable and learn listening habits on the phone",
+    "Keep workflow-only PRs from publishing experimental releases",
+    "Separate Dependabot validation from APK signing"
   ]
 }

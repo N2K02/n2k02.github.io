@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-52-run-236",
-  "versionName": "experimental-pr-52-run-236",
-  "versionCode": 100236,
-  "apkName": "NetSpeed-7.0-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-52-run-236/NetSpeed-7.0-experimental.1.apk",
-  "apkSize": 20307439,
-  "sha256": "8bef7614054e21fe4e256b4796b92c40ad71acc1d2a920a7463429823b5fc71f",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-52-run-236",
+  "tag": "experimental-pr-54-run-241",
+  "versionName": "experimental-pr-54-run-241",
+  "versionCode": 100241,
+  "apkName": "NetSpeed-7.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-54-run-241/NetSpeed-7.1-experimental.1.apk",
+  "apkSize": 20291055,
+  "sha256": "cec1ef44b83508b086f082120fb1183156e8bf0b60bf04016810239617b5bda6",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-54-run-241",
   "notes": [
-    "Use main push as the only automatic stable APK trigger"
+    "Fix wrong speed readings, keep Quit through updates and save battery automatically",
+    "Keep workflow-only PRs from publishing experimental releases",
+    "Separate Dependabot validation from APK signing"
   ]
 }

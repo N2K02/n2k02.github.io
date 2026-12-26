@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.8",
-  "versionName": "v7.8",
-  "versionCode": 100423,
-  "apkName": "MRadio-7.8.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v7.8/MRadio-7.8.apk",
+  "tag": "v7.9",
+  "versionName": "v7.9",
+  "versionCode": 100428,
+  "apkName": "MRadio-7.9.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v7.9/MRadio-7.9.apk",
   "apkSize": 2765882,
-  "sha256": "9999a87dc93f775d01e171cb2c080cf2aeb56f09f35e77ec462328ba7f94c179",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v7.8",
+  "sha256": "b78a83daf92bcff0125f171a56b8cb59a2a5c7c034b6d351d7b5731444bdebf0",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v7.9",
   "notes": [
-    "Use main push as the only automatic stable APK trigger (#53)"
+    "Keep live radio playing, make the alarm reliable and learn listening habits on the phone (#55)"
   ]
 }
