@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-1137",
-  "versionName": "experimental-pr-63-run-1137",
-  "versionCode": 101137,
-  "apkName": "AAYoutube-9.8-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-63-run-1137/AAYoutube-9.8-experimental.1.apk",
-  "apkSize": 27024686,
-  "sha256": "15e69a91c41dc46a1411134bb341d74e5a59e48285c819a67a4147344d219644",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-63-run-1137",
+  "tag": "experimental-pr-64-run-1140",
+  "versionName": "experimental-pr-64-run-1140",
+  "versionCode": 101140,
+  "apkName": "AAYoutube-9.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-64-run-1140/AAYoutube-9.9-experimental.1.apk",
+  "apkSize": 27028782,
+  "sha256": "9ee03fc98a5d1f7cb1e3d1d9db9dd48d9ad7b77ceeee4b14fc701340f22c810a",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-64-run-1140",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
+    "Black PiP compositing check rename; lint fixes: API-safe display lookup, video-fit button scope, Compose state reads, SABR opt-ins",
+    "Fix black PiP when frames decode but never reach the window; add non-blocking lint report"
   ]
 }
