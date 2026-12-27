@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v4.1",
-  "versionName": "v4.1",
-  "versionCode": 100411,
-  "apkName": "LocalAdb-4.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.1/LocalAdb-4.1.apk",
+  "tag": "v4.2",
+  "versionName": "v4.2",
+  "versionCode": 100413,
+  "apkName": "LocalAdb-4.2.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.2/LocalAdb-4.2.apk",
   "apkSize": 17622782,
-  "sha256": "4a67186f3a31a930bf586a03a73528d6171e660f7963e6586aa68ef2e152e544",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.1",
+  "sha256": "a1b3865e436d292e412761bf43b555f6848da37e6b876584ca94b9722584facb",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.2",
   "notes": [
-    "Start Shizuku from automation with ADB down, add smart command help, fix the console (#39)"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#40)"
   ]
 }

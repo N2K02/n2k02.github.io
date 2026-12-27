@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v6.4",
-  "versionName": "v6.4",
-  "versionCode": 100209,
-  "apkName": "PixelCast-6.4.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.4/PixelCast-6.4.apk",
+  "tag": "v6.5",
+  "versionName": "v6.5",
+  "versionCode": 100211,
+  "apkName": "PixelCast-6.5.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.5/PixelCast-6.5.apk",
   "apkSize": 31236758,
-  "sha256": "ddba5cbf2c7771b91521f66a0582d5bc16b063bc38aeaf28af382463b9431a45",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.4",
+  "sha256": "0f84adab7c50beab65e5c699e4767435dc8ec240db4e5de49f91a32ad257f1ee",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.5",
   "notes": [
-    "Casting works on Android 17, plus queue, resume and subtitles made on the phone (#47)"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#48)"
   ]
 }

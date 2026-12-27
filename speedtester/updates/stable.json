@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v10.5",
-  "versionName": "v10.5",
-  "versionCode": 100434,
-  "apkName": "SpeedTester-10.5.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.5/SpeedTester-10.5.apk",
+  "tag": "v10.6",
+  "versionName": "v10.6",
+  "versionCode": 100436,
+  "apkName": "SpeedTester-10.6.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.6/SpeedTester-10.6.apk",
   "apkSize": 2965494,
-  "sha256": "87d8e04aa39a3e8b726466931241f8349544fdf589beae1060d29d789937511a",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.5",
+  "sha256": "193b47c1bacdeefcac83d9225468857e8c61d20f034681ae74379944e5ed8c4f",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.6",
   "notes": [
-    "Start and Stop always in reach, results explained, asks before using mobile data (#60)"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#61)"
   ]
 }

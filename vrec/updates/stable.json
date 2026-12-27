@@ -1,22 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v9.0",
-  "versionName": "9.0",
-  "versionCode": 101485,
-  "apkName": "VREC-9.0.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.0/VREC-9.0.apk",
-  "apkSize": 21548702,
-  "sha256": "75a6a50ab94aff4bbd0631b87b4d58d00dc8e38f00b508a9692ea871e2a4f8d7",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.0",
+  "tag": "v9.1",
+  "versionName": "9.1",
+  "versionCode": 101487,
+  "apkName": "VREC-9.1.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.1/VREC-9.1.apk",
+  "apkSize": 21548114,
+  "sha256": "c023430bcaac95dfd5ae72e3cda5f2c91e8f72bc2ec1f34d36da14fdaa9894f4",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.1",
   "notes": [
-    "Keep the search hint on one line",
-    "Scroll the emulator check by the size of its screen",
-    "Keep screenshots of the emulator check and stop it tripping over its own pipes",
-    "Let Quit end transcript work, and start the helper the way a phone does in the check",
-    "Record a call VREC lost track of, and write down calls on the phone",
-    "Guard Android 27–29 APIs and retain Android 8.0 alternatives",
-    "Gate Telecom observer to Android 12 and surface lint errors",
-    "Separate dependency PR validation from APK publishing"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#115)"
   ],
   "backends": [
     "adb",
