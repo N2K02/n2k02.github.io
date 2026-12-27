@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-116-run-1489",
-  "versionName": "9.2-experimental.1",
-  "versionCode": 101489,
-  "apkName": "VREC-9.2-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-116-run-1489/VREC-9.2-experimental.1.apk",
-  "apkSize": 28200070,
-  "sha256": "b0041c3c9a0b5a8fec1619f641cb5fbf37f0f23181b0f7ac8f4299bd47d3750c",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-116-run-1489",
+  "tag": "experimental-pr-116-run-1490",
+  "versionName": "9.2-experimental.2",
+  "versionCode": 101490,
+  "apkName": "VREC-9.2-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-116-run-1490/VREC-9.2-experimental.2.apk",
+  "apkSize": 28205398,
+  "sha256": "e85588acbb6d569d263edf367cea12cf5417126560bd886b7b0ccee465042761",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-116-run-1490",
   "notes": [
+    "Download the Kreol model from the person's own Google Drive folder",
     "Leave out the speech libraries for 32-bit PCs, which clash and are never shipped",
     "Kreol Morisien (beta) for transcripts, with corrections and training export",
     "test(deps): align VREC variant dependency regression guards",
@@ -17,8 +18,7 @@
     "fix(deps): update VREC variant dependencies and Android SDK compatibility",
     "fix(deps): update VREC variant dependencies and Android SDK compatibility",
     "Shizuku: remove Logs submenu and the 7-day pairing switch",
-    "Shizuku: adopt JemRec's resilience fixes; drop ineffective cgroup escape",
-    "Shizuku: auto-start helper after verified shell, detach helper cgroup"
+    "Shizuku: adopt JemRec's resilience fixes; drop ineffective cgroup escape"
   ],
   "backends": [
     "adb",

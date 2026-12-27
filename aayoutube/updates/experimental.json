@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-64-run-1140",
-  "versionName": "experimental-pr-64-run-1140",
-  "versionCode": 101140,
-  "apkName": "AAYoutube-9.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-64-run-1140/AAYoutube-9.9-experimental.1.apk",
+  "tag": "experimental-pr-64-run-1141",
+  "versionName": "experimental-pr-64-run-1141",
+  "versionCode": 101141,
+  "apkName": "AAYoutube-9.9-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-64-run-1141/AAYoutube-9.9-experimental.2.apk",
   "apkSize": 27028782,
-  "sha256": "9ee03fc98a5d1f7cb1e3d1d9db9dd48d9ad7b77ceeee4b14fc701340f22c810a",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-64-run-1140",
+  "sha256": "dae2dc902a17d0e199f43d2c82a3f4464a79193897355bfaeffadba5d7cd25c2",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-64-run-1141",
   "notes": [
+    "WebView health check: stale/old/missing-feature notice in Settings and Info, Update WebView button (stable Play Store page)",
     "Black PiP compositing check rename; lint fixes: API-safe display lookup, video-fit button scope, Compose state reads, SABR opt-ins",
     "Fix black PiP when frames decode but never reach the window; add non-blocking lint report"
   ]
