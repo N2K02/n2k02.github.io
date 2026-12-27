@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v9.8",
-  "versionName": "v9.8",
-  "versionCode": 101138,
-  "apkName": "AAYoutube-9.8.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.8/AAYoutube-9.8.apk",
-  "apkSize": 18914076,
-  "sha256": "31d76cb620c7e6965f2a0608b1b70e538b3b50e92405868b11365da6cd4d12fa",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.8",
+  "tag": "v9.9",
+  "versionName": "v9.9",
+  "versionCode": 101144,
+  "apkName": "AAYoutube-9.9.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.9/AAYoutube-9.9.apk",
+  "apkSize": 18918172,
+  "sha256": "85fc5c7ffd8c2e8513d8cfe593f0e51e481f56251ff623bb1322554da6bf6966",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.9",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#63)"
+    "Fix black mini player and PiP, playback held after quality switch; WebView update check; lint fixes (#64)"
   ]
 }
