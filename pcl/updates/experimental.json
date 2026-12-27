@@ -1,16 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-91-run-640",
-  "versionName": "experimental-pr-91-run-640",
-  "versionCode": 100640,
-  "apkName": "PCL-8.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-91-run-640/PCL-8.1-experimental.1.apk",
-  "apkSize": 20729765,
-  "sha256": "fc7fa53234cb4ba812e3a3ad11c0957637d044ba9dd1b959ed24eac49d3b6f1d",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-91-run-640",
+  "tag": "experimental-pr-92-run-642",
+  "versionName": "experimental-pr-92-run-642",
+  "versionCode": 100642,
+  "apkName": "PCL-8.2-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-92-run-642/PCL-8.2-experimental.1.apk",
+  "apkSize": 20746153,
+  "sha256": "e1a0312c1120812de10e8062de7680f7639af4fe7925cce07e7c48ef749684ef",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-92-run-642",
   "notes": [
-    "Rank unreturned missed calls first and keep the one-tap answer guard",
-    "Dial service numbers, reconnect at once and suggest who to call",
-    "Validate dependency updates without release signing"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
   ]
 }

@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-34-run-157",
-  "versionName": "experimental-pr-34-run-157",
-  "versionCode": 100157,
-  "apkName": "MovieTogether-4.0-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-34-run-157/MovieTogether-4.0-experimental.2.apk",
-  "apkSize": 26933372,
-  "sha256": "11dca5ab64e58bd5d39bb6b9ff1a2f044426dc6eb8961a10bec5067845c516c9",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-34-run-157",
+  "tag": "experimental-pr-37-run-174",
+  "versionName": "experimental-pr-37-run-174",
+  "versionCode": 100174,
+  "apkName": "MovieTogether-4.2-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-37-run-174/MovieTogether-4.2-experimental.1.apk",
+  "apkSize": 56969735,
+  "sha256": "96dc651a90714d018afeb9576110e58a7366889d7870b16a4539c8d12cce669f",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-37-run-174",
   "notes": [
-    "Use main push as the only automatic stable APK trigger",
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)",
+    "Rooms work on Android 17, phones stay in step, subtitles made on the phone (#36)",
+    "Use main push as the only automatic stable APK trigger (#34)",
     "ci: daily APK, artifact, run, tag and cache retention (#33)",
     "chore(deps): upgrade N2K02 theme and updater packages (#32)",
     "build(deps): bump the all-dependencies group with 4 updates (#31)",
     "CI: standardized stable and experimental APK release names (#30)",
     "CI: ensure stable APK build after automated main merge (#29)",
     "Merge experimental updates and public release updater",
-    "build(deps): bump the all-dependencies group with 3 updates (#27)",
-    "Resolve releases from app repository, not website tags (#26)",
-    "Experimental: shared Material 3 Expressive updater 0.1.32 (#25)"
+    "build(deps): bump the all-dependencies group with 3 updates (#27)"
   ]
 }

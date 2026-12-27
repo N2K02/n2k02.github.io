@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-45-run-197",
-  "versionName": "experimental-pr-45-run-197",
-  "versionCode": 100197,
-  "apkName": "PixelCast-6.3-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-45-run-197/PixelCast-6.3-experimental.1.apk",
-  "apkSize": 20344787,
-  "sha256": "a8ede799aec5e8b32da105d5c71df18adb7aa8c1e04fdd57958ae43d5a179899",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-45-run-197",
+  "tag": "experimental-pr-48-run-210",
+  "versionName": "experimental-pr-48-run-210",
+  "versionCode": 100210,
+  "apkName": "PixelCast-6.5-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-48-run-210/PixelCast-6.5-experimental.1.apk",
+  "apkSize": 50344370,
+  "sha256": "e75cd9e413364b481502d668ec318bd4bae428621510837019443eba12b314b5",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-48-run-210",
   "notes": [
-    "Use main push as the only automatic stable APK trigger"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
   ]
 }

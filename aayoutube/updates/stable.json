@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v9.7",
-  "versionName": "v9.7",
-  "versionCode": 101136,
-  "apkName": "AAYoutube-9.7.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.7/AAYoutube-9.7.apk",
-  "apkSize": 18897692,
-  "sha256": "c4c6549897fde9c2d98a6e6740ff1d6a96bc40160032aadf2bacb38e96f62dd2",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.7",
+  "tag": "v9.8",
+  "versionName": "v9.8",
+  "versionCode": 101138,
+  "apkName": "AAYoutube-9.8.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.8/AAYoutube-9.8.apk",
+  "apkSize": 18914076,
+  "sha256": "31d76cb620c7e6965f2a0608b1b70e538b3b50e92405868b11365da6cd4d12fa",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.8",
   "notes": [
-    "Learn the speed per channel, separate mobile quality, better lyrics search (#62)"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#63)"
   ]
 }

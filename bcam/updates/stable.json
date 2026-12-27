@@ -1,18 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v6.8",
-  "versionName": "v6.8",
-  "versionCode": 100257,
-  "apkName": "BCam-6.8.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v6.8/BCam-6.8.apk",
+  "tag": "v6.9",
+  "versionName": "v6.9",
+  "versionCode": 100259,
+  "apkName": "BCam-6.9.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v6.9/BCam-6.9.apk",
   "apkSize": 9093435,
-  "sha256": "06f05e8744d670de139717052a1681ba250bae461e7ebb01591c2dde0928a7bf",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v6.8",
+  "sha256": "ce177586d9a3531745c81e0202e70cffe71aed1c193bee100abd95a5a94fa51d",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v6.9",
   "notes": [
-    "Note what is in each video and ease off before the phone gives up",
-    "Give BCam's video provider its own name and use current build tools",
-    "Add Home, quick tile and safer recording",
-    "Keep workflow-only PRs from publishing experimental releases",
-    "Separate Dependabot validation from APK signing"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#52)"
   ]
 }

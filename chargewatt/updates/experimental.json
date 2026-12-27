@@ -1,23 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-25-run-153",
-  "versionName": "experimental-pr-25-run-153",
-  "versionCode": 100153,
-  "apkName": "ChargeWatt-3.0-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-25-run-153/ChargeWatt-3.0-experimental.3.apk",
+  "tag": "experimental-pr-26-run-155",
+  "versionName": "experimental-pr-26-run-155",
+  "versionCode": 100155,
+  "apkName": "ChargeWatt-3.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-26-run-155/ChargeWatt-3.1-experimental.1.apk",
   "apkSize": 1365485,
-  "sha256": "144b4769bd154b5d9b407b650a833b9ed5ce3a433c832508b7000a128f3dbddd",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-25-run-153",
+  "sha256": "92e1686dc7419fb43183a95377922fe32977ec8624011a0340281bcd3a2309c3",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-26-run-155",
   "notes": [
-    "Merge a6a81bf0fb3257de383f6c5f2bc47e5c7a08f395 into dcb63111ecd48906693d783ded8e3445b1515ca0",
-    "Let the emulator's own launcher recover during the page walk",
-    "Take the widget offer away as soon as the widget is placed",
-    "Wait for a steady page before placing the widget in the emulator test",
-    "Offer to place the widget from the app and test the real widget on the emulator",
-    "Use a phone-sized screen and size-independent scrolling in the emulator check",
-    "Scroll to entries further down the page in the emulator check",
-    "Walk to Battery details through Settings in the emulator check",
-    "Start the minified release on an emulator and walk through its pages in CI",
-    "Learn usual charging speed on the phone, adapt the refresh rate, predict time left"
+    "Merge 6859fc6beaa4347313dd682104bc53805960a559 into c68d366ba91c7cdeac5ce25eb760b0bed67d12d1",
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
   ]
 }
