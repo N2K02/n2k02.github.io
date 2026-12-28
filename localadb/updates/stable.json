@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v4.2",
-  "versionName": "v4.2",
-  "versionCode": 100413,
-  "apkName": "LocalAdb-4.2.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.2/LocalAdb-4.2.apk",
+  "tag": "v4.3",
+  "versionName": "v4.3",
+  "versionCode": 100415,
+  "apkName": "LocalAdb-4.3.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.3/LocalAdb-4.3.apk",
   "apkSize": 17622782,
-  "sha256": "a1b3865e436d292e412761bf43b555f6848da37e6b876584ca94b9722584facb",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.2",
+  "sha256": "a359765e9e91b2d1994616bc8d280929cf3c29cb0e1cd66f843486861297447c",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.3",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#40)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#41)"
   ]
 }

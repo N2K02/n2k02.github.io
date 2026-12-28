@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.1",
-  "versionName": "v7.1",
-  "versionCode": 100242,
-  "apkName": "NetSpeed-7.1.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/v7.1/NetSpeed-7.1.apk",
-  "apkSize": 1265343,
-  "sha256": "a954da5c3f53971bd055a26de7557e9973841e5f957dd90fb3b2de31d235d422",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/v7.1",
+  "tag": "v7.2",
+  "versionName": "v7.2",
+  "versionCode": 100247,
+  "apkName": "NetSpeed-7.2.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/v7.2/NetSpeed-7.2.apk",
+  "apkSize": 1281727,
+  "sha256": "7738d5fd525772918a5df951bd4fdf20dc7e9edd06e5d0ed363dadd31bc4ba18",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/v7.2",
   "notes": [
-    "Fix wrong speed readings, keep Quit through updates and save battery automatically (#54)"
+    "Data used today and this month, a Quick Settings tile and light vibration feedback (#55)"
   ]
 }
