@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-1147",
-  "versionName": "experimental-pr-65-run-1147",
-  "versionCode": 101147,
-  "apkName": "AAYoutube-10.0-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-65-run-1147/AAYoutube-10.0-experimental.3.apk",
+  "tag": "experimental-pr-65-run-1149",
+  "versionName": "experimental-pr-65-run-1149",
+  "versionCode": 101149,
+  "apkName": "AAYoutube-10.0-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-65-run-1149/AAYoutube-10.0-experimental.4.apk",
   "apkSize": 27061550,
-  "sha256": "3e4e567e39b758f6fa1ab9970bec0ea08bf2508f18866cbd56de03cd71caad29",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-65-run-1147",
+  "sha256": "9f5771e6896feba0315c559403d560a9a00bec430bbf7c079c0a6ac1f9080fbe",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-65-run-1149",
   "notes": [
+    "Follow the car screen's theme in its tests",
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20), not on the car screen",
     "Browse page: feed previews never load a stream (no hidden hardware decoder or video download beside the mini player)",
     "WebView speed: background Chromium start-up, YouTube preconnect, instant Back and pre-drawn feed on the browse page, renderer priority (androidx.webkit 1.18)",
     "Mini player: switch quality only after 60 s and only when it saves at least two tiers (fewer stream reloads)"

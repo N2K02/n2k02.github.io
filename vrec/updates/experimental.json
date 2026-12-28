@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-117-run-1492",
-  "versionName": "9.2-experimental.4",
-  "versionCode": 101492,
-  "apkName": "VREC-9.2-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-117-run-1492/VREC-9.2-experimental.4.apk",
-  "apkSize": 21549910,
-  "sha256": "ecccfb2b375473d95d5b27d29248ecba1676bd8af6169d252fcd1adfcaf11b8f",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-117-run-1492",
+  "tag": "experimental-pr-117-run-1493",
+  "versionName": "9.2-experimental.5",
+  "versionCode": 101493,
+  "apkName": "VREC-9.2-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-117-run-1493/VREC-9.2-experimental.5.apk",
+  "apkSize": 21549094,
+  "sha256": "3fcae39f3fc090668c7e857048c7bf95eb63d76dec18c12961e4c091e20b10b7",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-117-run-1493",
   "notes": [
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)",
     "Polish UI: consolidate dark colors, improve card styling, remove leftover Kreol text",
     "Revert \"Kreol Morisien (beta) for transcripts, with corrections and training export\"",
     "Revert \"Leave out the speech libraries for 32-bit PCs, which clash and are never shipped\"",
@@ -17,8 +18,7 @@
     "Default Kreol Drive folder link",
     "Download the Kreol model from the person's own Google Drive folder",
     "Leave out the speech libraries for 32-bit PCs, which clash and are never shipped",
-    "Kreol Morisien (beta) for transcripts, with corrections and training export",
-    "test(deps): align VREC variant dependency regression guards"
+    "Kreol Morisien (beta) for transcripts, with corrections and training export"
   ],
   "backends": [
     "adb",

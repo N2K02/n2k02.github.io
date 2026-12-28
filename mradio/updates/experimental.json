@@ -1,16 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-56-run-430",
-  "versionName": "experimental-pr-56-run-430",
-  "versionCode": 100430,
-  "apkName": "MRadio-8.0-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-56-run-430/MRadio-8.0-experimental.2.apk",
+  "tag": "experimental-pr-57-run-432",
+  "versionName": "experimental-pr-57-run-432",
+  "versionCode": 100432,
+  "apkName": "MRadio-8.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-57-run-432/MRadio-8.1-experimental.1.apk",
   "apkSize": 25118559,
-  "sha256": "6fb5c5dcada1782f6f87eda74e1370bfb7469e68495e7dd517aca85e097dcde5",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-56-run-430",
+  "sha256": "e3002bda72cde4e1ea13e122a55537a88de78d7dd1cb277a00d4ff739ed7e84e",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-57-run-432",
   "notes": [
-    "Answer the emulator launcher's own dialog in the release test",
-    "Always have an alarm sound to play",
-    "Test the alarm without a connection on the release build"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
   ]
 }

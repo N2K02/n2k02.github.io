@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v8.2",
-  "versionName": "v8.2",
-  "versionCode": 100643,
-  "apkName": "PCL-8.2.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/v8.2/PCL-8.2.apk",
+  "tag": "v8.3",
+  "versionName": "v8.3",
+  "versionCode": 100645,
+  "apkName": "PCL-8.3.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/v8.3/PCL-8.3.apk",
   "apkSize": 1580837,
-  "sha256": "cf16622b137536bfc46355c3210cac9f0400bae75a134a392b1a654e6422f5d3",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/v8.2",
+  "sha256": "22ac9443728a7be590f5aae167feb6b641c5ded92b01f102bc2d8b3aaf09e083",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/v8.3",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#92)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#93)"
   ]
 }

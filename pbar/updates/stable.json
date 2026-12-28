@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v8.2",
-  "versionName": "v8.2",
-  "versionCode": 100263,
-  "apkName": "PBar-8.2.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.2/PBar-8.2.apk",
+  "tag": "v8.3",
+  "versionName": "v8.3",
+  "versionCode": 100265,
+  "apkName": "PBar-8.3.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.3/PBar-8.3.apk",
   "apkSize": 1560356,
-  "sha256": "e88cf81d6f20ecc8783ac354b7f22d9a707ba3b873cc94b6a0b3172e125f1589",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.2",
+  "sha256": "d56349b173afd078cf6af8a64b203d23ea768d71c8a5361f8705bd7e5b469e07",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.3",
   "notes": [
-    "Stop stuck and flickering bars, find apps automatically and show the time left (#77)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#78)"
   ]
 }

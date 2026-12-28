@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v3.1",
-  "versionName": "v3.1",
-  "versionCode": 100156,
-  "apkName": "ChargeWatt-3.1.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/v3.1/ChargeWatt-3.1.apk",
+  "tag": "v3.2",
+  "versionName": "v3.2",
+  "versionCode": 100159,
+  "apkName": "ChargeWatt-3.2.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/v3.2/ChargeWatt-3.2.apk",
   "apkSize": 1365485,
-  "sha256": "3761c522579fcfceff6a79c90513a031eae42b09e1e0584109cd326fb04d7a13",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/v3.1",
+  "sha256": "f0e9c27c73e84edc597bef1cf23f36fab5be1d5d21d87359d12c915a470f8853",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/v3.2",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#26)"
+    "Light vibration feedback on buttons, switches and menus (#27)"
   ]
 }

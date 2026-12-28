@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-26-run-155",
-  "versionName": "experimental-pr-26-run-155",
-  "versionCode": 100155,
-  "apkName": "ChargeWatt-3.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-26-run-155/ChargeWatt-3.1-experimental.1.apk",
+  "tag": "experimental-pr-27-run-158",
+  "versionName": "experimental-pr-27-run-158",
+  "versionCode": 100158,
+  "apkName": "ChargeWatt-3.2-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-27-run-158/ChargeWatt-3.2-experimental.1.apk",
   "apkSize": 1365485,
-  "sha256": "92e1686dc7419fb43183a95377922fe32977ec8624011a0340281bcd3a2309c3",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-26-run-155",
+  "sha256": "b80b5d137f25f484e358ddeb7a69a36002a911dcba037061a9ffe2b9a5d79a5c",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-27-run-158",
   "notes": [
-    "Merge 6859fc6beaa4347313dd682104bc53805960a559 into c68d366ba91c7cdeac5ce25eb760b0bed67d12d1",
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
+    "Merge 7c3a5152229fb2f95faaa8602c067b2489cc79a2 into ee587b5e3eeaa91042fc802f1ee7cd00faeb2c59",
+    "Pin shared theme 0.1.20 in the version check too",
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
   ]
 }

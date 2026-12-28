@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-40-run-412",
-  "versionName": "experimental-pr-40-run-412",
-  "versionCode": 100412,
-  "apkName": "LocalAdb-4.2-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-40-run-412/LocalAdb-4.2-experimental.1.apk",
+  "tag": "experimental-pr-41-run-414",
+  "versionName": "experimental-pr-41-run-414",
+  "versionCode": 100414,
+  "apkName": "LocalAdb-4.3-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-41-run-414/LocalAdb-4.3-experimental.1.apk",
   "apkSize": 40580704,
-  "sha256": "90cf16423fe4f0f71aca70c0cd0626982af160a7fef3fe2743c34384cf22148f",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-40-run-412",
+  "sha256": "7bb58fd62f59fdc009c099ad22bac16102c633f78203c480a3d429d27e240292",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-41-run-414",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
   ]
 }

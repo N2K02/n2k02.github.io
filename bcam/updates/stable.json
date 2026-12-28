@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v6.9",
-  "versionName": "v6.9",
-  "versionCode": 100259,
-  "apkName": "BCam-6.9.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v6.9/BCam-6.9.apk",
+  "tag": "v7.0",
+  "versionName": "v7.0",
+  "versionCode": 100261,
+  "apkName": "BCam-7.0.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v7.0/BCam-7.0.apk",
   "apkSize": 9093435,
-  "sha256": "ce177586d9a3531745c81e0202e70cffe71aed1c193bee100abd95a5a94fa51d",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v6.9",
+  "sha256": "56286bf4669b459396a84a7c43706bf9d25bd256f181a09bc4803195cf68e7c0",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v7.0",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#52)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#53)"
   ]
 }

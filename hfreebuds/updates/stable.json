@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.3",
-  "versionName": "v7.3",
-  "versionCode": 100251,
-  "apkName": "HFreebuds-7.3.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/v7.3/HFreebuds-7.3.apk",
+  "tag": "v7.4",
+  "versionName": "v7.4",
+  "versionCode": 100253,
+  "apkName": "HFreebuds-7.4.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/v7.4/HFreebuds-7.4.apk",
   "apkSize": 1437429,
-  "sha256": "68bae7f3e019913bd368e99f8f21e90931bf8321c676cd757bfccb6d777005a9",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/v7.3",
+  "sha256": "147b14d6500bc2e7213bddbc0693865536c3d9c53ac10cd439df87772707773c",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/v7.4",
   "notes": [
-    "Fix auto reconnect and tile links, add battery rings and Smart noise control (#49)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#50)"
   ]
 }
