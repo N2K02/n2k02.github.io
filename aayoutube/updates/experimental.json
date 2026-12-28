@@ -1,20 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-66-run-1153",
-  "versionName": "experimental-pr-66-run-1153",
-  "versionCode": 101153,
-  "apkName": "AAYoutube-10.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-66-run-1153/AAYoutube-10.1-experimental.1.apk",
-  "apkSize": 27061550,
-  "sha256": "4e29712509c194a339fc5a97d56991014a161d9464606316a96e3dbfa81b8bed",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-66-run-1153",
+  "tag": "experimental-pr-66-run-1154",
+  "versionName": "experimental-pr-66-run-1154",
+  "versionCode": 101154,
+  "apkName": "AAYoutube-10.1-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-66-run-1154/AAYoutube-10.1-experimental.2.apk",
+  "apkSize": 27077934,
+  "sha256": "25cfb7aa09390b825ffe2d378f195268c0f98e52a151ae2d997c308a151e5152",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-66-run-1154",
   "notes": [
+    "Check that the picture comes back after the screen was off",
+    "Do not decode a video nobody sees, and keep its sound going",
+    "Try: tell the web engine that nobody sees the video with the screen off",
+    "Find the lyrics button whatever it says",
+    "Keep measuring when the lyrics button is missing",
+    "Measure on Android 15, where the stand-in page can be trusted",
+    "Say why the stand-in page does not load",
     "Keep the source checks in step with the new lyrics and screen-off rules",
     "Import what the sleep timer page uses",
-    "Measure battery-related work with a stand-in video page",
-    "Use less battery with the screen off and with lyrics open",
-    "Answer the first-start question before the measured video",
-    "Start the measured video reliably",
-    "Measure battery-related work against a released version on the emulator"
+    "Measure battery-related work with a stand-in video page"
   ]
 }
