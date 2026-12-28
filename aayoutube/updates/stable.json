@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v9.9",
-  "versionName": "v9.9",
-  "versionCode": 101144,
-  "apkName": "AAYoutube-9.9.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v9.9/AAYoutube-9.9.apk",
-  "apkSize": 18918172,
-  "sha256": "85fc5c7ffd8c2e8513d8cfe593f0e51e481f56251ff623bb1322554da6bf6966",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v9.9",
+  "tag": "v10.0",
+  "versionName": "v10.0",
+  "versionCode": 101150,
+  "apkName": "AAYoutube-10.0.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v10.0/AAYoutube-10.0.apk",
+  "apkSize": 18950940,
+  "sha256": "74db2a50aead540797d52188fdd25925e142f1a251272f5d1740143a8005ed49",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v10.0",
   "notes": [
-    "Fix black mini player and PiP, playback held after quality switch; WebView update check; lint fixes (#64)"
+    "Experimental: fewer mini player stream reloads (#65)"
   ]
 }

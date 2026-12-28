@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v9.1",
-  "versionName": "9.1",
-  "versionCode": 101487,
-  "apkName": "VREC-9.1.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.1/VREC-9.1.apk",
-  "apkSize": 21548114,
-  "sha256": "c023430bcaac95dfd5ae72e3cda5f2c91e8f72bc2ec1f34d36da14fdaa9894f4",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.1",
+  "tag": "v9.2",
+  "versionName": "9.2",
+  "versionCode": 101494,
+  "apkName": "VREC-9.2.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.2/VREC-9.2.apk",
+  "apkSize": 21549058,
+  "sha256": "17b367bb2b8b8d0421fca5f7b2b49c208d7d4c1cee5ee1a3d304cdb7fdb1c9a0",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.2",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#115)"
+    "Polish UI: consolidate colors, improve cards and details (#117)"
   ],
   "backends": [
     "adb",
