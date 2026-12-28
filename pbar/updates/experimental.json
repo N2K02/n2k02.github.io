@@ -1,20 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-77-run-262",
-  "versionName": "experimental-pr-77-run-262",
-  "versionCode": 100262,
-  "apkName": "PBar-8.2-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-77-run-262/PBar-8.2-experimental.4.apk",
+  "tag": "experimental-pr-78-run-264",
+  "versionName": "experimental-pr-78-run-264",
+  "versionCode": 100264,
+  "apkName": "PBar-8.3-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-78-run-264/PBar-8.3-experimental.1.apk",
   "apkSize": 20618980,
-  "sha256": "e46bffed2a73dfa6815855babe91831aa08839b61b52a684bbfbf70a08ed386f",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-77-run-262",
+  "sha256": "0d2e0f1c225e8cd4c48f5b6b2426a42c6ffbbc1a0a68b1ea748c819cfae378c3",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-78-run-264",
   "notes": [
-    "Keep the update time on Home current",
-    "Put the automatic app switch on the Apps page and stop the ticking update time",
-    "Keep the emulator's own launcher dialogs out of the release test",
-    "Test PBar with real notifications on the emulator",
-    "Stop stuck and flickering bars, find apps automatically and show the time left",
-    "Keep CI maintenance APKs out of experimental releases",
-    "Keep Dependabot out of APK release signing"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
   ]
 }

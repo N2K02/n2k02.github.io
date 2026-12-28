@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-92-run-642",
-  "versionName": "experimental-pr-92-run-642",
-  "versionCode": 100642,
-  "apkName": "PCL-8.2-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-92-run-642/PCL-8.2-experimental.1.apk",
+  "tag": "experimental-pr-93-run-644",
+  "versionName": "experimental-pr-93-run-644",
+  "versionCode": 100644,
+  "apkName": "PCL-8.3-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-93-run-644/PCL-8.3-experimental.1.apk",
   "apkSize": 20746153,
-  "sha256": "e1a0312c1120812de10e8062de7680f7639af4fe7925cce07e7c48ef749684ef",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-92-run-642",
+  "sha256": "6a5b7d9b2a02cc986e71ff8a968f207bbbf70db8e685330b6d41fe96356d8387",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-93-run-644",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
   ]
 }

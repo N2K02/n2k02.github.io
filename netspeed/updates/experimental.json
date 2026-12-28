@@ -1,16 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-54-run-241",
-  "versionName": "experimental-pr-54-run-241",
-  "versionCode": 100241,
-  "apkName": "NetSpeed-7.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-54-run-241/NetSpeed-7.1-experimental.1.apk",
-  "apkSize": 20291055,
-  "sha256": "cec1ef44b83508b086f082120fb1183156e8bf0b60bf04016810239617b5bda6",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-54-run-241",
+  "tag": "experimental-pr-55-run-243",
+  "versionName": "experimental-pr-55-run-243",
+  "versionCode": 100243,
+  "apkName": "NetSpeed-7.2-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-55-run-243/NetSpeed-7.2-experimental.1.apk",
+  "apkSize": 20307439,
+  "sha256": "ce59a4d711de5b5897869e6dda342d31e1e404af5eee19aad4e3eb024e35b8b8",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-55-run-243",
   "notes": [
-    "Fix wrong speed readings, keep Quit through updates and save battery automatically",
-    "Keep workflow-only PRs from publishing experimental releases",
-    "Separate Dependabot validation from APK signing"
+    "Data used today and this month on Home, a Quick Settings tile for the meter, light vibration feedback"
   ]
 }

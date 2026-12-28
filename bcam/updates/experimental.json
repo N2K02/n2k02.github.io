@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-52-run-258",
-  "versionName": "experimental-pr-52-run-258",
-  "versionCode": 100258,
-  "apkName": "BCam-6.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-52-run-258/BCam-6.9-experimental.1.apk",
-  "apkSize": 28356805,
-  "sha256": "63eb475a489d6e467ff8ba95817d6c26753885d19f293def3d458321eb0e129b",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-52-run-258",
+  "tag": "experimental-pr-53-run-260",
+  "versionName": "experimental-pr-53-run-260",
+  "versionCode": 100260,
+  "apkName": "BCam-7.0-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-53-run-260/BCam-7.0-experimental.1.apk",
+  "apkSize": 28360901,
+  "sha256": "161a7e19dc72761d440e4f61e1a03b2296d2324487fa47f1ab9e6740a8ed94e0",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-53-run-260",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
   ]
 }

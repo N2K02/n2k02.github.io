@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-61-run-435",
-  "versionName": "experimental-pr-61-run-435",
-  "versionCode": 100435,
-  "apkName": "SpeedTester-10.6-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-61-run-435/SpeedTester-10.6-experimental.1.apk",
-  "apkSize": 2965494,
-  "sha256": "eeb2164bb5d251bcd2bfee8a0daec4c0d0c4f2b382be0419045c45c639a00e3e",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-61-run-435",
+  "tag": "experimental-pr-62-run-437",
+  "versionName": "experimental-pr-62-run-437",
+  "versionCode": 100437,
+  "apkName": "SpeedTester-10.7-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-62-run-437/SpeedTester-10.7-experimental.1.apk",
+  "apkSize": 2965550,
+  "sha256": "c2223b49a7ec427fd064813d00d1f553dbb97692cefc6cfd52eb0a9640fc84eb",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-62-run-437",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)"
+    "Quick Settings tile that starts a speed test in one tap, light vibration feedback"
   ]
 }

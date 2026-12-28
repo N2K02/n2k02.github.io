@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-37-run-174",
-  "versionName": "experimental-pr-37-run-174",
-  "versionCode": 100174,
-  "apkName": "MovieTogether-4.2-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-37-run-174/MovieTogether-4.2-experimental.1.apk",
+  "tag": "experimental-pr-38-run-176",
+  "versionName": "experimental-pr-38-run-176",
+  "versionCode": 100176,
+  "apkName": "MovieTogether-4.3-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-38-run-176/MovieTogether-4.3-experimental.1.apk",
   "apkSize": 56969735,
-  "sha256": "96dc651a90714d018afeb9576110e58a7366889d7870b16a4539c8d12cce669f",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-37-run-174",
+  "sha256": "44d8c85a7c22e026315afebf6e16078c61d1343aa8cd013829acd8ee2c4931c0",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-38-run-176",
   "notes": [
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46)",
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)",
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#37)",
     "Rooms work on Android 17, phones stay in step, subtitles made on the phone (#36)",
     "Use main push as the only automatic stable APK trigger (#34)",
     "ci: daily APK, artifact, run, tag and cache retention (#33)",
@@ -17,7 +18,6 @@
     "build(deps): bump the all-dependencies group with 4 updates (#31)",
     "CI: standardized stable and experimental APK release names (#30)",
     "CI: ensure stable APK build after automated main merge (#29)",
-    "Merge experimental updates and public release updater",
-    "build(deps): bump the all-dependencies group with 3 updates (#27)"
+    "Merge experimental updates and public release updater"
   ]
 }
