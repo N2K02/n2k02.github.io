@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-1145",
-  "versionName": "experimental-pr-65-run-1145",
-  "versionCode": 101145,
-  "apkName": "AAYoutube-10.0-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-65-run-1145/AAYoutube-10.0-experimental.1.apk",
-  "apkSize": 27028782,
-  "sha256": "1edbf67b5ecb6cbbf26c788d98000073210659c20c5bfa2cea36513109494adf",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-65-run-1145",
+  "tag": "experimental-pr-65-run-1146",
+  "versionName": "experimental-pr-65-run-1146",
+  "versionCode": 101146,
+  "apkName": "AAYoutube-10.0-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-65-run-1146/AAYoutube-10.0-experimental.2.apk",
+  "apkSize": 27061550,
+  "sha256": "8410fb0528c90434c9912c870031e63b3118056b57ef6007baffa8f7f50f60bb",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-65-run-1146",
   "notes": [
+    "WebView speed: background Chromium start-up, YouTube preconnect, instant Back and pre-drawn feed on the browse page, renderer priority (androidx.webkit 1.18)",
     "Mini player: switch quality only after 60 s and only when it saves at least two tiers (fewer stream reloads)"
   ]
 }
