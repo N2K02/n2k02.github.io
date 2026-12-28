@@ -1,18 +1,20 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-1149",
-  "versionName": "experimental-pr-65-run-1149",
-  "versionCode": 101149,
-  "apkName": "AAYoutube-10.0-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-65-run-1149/AAYoutube-10.0-experimental.4.apk",
+  "tag": "experimental-pr-66-run-1153",
+  "versionName": "experimental-pr-66-run-1153",
+  "versionCode": 101153,
+  "apkName": "AAYoutube-10.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-66-run-1153/AAYoutube-10.1-experimental.1.apk",
   "apkSize": 27061550,
-  "sha256": "9f5771e6896feba0315c559403d560a9a00bec430bbf7c079c0a6ac1f9080fbe",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-65-run-1149",
+  "sha256": "4e29712509c194a339fc5a97d56991014a161d9464606316a96e3dbfa81b8bed",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-66-run-1153",
   "notes": [
-    "Follow the car screen's theme in its tests",
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20), not on the car screen",
-    "Browse page: feed previews never load a stream (no hidden hardware decoder or video download beside the mini player)",
-    "WebView speed: background Chromium start-up, YouTube preconnect, instant Back and pre-drawn feed on the browse page, renderer priority (androidx.webkit 1.18)",
-    "Mini player: switch quality only after 60 s and only when it saves at least two tiers (fewer stream reloads)"
+    "Keep the source checks in step with the new lyrics and screen-off rules",
+    "Import what the sleep timer page uses",
+    "Measure battery-related work with a stand-in video page",
+    "Use less battery with the screen off and with lyrics open",
+    "Answer the first-start question before the measured video",
+    "Start the measured video reliably",
+    "Measure battery-related work against a released version on the emulator"
   ]
 }
