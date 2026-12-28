@@ -1,18 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-64-run-1143",
-  "versionName": "experimental-pr-64-run-1143",
-  "versionCode": 101143,
-  "apkName": "AAYoutube-9.9-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-64-run-1143/AAYoutube-9.9-experimental.4.apk",
+  "tag": "experimental-pr-65-run-1145",
+  "versionName": "experimental-pr-65-run-1145",
+  "versionCode": 101145,
+  "apkName": "AAYoutube-10.0-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-65-run-1145/AAYoutube-10.0-experimental.1.apk",
   "apkSize": 27028782,
-  "sha256": "d46653b2d946287eb46118ed2e6c4ec45bb3c75408fa7588e2cdab9e9ef6ad02",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-64-run-1143",
+  "sha256": "1edbf67b5ecb6cbbf26c788d98000073210659c20c5bfa2cea36513109494adf",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-65-run-1145",
   "notes": [
-    "Quality switches in the visible player (mini/full) no longer pass for another app's media: no held playback after a mini-player tier change",
-    "Fix black mini player and PiP: the watch-page placeholder (and any element over the video) no longer covers the video",
-    "WebView health check: stale/old/missing-feature notice in Settings and Info, Update WebView button (stable Play Store page)",
-    "Black PiP compositing check rename; lint fixes: API-safe display lookup, video-fit button scope, Compose state reads, SABR opt-ins",
-    "Fix black PiP when frames decode but never reach the window; add non-blocking lint report"
+    "Mini player: switch quality only after 60 s and only when it saves at least two tiers (fewer stream reloads)"
   ]
 }
