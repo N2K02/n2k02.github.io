@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.2",
-  "versionName": "v7.2",
-  "versionCode": 100247,
-  "apkName": "NetSpeed-7.2.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/v7.2/NetSpeed-7.2.apk",
+  "tag": "v7.3",
+  "versionName": "v7.3",
+  "versionCode": 100251,
+  "apkName": "NetSpeed-7.3.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/v7.3/NetSpeed-7.3.apk",
   "apkSize": 1281727,
-  "sha256": "7738d5fd525772918a5df951bd4fdf20dc7e9edd06e5d0ed363dadd31bc4ba18",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/v7.2",
+  "sha256": "b1630efb8fa3dd94476b067ecdceb8fbf4a98de521a0f35507b6a8368067a7b2",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/v7.3",
   "notes": [
-    "Data used today and this month, a Quick Settings tile and light vibration feedback (#55)"
+    "Speed meter comes back after full-screen apps (#56)"
   ]
 }
