@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-66-run-1154",
-  "versionName": "experimental-pr-66-run-1154",
-  "versionCode": 101154,
-  "apkName": "AAYoutube-10.1-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-66-run-1154/AAYoutube-10.1-experimental.2.apk",
+  "tag": "experimental-pr-66-run-1155",
+  "versionName": "experimental-pr-66-run-1155",
+  "versionCode": 101155,
+  "apkName": "AAYoutube-10.1-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-66-run-1155/AAYoutube-10.1-experimental.3.apk",
   "apkSize": 27077934,
-  "sha256": "25cfb7aa09390b825ffe2d378f195268c0f98e52a151ae2d997c308a151e5152",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-66-run-1154",
+  "sha256": "06368be54bb98d3004bfc2876326ef23fb1daec8fb6c42837ab5e7e0d9a47c1a",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-66-run-1155",
   "notes": [
+    "Read the emulator's screen again while a page still moves",
     "Check that the picture comes back after the screen was off",
     "Do not decode a video nobody sees, and keep its sound going",
     "Try: tell the web engine that nobody sees the video with the screen off",
@@ -17,7 +18,6 @@
     "Measure on Android 15, where the stand-in page can be trusted",
     "Say why the stand-in page does not load",
     "Keep the source checks in step with the new lyrics and screen-off rules",
-    "Import what the sleep timer page uses",
-    "Measure battery-related work with a stand-in video page"
+    "Import what the sleep timer page uses"
   ]
 }
