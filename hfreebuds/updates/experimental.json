@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-51-run-254",
-  "versionName": "experimental-pr-51-run-254",
-  "versionCode": 100254,
-  "apkName": "HFreebuds-7.5-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-51-run-254/HFreebuds-7.5-experimental.1.apk",
+  "tag": "experimental-pr-51-run-255",
+  "versionName": "experimental-pr-51-run-255",
+  "versionCode": 100255,
+  "apkName": "HFreebuds-7.5-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-51-run-255/HFreebuds-7.5-experimental.2.apk",
   "apkSize": 20602270,
-  "sha256": "ac953a87287ccc033afb43cd365ffdc03a0d686705e957852c4b1c94f1108983",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-51-run-254",
+  "sha256": "98f685671175d00346c64335e9ce2c11bfc79fd1baeb2d558cee720f62f01f8f",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-51-run-255",
   "notes": [
+    "Shared updater 0.1.49: a finished download is not fetched again",
     "Smart noise control never overrides a noise mode picked while connecting"
   ]
 }

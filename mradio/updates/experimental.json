@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-436",
-  "versionName": "experimental-pr-58-run-436",
-  "versionCode": 100436,
-  "apkName": "MRadio-8.2-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-58-run-436/MRadio-8.2-experimental.3.apk",
+  "tag": "experimental-pr-58-run-437",
+  "versionName": "experimental-pr-58-run-437",
+  "versionCode": 100437,
+  "apkName": "MRadio-8.2-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-58-run-437/MRadio-8.2-experimental.4.apk",
   "apkSize": 25134943,
-  "sha256": "b1bc5211e5a2407fed63339f8bee14c0bc1c6bf2ef060d1d1a29d734e07ec2a3",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-58-run-436",
+  "sha256": "15a17941fcec3ec46e8ecc3120e06ace75dbff01850057d73d299f86ed9b0284",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-58-run-437",
   "notes": [
+    "Shared updater 0.1.49: a finished download is not fetched again",
     "Repeat the test call while the emulated phone network starts",
     "Check in the emulator that the alarm isn't muted",
     "The radio alarm rings at the alarm volume, also with media muted or during a call"

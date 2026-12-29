@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v8.1",
-  "versionName": "v8.1",
-  "versionCode": 100433,
-  "apkName": "MRadio-8.1.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v8.1/MRadio-8.1.apk",
-  "apkSize": 2823282,
-  "sha256": "8df1a983a536f32e37f0b346728cb7e1c94bfbdb272f7e19f21e3cc414d8310b",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v8.1",
+  "tag": "v8.2",
+  "versionName": "v8.2",
+  "versionCode": 100438,
+  "apkName": "MRadio-8.2.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v8.2/MRadio-8.2.apk",
+  "apkSize": 2839666,
+  "sha256": "06d697eff804d97a832c1f183b8914dca8c405aad795b99acded5dd03e0e5ba4",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v8.2",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#57)"
+    "The radio alarm rings at the alarm volume, also with media muted or during a call (#58)"
   ]
 }

@@ -1,18 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-51-run-220",
-  "versionName": "experimental-pr-51-run-220",
-  "versionCode": 100220,
-  "apkName": "PixelCast-6.8-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-51-run-220/PixelCast-6.8-experimental.5.apk",
+  "tag": "experimental-pr-52-run-222",
+  "versionName": "experimental-pr-52-run-222",
+  "versionCode": 100222,
+  "apkName": "PixelCast-6.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-52-run-222/PixelCast-6.9-experimental.1.apk",
   "apkSize": 31650226,
-  "sha256": "a98ce3796c55f04d8a25e37ebf028e6a313b914219273200a741694f09490427",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-51-run-220",
+  "sha256": "32adf1fcf1829185d381a1c37f5d18d340d0a01fdf74e292403c0e3609fba2f8",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-52-run-222",
   "notes": [
-    "The phone can't fall asleep just as the TV plays on",
-    "A cast paused for long stays visible in the notifications",
-    "Emulator check: press Play in the notification after the long pause",
-    "A long pause survives Android's 10-minute limit for paused media",
-    "A paused cast no longer keeps the phone awake for hours"
+    "Restore safe automatic merged branch cleanup"
   ]
 }

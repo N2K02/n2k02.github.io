@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-118-run-1495",
-  "versionName": "9.3-experimental.1",
-  "versionCode": 101495,
-  "apkName": "VREC-9.3-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-118-run-1495/VREC-9.3-experimental.1.apk",
-  "apkSize": 21557070,
-  "sha256": "81627be434022f6b49ece24b122e828028d2fcbcb24a99f2aeca2f97465527a1",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-118-run-1495",
+  "tag": "experimental-pr-118-run-1496",
+  "versionName": "9.3-experimental.2",
+  "versionCode": 101496,
+  "apkName": "VREC-9.3-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-118-run-1496/VREC-9.3-experimental.2.apk",
+  "apkSize": 21557066,
+  "sha256": "16a6ca74831d16247ded3daa3da900430d6a6b3b00180ec72610258263d4e509",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-118-run-1496",
   "notes": [
+    "Tests for the last look at the end of a run and for previews made during a deletion",
     "Emulator check: repeat a tap that got lost",
     "Clearing the note about a removed original can't fail an import",
     "Deleted recordings stay deleted, and a transcript keeps one language"

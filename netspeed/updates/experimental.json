@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-252",
-  "versionName": "experimental-pr-57-run-252",
-  "versionCode": 100252,
-  "apkName": "NetSpeed-7.4-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-57-run-252/NetSpeed-7.4-experimental.1.apk",
+  "tag": "experimental-pr-57-run-254",
+  "versionName": "experimental-pr-57-run-254",
+  "versionCode": 100254,
+  "apkName": "NetSpeed-7.4-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-57-run-254/NetSpeed-7.4-experimental.3.apk",
   "apkSize": 20307439,
-  "sha256": "a4067538d50d490eb550e05b06f3c362f9d00f26db70fb067a1dbce386c35fe1",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-57-run-252",
+  "sha256": "92ef642edf46101f38b11526a9858697e4b3c8b98641032370f046b2c48663d7",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-57-run-254",
   "notes": [
+    "Restore safe scheduled cleanup of fully merged branches",
+    "Shared updater 0.1.49: a finished download is not fetched again",
     "Data totals say Unavailable instead of zero or an earlier day's total"
   ]
 }

@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v6.7",
-  "versionName": "v6.7",
-  "versionCode": 100215,
-  "apkName": "PixelCast-6.7.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.7/PixelCast-6.7.apk",
+  "tag": "v6.8",
+  "versionName": "v6.8",
+  "versionCode": 100221,
+  "apkName": "PixelCast-6.8.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.8/PixelCast-6.8.apk",
   "apkSize": 11428502,
-  "sha256": "9066c5fbdd4fdf4dcffecced64e35ca2438feadc0e6aec9e8afc83b58ac0c3a3",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.7",
+  "sha256": "e5b98e08f4471c2d5b0e9535dbe60678764d07d946a9cae25f1f2099cf2d71b1",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.8",
   "notes": [
-    "Updates are a much smaller download (#50)"
+    "A paused cast lets the phone sleep (#51)"
   ]
 }

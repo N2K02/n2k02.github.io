@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1177",
-  "versionName": "experimental-pr-67-run-1177",
-  "versionCode": 101177,
-  "apkName": "AAYoutube-10.2-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1177/AAYoutube-10.2-experimental.15.apk",
+  "tag": "experimental-pr-67-run-1179",
+  "versionName": "experimental-pr-67-run-1179",
+  "versionCode": 101179,
+  "apkName": "AAYoutube-10.2-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1179/AAYoutube-10.2-experimental.17.apk",
   "apkSize": 24173741,
-  "sha256": "8aa4f77572db57c053c76a1db31a7dc373e827dc7d46333bfdbac9036a179458",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1177",
+  "sha256": "bccc114c4ddd0fea38bfa54d84684a4f74384947ba490f27a87a512d025eea8e",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1179",
   "notes": [
+    "Restore safe scheduled cleanup of fully merged branches",
+    "A change of player also survives a second change, a skip and Pause right after it",
+    "The check's clock may start anew between two looks",
     "The contract test looks for the shown state where it is decided now",
     "The check's clock survives the app's log, which takes long numbers out",
     "The player that waits for the old one stays still when its speed is set, and the check reads the position from the page",
     "A lost player goes on from where the video was, not from its last report",
     "Contract tests know the new change-over",
     "A change of player neither skips nor repeats: the new one meets the old one first, and old position reports are brought up to date",
-    "Show Play as soon as another app is heard, not only once the wait for it is decided",
-    "Check on the emulator that the picture is there in every size of the window",
-    "Show Play, not a loading sign, while another app has the sound",
-    "Small window: measure what its drawing costs, and draw the player in a layer of its own"
+    "Show Play as soon as another app is heard, not only once the wait for it is decided"
   ]
 }

@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-93-run-644",
-  "versionName": "experimental-pr-93-run-644",
-  "versionCode": 100644,
-  "apkName": "PCL-8.3-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-93-run-644/PCL-8.3-experimental.1.apk",
+  "tag": "experimental-pr-94-run-646",
+  "versionName": "experimental-pr-94-run-646",
+  "versionCode": 100646,
+  "apkName": "PCL-8.4-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-94-run-646/PCL-8.4-experimental.1.apk",
   "apkSize": 20746153,
-  "sha256": "6a5b7d9b2a02cc986e71ff8a968f207bbbf70db8e685330b6d41fe96356d8387",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-93-run-644",
+  "sha256": "1c2434ad2fd684c40de191ed79b27b62f79789c76696307bca8e1582308e8890",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-94-run-646",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
+    "Restore safe automatic cleanup for fully merged branches"
   ]
 }
