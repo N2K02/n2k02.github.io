@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-51-run-217",
-  "versionName": "experimental-pr-51-run-217",
-  "versionCode": 100217,
-  "apkName": "PixelCast-6.8-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-51-run-217/PixelCast-6.8-experimental.2.apk",
+  "tag": "experimental-pr-51-run-218",
+  "versionName": "experimental-pr-51-run-218",
+  "versionCode": 100218,
+  "apkName": "PixelCast-6.8-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-51-run-218/PixelCast-6.8-experimental.3.apk",
   "apkSize": 31650226,
-  "sha256": "8bca45fa214fe5262e725661b24456ff0655c6ee800301ab13ab8b1ee96a9cbf",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-51-run-217",
+  "sha256": "607b7659af89d97683f7e690a25df4ce1bf1ae60f5386e44e27a6b0d0d68e95a",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-51-run-218",
   "notes": [
+    "Emulator check: press Play in the notification after the long pause",
     "A long pause survives Android's 10-minute limit for paused media",
     "A paused cast no longer keeps the phone awake for hours"
   ]
