@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v4.4",
-  "versionName": "v4.4",
-  "versionCode": 100179,
-  "apkName": "MovieTogether-4.4.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/v4.4/MovieTogether-4.4.apk",
+  "tag": "v4.5",
+  "versionName": "v4.5",
+  "versionCode": 100183,
+  "apkName": "MovieTogether-4.5.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/v4.5/MovieTogether-4.5.apk",
   "apkSize": 13599655,
-  "sha256": "37f7d7c27458f4a37e88a58483c331010df34bcbad401c601e248f53ed536671",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/v4.4",
+  "sha256": "5449fdbed99d8d203f627cba901473ed3ebcc07c49e0568f5a32b8fd87c73f8d",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/v4.5",
   "notes": [
+    "A finished movie no longer starts again by itself (#40)",
     "Updates are a much smaller download (#39)",
     "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)",
     "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#37)",
@@ -17,7 +18,6 @@
     "ci: daily APK, artifact, run, tag and cache retention (#33)",
     "chore(deps): upgrade N2K02 theme and updater packages (#32)",
     "build(deps): bump the all-dependencies group with 4 updates (#31)",
-    "CI: standardized stable and experimental APK release names (#30)",
-    "CI: ensure stable APK build after automated main merge (#29)"
+    "CI: standardized stable and experimental APK release names (#30)"
   ]
 }

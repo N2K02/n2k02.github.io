@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v8.5",
-  "versionName": "v8.5",
-  "versionCode": 100270,
-  "apkName": "PBar-8.5.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.5/PBar-8.5.apk",
+  "tag": "v8.6",
+  "versionName": "v8.6",
+  "versionCode": 100272,
+  "apkName": "PBar-8.6.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.6/PBar-8.6.apk",
   "apkSize": 1560356,
-  "sha256": "a1f0939c56f101a4bbd1eb0963887c5a6ad5a43a18af9933aa074cbf49655efd",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.5",
+  "sha256": "f3f59676326d8abc0b932d9ebe252c28311f2a9d133dbab2ef1d50c70b9bdd1d",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.6",
   "notes": [
-    "The bar no longer redraws more and more during a song (#80)"
+    "Small jumps in short videos show on the bar (#81)"
   ]
 }
