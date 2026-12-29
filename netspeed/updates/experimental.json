@@ -1,16 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-56-run-250",
-  "versionName": "experimental-pr-56-run-250",
-  "versionCode": 100250,
-  "apkName": "NetSpeed-7.3-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-56-run-250/NetSpeed-7.3-experimental.3.apk",
+  "tag": "experimental-pr-57-run-252",
+  "versionName": "experimental-pr-57-run-252",
+  "versionCode": 100252,
+  "apkName": "NetSpeed-7.4-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-57-run-252/NetSpeed-7.4-experimental.1.apk",
   "apkSize": 20307439,
-  "sha256": "860979a912da807e67fddc8e707e04a70df33dbf47250e78f6f2c39b6d3cabb7",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-56-run-250",
+  "sha256": "a4067538d50d490eb550e05b06f3c362f9d00f26db70fb067a1dbce386c35fe1",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-57-run-252",
   "notes": [
-    "ci: take the previous version through the same meter steps, lock screen included",
-    "ci: check updates from the stable releases that still have an APK",
-    "Speed meter comes back after full-screen apps"
+    "Data totals say Unavailable instead of zero or an earlier day's total"
   ]
 }

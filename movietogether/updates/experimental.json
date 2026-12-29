@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-40-run-180",
-  "versionName": "experimental-pr-40-run-180",
-  "versionCode": 100180,
-  "apkName": "MovieTogether-4.5-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-40-run-180/MovieTogether-4.5-experimental.1.apk",
+  "tag": "experimental-pr-40-run-182",
+  "versionName": "experimental-pr-40-run-182",
+  "versionCode": 100182,
+  "apkName": "MovieTogether-4.5-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-40-run-182/MovieTogether-4.5-experimental.3.apk",
   "apkSize": 38226439,
-  "sha256": "2ebccd14e1845a41400cd5f5666af7a747af728048dec5ea2c3e9eca50b41de9",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-40-run-180",
+  "sha256": "8a859c86c012929a1ee1c6233985f2d49383607613535adcd2f20fddf951bdec",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-40-run-182",
   "notes": [
+    "Emulator check: drag the movie to its end like a person does",
+    "Emulator check: go near the end without counting pixels",
     "A finished movie no longer starts again by itself",
     "Updates are a much smaller download (#39)",
     "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)",
@@ -16,8 +18,6 @@
     "Rooms work on Android 17, phones stay in step, subtitles made on the phone (#36)",
     "Use main push as the only automatic stable APK trigger (#34)",
     "ci: daily APK, artifact, run, tag and cache retention (#33)",
-    "chore(deps): upgrade N2K02 theme and updater packages (#32)",
-    "build(deps): bump the all-dependencies group with 4 updates (#31)",
-    "CI: standardized stable and experimental APK release names (#30)"
+    "chore(deps): upgrade N2K02 theme and updater packages (#32)"
   ]
 }

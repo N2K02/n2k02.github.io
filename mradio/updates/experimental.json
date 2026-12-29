@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-432",
-  "versionName": "experimental-pr-57-run-432",
-  "versionCode": 100432,
-  "apkName": "MRadio-8.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-57-run-432/MRadio-8.1-experimental.1.apk",
-  "apkSize": 25118559,
-  "sha256": "e3002bda72cde4e1ea13e122a55537a88de78d7dd1cb277a00d4ff739ed7e84e",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-57-run-432",
+  "tag": "experimental-pr-58-run-436",
+  "versionName": "experimental-pr-58-run-436",
+  "versionCode": 100436,
+  "apkName": "MRadio-8.2-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-58-run-436/MRadio-8.2-experimental.3.apk",
+  "apkSize": 25134943,
+  "sha256": "b1bc5211e5a2407fed63339f8bee14c0bc1c6bf2ef060d1d1a29d734e07ec2a3",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-58-run-436",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
+    "Repeat the test call while the emulated phone network starts",
+    "Check in the emulator that the alarm isn't muted",
+    "The radio alarm rings at the alarm volume, also with media muted or during a call"
   ]
 }
