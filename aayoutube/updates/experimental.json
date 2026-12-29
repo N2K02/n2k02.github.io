@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1166",
-  "versionName": "experimental-pr-67-run-1166",
-  "versionCode": 101166,
-  "apkName": "AAYoutube-10.2-experimental.8.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1166/AAYoutube-10.2-experimental.8.apk",
+  "tag": "experimental-pr-67-run-1167",
+  "versionName": "experimental-pr-67-run-1167",
+  "versionCode": 101167,
+  "apkName": "AAYoutube-10.2-experimental.9.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1167/AAYoutube-10.2-experimental.9.apk",
   "apkSize": 24153261,
-  "sha256": "89a436f6644b527cdef693fa46616d4d6937e61aa40ff491a0052b384c007672",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1166",
+  "sha256": "f22d5b58aa0e1c70376186e4a4213492dc6fc642d8c0ef6a6bc79d6d99bbdb38",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1167",
   "notes": [
+    "Let YouTube's hidden page follow the video once a second",
     "Sound check: a call may not silence the video for longer than it lasts",
     "Play on as soon as Android gives the sound back after a call",
     "Sound check: tell Android's own wait after a call from the app's",
@@ -17,7 +18,6 @@
     "Keep YouTube's player out of the switch, and try the saving again when the video plays",
     "Update the two contracts that named the removed switch and the old codec cleanup",
     "Background play without decoding is built in: no native audio options, no second player",
-    "Measure the sound with a small picture",
-    "Record the sound inside Android"
+    "Measure the sound with a small picture"
   ]
 }

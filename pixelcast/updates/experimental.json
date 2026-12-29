@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-49-run-212",
-  "versionName": "experimental-pr-49-run-212",
-  "versionCode": 100212,
-  "apkName": "PixelCast-6.6-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-49-run-212/PixelCast-6.6-experimental.1.apk",
-  "apkSize": 50344370,
-  "sha256": "12bb23504539fba193a4fc9013996588df9fd2d418b5a21e68b9504aaf979b35",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-49-run-212",
+  "tag": "experimental-pr-51-run-216",
+  "versionName": "experimental-pr-51-run-216",
+  "versionCode": 100216,
+  "apkName": "PixelCast-6.8-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-51-run-216/PixelCast-6.8-experimental.1.apk",
+  "apkSize": 31650226,
+  "sha256": "6a3a284d5d047059be17b4c7d07b05b355bea8507943f7b5f67a71d2192cd601",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-51-run-216",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
+    "A paused cast no longer keeps the phone awake for hours"
   ]
 }
