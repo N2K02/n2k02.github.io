@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-79-run-266",
-  "versionName": "experimental-pr-79-run-266",
-  "versionCode": 100266,
-  "apkName": "PBar-8.4-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-79-run-266/PBar-8.4-experimental.1.apk",
+  "tag": "experimental-pr-79-run-267",
+  "versionName": "experimental-pr-79-run-267",
+  "versionCode": 100267,
+  "apkName": "PBar-8.4-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-79-run-267/PBar-8.4-experimental.2.apk",
   "apkSize": 20618980,
-  "sha256": "ec6954b2640037928ed1381b90780ab89b9b06d07565a16e62499a0d8c37cf7a",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-79-run-266",
+  "sha256": "b126bcc3c0743d3cae31fc201d4fe0371a5ccdfd630aadc38ffa4e0d4a29d05d",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-79-run-267",
   "notes": [
+    "Check screen-off work against a limit, not a ratio of two tiny numbers",
     "Stop background work that nobody sees"
   ]
 }

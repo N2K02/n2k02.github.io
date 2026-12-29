@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v8.3",
-  "versionName": "v8.3",
-  "versionCode": 100265,
-  "apkName": "PBar-8.3.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.3/PBar-8.3.apk",
+  "tag": "v8.4",
+  "versionName": "v8.4",
+  "versionCode": 100268,
+  "apkName": "PBar-8.4.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.4/PBar-8.4.apk",
   "apkSize": 1560356,
-  "sha256": "d56349b173afd078cf6af8a64b203d23ea768d71c8a5361f8705bd7e5b469e07",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.3",
+  "sha256": "893af1f710a0831fcf58d5cb93070aa4df9fbad83f3571df228fe6036223a79d",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.4",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#78)"
+    "Stop background work that nobody sees (#79)"
   ]
 }
