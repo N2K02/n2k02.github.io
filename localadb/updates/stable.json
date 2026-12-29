@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v4.5",
-  "versionName": "v4.5",
-  "versionCode": 100427,
-  "apkName": "LocalAdb-4.5.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.5/LocalAdb-4.5.apk",
+  "tag": "v4.6",
+  "versionName": "v4.6",
+  "versionCode": 100429,
+  "apkName": "LocalAdb-4.6.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.6/LocalAdb-4.6.apk",
   "apkSize": 17639166,
-  "sha256": "c81f7f698936a2249910303023bb8e23b4ebb33f370332b828f8ac07dbc621ff",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.5",
+  "sha256": "244752cd369d9b9191bd52bae50b38718a48650613c216f1fa40bfbd214b4013",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.6",
   "notes": [
-    "Emulator tests: type only once the field is ready (#44)",
-    "Start on boot: report only a Shizuku that answers, and wait for late Wireless debugging (#43)"
+    "Use shared updater 0.1.49 (#46)",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#45)"
   ]
 }
