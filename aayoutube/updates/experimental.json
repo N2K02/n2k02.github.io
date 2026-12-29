@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1164",
-  "versionName": "experimental-pr-67-run-1164",
-  "versionCode": 101164,
-  "apkName": "AAYoutube-10.2-experimental.7.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1164/AAYoutube-10.2-experimental.7.apk",
+  "tag": "experimental-pr-67-run-1166",
+  "versionName": "experimental-pr-67-run-1166",
+  "versionCode": 101166,
+  "apkName": "AAYoutube-10.2-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1166/AAYoutube-10.2-experimental.8.apk",
   "apkSize": 24153261,
-  "sha256": "31efab77d5e29bb0270e5297651c9da34ae0dfa9078e67963df00a5f3d210d41",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1164",
+  "sha256": "89a436f6644b527cdef693fa46616d4d6937e61aa40ff491a0052b384c007672",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1166",
   "notes": [
+    "Sound check: a call may not silence the video for longer than it lasts",
+    "Play on as soon as Android gives the sound back after a call",
+    "Sound check: tell Android's own wait after a call from the app's",
     "Emulator check: the native audio page is gone from Settings",
     "Hide a new stream only once the browser can stop its decoder",
     "Keep YouTube's player out of the switch, and try the saving again when the video plays",
     "Update the two contracts that named the removed switch and the old codec cleanup",
     "Background play without decoding is built in: no native audio options, no second player",
     "Measure the sound with a small picture",
-    "Record the sound inside Android",
-    "Record the sound with the emulator's own capture",
-    "Let the sound checks run side by side",
-    "Record the emulator's sound through its file output"
+    "Record the sound inside Android"
   ]
 }
