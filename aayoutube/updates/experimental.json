@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1158",
-  "versionName": "experimental-pr-67-run-1158",
-  "versionCode": 101158,
-  "apkName": "AAYoutube-10.2-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1158/AAYoutube-10.2-experimental.2.apk",
+  "tag": "experimental-pr-67-run-1159",
+  "versionName": "experimental-pr-67-run-1159",
+  "versionCode": 101159,
+  "apkName": "AAYoutube-10.2-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1159/AAYoutube-10.2-experimental.3.apk",
   "apkSize": 27082030,
-  "sha256": "c8e73bc5fb95bdef4629f3b90814fa4fe3628eee66edace40e8d0b973f47cd85",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1158",
+  "sha256": "44ebefdc64dd4ca72f19e958199293f4052eea1e2b193d4bee2757f4348e6ed9",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1159",
   "notes": [
+    "Record the emulator's sound through its file output",
+    "Test that the background leaves a playing stream alone",
     "Never change a playing stream in the background, and measure the gaps in the sound",
     "Keep the unseen video undecoded when another stream starts, and its sound without a gap"
   ]
