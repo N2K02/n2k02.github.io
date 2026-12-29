@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v8.6",
-  "versionName": "v8.6",
-  "versionCode": 100272,
-  "apkName": "PBar-8.6.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.6/PBar-8.6.apk",
+  "tag": "v8.7",
+  "versionName": "v8.7",
+  "versionCode": 100275,
+  "apkName": "PBar-8.7.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.7/PBar-8.7.apk",
   "apkSize": 1560356,
-  "sha256": "f3f59676326d8abc0b932d9ebe252c28311f2a9d133dbab2ef1d50c70b9bdd1d",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.6",
+  "sha256": "dcd1675383cb518f66b383b2be5667674afa99383dea286672581ce524662644",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.7",
   "notes": [
-    "Small jumps in short videos show on the bar (#81)"
+    "Use shared updater 0.1.49 (#82)",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#83)"
   ]
 }

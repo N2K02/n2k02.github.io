@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v10.8",
-  "versionName": "v10.8",
-  "versionCode": 100445,
-  "apkName": "SpeedTester-10.8.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.8/SpeedTester-10.8.apk",
+  "tag": "v10.9",
+  "versionName": "v10.9",
+  "versionCode": 100447,
+  "apkName": "SpeedTester-10.9.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.9/SpeedTester-10.9.apk",
   "apkSize": 2965550,
-  "sha256": "33812d90126ad1aea94c202028111be34c41e2a787ca0588943bbf22a6222a18",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.8",
+  "sha256": "9f08ac05967fb7101d614134fc43b0bb275fdf7ffc09f62c0825e4f212810da6",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.9",
   "notes": [
-    "A cancelled tile unlock can't start a speed test later (#63)"
+    "Fix merged branch cleanup on trusted main pushes (#65)",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#64)"
   ]
 }

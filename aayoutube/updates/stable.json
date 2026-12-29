@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v10.2",
-  "versionName": "v10.2",
-  "versionCode": 101181,
-  "apkName": "AAYoutube-10.2.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v10.2/AAYoutube-10.2.apk",
+  "tag": "v10.3",
+  "versionName": "v10.3",
+  "versionCode": 101183,
+  "apkName": "AAYoutube-10.3.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v10.3/AAYoutube-10.3.apk",
   "apkSize": 16714747,
-  "sha256": "f4601ca77583777ba032858b65002c5c33bbcf13a6ffe87507424942083c9820",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v10.2",
+  "sha256": "51cec3c916589f2bdae78c87852e6fb412980acb0fedf0b595434d2081ca66fd",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v10.3",
   "notes": [
-    "Smooth sound in the background and on Android Auto, and the next video with the screen off (#67)"
+    "Use shared updater 0.1.49 (#69)",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#68)"
   ]
 }

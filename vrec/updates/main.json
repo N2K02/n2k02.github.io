@@ -1,15 +1,16 @@
 {
   "channel": "stable",
-  "tag": "v9.3",
-  "versionName": "9.3",
-  "versionCode": 101498,
-  "apkName": "VREC-9.3.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.3/VREC-9.3.apk",
-  "apkSize": 21557030,
-  "sha256": "317e6184a6023e073306d4ffa1a04426014ada8e2e0486f08ba9da3d412d2cb4",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.3",
+  "tag": "v9.4",
+  "versionName": "9.4",
+  "versionCode": 101500,
+  "apkName": "VREC-9.4.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.4/VREC-9.4.apk",
+  "apkSize": 21557282,
+  "sha256": "5b69df5b0b45f4a3cddb97202871f4c699b8e193584b61fd3ce81a5c025a53c6",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.4",
   "notes": [
-    "Deleted recordings stay deleted, and a transcript keeps one language (#118)"
+    "Use shared updater 0.1.49 (#120)",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#119)"
   ],
   "backends": [
     "adb",

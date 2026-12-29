@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v7.0",
-  "versionName": "v7.0",
-  "versionCode": 100261,
-  "apkName": "BCam-7.0.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v7.0/BCam-7.0.apk",
+  "tag": "v7.1",
+  "versionName": "v7.1",
+  "versionCode": 100264,
+  "apkName": "BCam-7.1.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v7.1/BCam-7.1.apk",
   "apkSize": 9093435,
-  "sha256": "56286bf4669b459396a84a7c43706bf9d25bd256f181a09bc4803195cf68e7c0",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v7.0",
+  "sha256": "19f98abd7f7d06199d9e83e831debda062678c159ca11bd21f9214c626b93ff2",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v7.1",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#53)"
+    "Use shared updater 0.1.49 (#54)",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#55)"
   ]
 }

@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v7.4",
-  "versionName": "v7.4",
-  "versionCode": 100255,
-  "apkName": "NetSpeed-7.4.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/v7.4/NetSpeed-7.4.apk",
+  "tag": "v7.5",
+  "versionName": "v7.5",
+  "versionCode": 100257,
+  "apkName": "NetSpeed-7.5.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/v7.5/NetSpeed-7.5.apk",
   "apkSize": 1281727,
-  "sha256": "2d713ec0c4945e80ea6f0f4fe35fbdebcb4f7935d538a7b01013b5e33c3163a5",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/v7.4",
+  "sha256": "c53b2d39dea1168bf263904582695d9e9bc951b3fb066c58cc12e634f029fafb",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/v7.5",
   "notes": [
-    "Data totals say Unavailable instead of zero or an earlier day's total (#57)"
+    "Fix merged branch cleanup on trusted main pushes (#59)",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#58)"
   ]
 }

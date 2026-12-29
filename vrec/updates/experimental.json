@@ -1,19 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-118-run-1497",
-  "versionName": "9.3-experimental.3",
-  "versionCode": 101497,
-  "apkName": "VREC-9.3-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-118-run-1497/VREC-9.3-experimental.3.apk",
-  "apkSize": 21557066,
-  "sha256": "0e34a9ed05798e3061d747b7788ef61091a62fc12db4c1bba2bd6b7be2c39c9e",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-118-run-1497",
+  "tag": "experimental-pr-120-run-1499",
+  "versionName": "9.4-experimental.1",
+  "versionCode": 101499,
+  "apkName": "VREC-9.4-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-120-run-1499/VREC-9.4-experimental.1.apk",
+  "apkSize": 21557322,
+  "sha256": "19ccf8f43c29b3cb24a6238eeaa2f3a155059908d099fa3b06a8c20d10623090",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-120-run-1499",
   "notes": [
-    "Restore safe scheduled cleanup of fully merged branches",
-    "Tests for the last look at the end of a run and for previews made during a deletion",
-    "Emulator check: repeat a tap that got lost",
-    "Clearing the note about a removed original can't fail an import",
-    "Deleted recordings stay deleted, and a transcript keeps one language"
+    "Use shared updater 0.1.49",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#119)"
   ],
   "backends": [
     "adb",

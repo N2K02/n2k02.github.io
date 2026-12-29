@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v6.8",
-  "versionName": "v6.8",
-  "versionCode": 100221,
-  "apkName": "PixelCast-6.8.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.8/PixelCast-6.8.apk",
+  "tag": "v6.9",
+  "versionName": "v6.9",
+  "versionCode": 100224,
+  "apkName": "PixelCast-6.9.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.9/PixelCast-6.9.apk",
   "apkSize": 11428502,
-  "sha256": "e5b98e08f4471c2d5b0e9535dbe60678764d07d946a9cae25f1f2099cf2d71b1",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.8",
+  "sha256": "1100bd9432fe3bbb49a6d5b8eddc4e9a707d4fd3d16ace61c49959907f4bf962",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.9",
   "notes": [
-    "A paused cast lets the phone sleep (#51)"
+    "Use shared updater 0.1.49 (#52)",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#53)"
   ]
 }

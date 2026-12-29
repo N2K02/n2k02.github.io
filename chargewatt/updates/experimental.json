@@ -1,15 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-28-run-160",
-  "versionName": "experimental-pr-28-run-160",
-  "versionCode": 100160,
-  "apkName": "ChargeWatt-3.3-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-28-run-160/ChargeWatt-3.3-experimental.1.apk",
+  "tag": "experimental-pr-28-run-161",
+  "versionName": "experimental-pr-28-run-161",
+  "versionCode": 100161,
+  "apkName": "ChargeWatt-3.3-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-28-run-161/ChargeWatt-3.3-experimental.2.apk",
   "apkSize": 1365485,
-  "sha256": "343581238ff340b20345960241a201f0d37fb714aabe77c071c3f0b7f42cc719",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-28-run-160",
+  "sha256": "8247fc52f76d791c03a1e1ef9be361924e6c3df19e2e58b73f59068bed3c9f03",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-28-run-161",
   "notes": [
-    "Merge 05cda23a0bd96d6d390cf62c4c9a3276502732e5 into 3ec3faead2918bc90ac9a3159a97d2770127a329",
+    "Merge 3f2d60cbf5733699edd3d44e1ebe6ab7ed86005b into e8a870c74265f77fe58e39bda79d0479b43f2ed8",
+    "Use shared updater 0.1.49",
+    "Merge main into the experimental branch",
     "Restore safe automatic merged branch cleanup"
   ]
 }
