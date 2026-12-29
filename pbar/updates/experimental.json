@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-80-run-269",
-  "versionName": "experimental-pr-80-run-269",
-  "versionCode": 100269,
-  "apkName": "PBar-8.5-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-80-run-269/PBar-8.5-experimental.1.apk",
+  "tag": "experimental-pr-81-run-271",
+  "versionName": "experimental-pr-81-run-271",
+  "versionCode": 100271,
+  "apkName": "PBar-8.6-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-81-run-271/PBar-8.6-experimental.1.apk",
   "apkSize": 20618980,
-  "sha256": "727d79f1f11d684de6798bb938d5f22f9b3ee089b80ea43961746e03a0ecce03",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-80-run-269",
+  "sha256": "4c3ef5488ff068728c91234682835d025d0f3ae3da7a5b4872b39092e5bad4cc",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-81-run-271",
   "notes": [
-    "The bar no longer redraws more and more during a song"
+    "Small jumps in short videos show on the bar"
   ]
 }

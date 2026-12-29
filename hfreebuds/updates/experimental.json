@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-252",
-  "versionName": "experimental-pr-50-run-252",
-  "versionCode": 100252,
-  "apkName": "HFreebuds-7.4-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-50-run-252/HFreebuds-7.4-experimental.1.apk",
-  "apkSize": 20585886,
-  "sha256": "9e5c10ef64f9c7908911e057e4b1f9317fc8d3954db43d7ca3377e8d5dd52cb6",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-50-run-252",
+  "tag": "experimental-pr-51-run-254",
+  "versionName": "experimental-pr-51-run-254",
+  "versionCode": 100254,
+  "apkName": "HFreebuds-7.5-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-51-run-254/HFreebuds-7.5-experimental.1.apk",
+  "apkSize": 20602270,
+  "sha256": "ac953a87287ccc033afb43cd365ffdc03a0d686705e957852c4b1c94f1108983",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-51-run-254",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
+    "Smart noise control never overrides a noise mode picked while connecting"
   ]
 }

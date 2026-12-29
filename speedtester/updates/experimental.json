@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-62-run-437",
-  "versionName": "experimental-pr-62-run-437",
-  "versionCode": 100437,
-  "apkName": "SpeedTester-10.7-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-62-run-437/SpeedTester-10.7-experimental.1.apk",
+  "tag": "experimental-pr-63-run-439",
+  "versionName": "experimental-pr-63-run-439",
+  "versionCode": 100439,
+  "apkName": "SpeedTester-10.8-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-63-run-439/SpeedTester-10.8-experimental.1.apk",
   "apkSize": 2965550,
-  "sha256": "c2223b49a7ec427fd064813d00d1f553dbb97692cefc6cfd52eb0a9640fc84eb",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-62-run-437",
+  "sha256": "1e8cfb50b818e96bd262261a5802e2cb2c004ea3c477fdebf7d93cf05bcdb3ad",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-63-run-439",
   "notes": [
-    "Quick Settings tile that starts a speed test in one tap, light vibration feedback"
+    "A cancelled tile unlock can't start a speed test later"
   ]
 }
