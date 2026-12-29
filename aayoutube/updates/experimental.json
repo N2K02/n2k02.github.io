@@ -1,23 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-66-run-1155",
-  "versionName": "experimental-pr-66-run-1155",
-  "versionCode": 101155,
-  "apkName": "AAYoutube-10.1-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-66-run-1155/AAYoutube-10.1-experimental.3.apk",
+  "tag": "experimental-pr-67-run-1157",
+  "versionName": "experimental-pr-67-run-1157",
+  "versionCode": 101157,
+  "apkName": "AAYoutube-10.2-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1157/AAYoutube-10.2-experimental.1.apk",
   "apkSize": 27077934,
-  "sha256": "06368be54bb98d3004bfc2876326ef23fb1daec8fb6c42837ab5e7e0d9a47c1a",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-66-run-1155",
+  "sha256": "db5d50056abc6f42bcd15bd00b927c1b878b7891abe04a36c8bd3aacce4c231d",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1157",
   "notes": [
-    "Read the emulator's screen again while a page still moves",
-    "Check that the picture comes back after the screen was off",
-    "Do not decode a video nobody sees, and keep its sound going",
-    "Try: tell the web engine that nobody sees the video with the screen off",
-    "Find the lyrics button whatever it says",
-    "Keep measuring when the lyrics button is missing",
-    "Measure on Android 15, where the stand-in page can be trusted",
-    "Say why the stand-in page does not load",
-    "Keep the source checks in step with the new lyrics and screen-off rules",
-    "Import what the sleep timer page uses"
+    "Keep the unseen video undecoded when another stream starts, and its sound without a gap"
   ]
 }
