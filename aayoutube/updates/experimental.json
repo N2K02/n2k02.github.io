@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1169",
-  "versionName": "experimental-pr-67-run-1169",
-  "versionCode": 101169,
-  "apkName": "AAYoutube-10.2-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1169/AAYoutube-10.2-experimental.11.apk",
+  "tag": "experimental-pr-67-run-1172",
+  "versionName": "experimental-pr-67-run-1172",
+  "versionCode": 101172,
+  "apkName": "AAYoutube-10.2-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1172/AAYoutube-10.2-experimental.12.apk",
   "apkSize": 24153261,
-  "sha256": "4cf0db38b052a1ad3e64c711aa4e4f6cc650602d9a10cb029bc351c81cefd8bb",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1169",
+  "sha256": "79b6c422efbe3f37acdd738317ae88b52f7255351c129d58f070be14ff985aec",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1172",
   "notes": [
+    "Test Keep watching where it is used now",
+    "Show a hidden page to the browser before anything plays on it",
+    "Keep playing through YouTube's \"Continue watching?\" question",
     "Check: show why the other app fails",
     "Quality waits for a pause after coming back, and a check beside another app's sounds",
     "No cut on the way back, and keep the saving beside other apps",
     "Let YouTube's hidden page follow the video once a second",
     "Sound check: a call may not silence the video for longer than it lasts",
     "Play on as soon as Android gives the sound back after a call",
-    "Sound check: tell Android's own wait after a call from the app's",
-    "Emulator check: the native audio page is gone from Settings",
-    "Hide a new stream only once the browser can stop its decoder",
-    "Keep YouTube's player out of the switch, and try the saving again when the video plays"
+    "Sound check: tell Android's own wait after a call from the app's"
   ]
 }
