@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1173",
-  "versionName": "experimental-pr-67-run-1173",
-  "versionCode": 101173,
-  "apkName": "AAYoutube-10.2-experimental.13.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1173/AAYoutube-10.2-experimental.13.apk",
-  "apkSize": 24153261,
-  "sha256": "03417c06808b27b376f2301fc7c2b4db86d033a0e04bb3cdadeb1036a10303cc",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1173",
+  "tag": "experimental-pr-67-run-1175",
+  "versionName": "experimental-pr-67-run-1175",
+  "versionCode": 101175,
+  "apkName": "AAYoutube-10.2-experimental.14.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1175/AAYoutube-10.2-experimental.14.apk",
+  "apkSize": 24157357,
+  "sha256": "ffb2878df4b994452d278ba097c8a66e9934a97068a377cf8d1352eb2dd2755e",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1175",
   "notes": [
+    "Pause between two videos ends the wait in the service too; contract tests know the new state",
+    "What follows an end is known from the first report on",
+    "Stand-in video: its sound is there near the end, and it really ends",
+    "End check: start inside a segment, and stop at once when nothing ends",
+    "Phones that run on their maker's WebView get no warning about Google's",
+    "The next video comes with the screen off too: awake after an end, and the app goes on when YouTube doesn't",
     "The parking window is made anew when Android closed it",
     "Another screen: the new page asks for the sound only when it plays",
     "The parking window is ready before another screen takes the video",
-    "A player that is heard always has a window, so Video to Music on Android Auto goes on",
-    "Moving to another screen: the old player is heard until the new one plays",
-    "Phone preview beside Android Auto: YouTube's page can no longer stop its picture between two syncs",
-    "The sound comes first: no other quality while a video is heard, and the unseen video ends only with the screen off",
-    "Test Keep watching where it is used now",
-    "Show a hidden page to the browser before anything plays on it",
-    "Keep playing through YouTube's \"Continue watching?\" question"
+    "A player that is heard always has a window, so Video to Music on Android Auto goes on"
   ]
 }
