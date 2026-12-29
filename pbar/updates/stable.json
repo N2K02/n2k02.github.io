@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v8.4",
-  "versionName": "v8.4",
-  "versionCode": 100268,
-  "apkName": "PBar-8.4.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.4/PBar-8.4.apk",
+  "tag": "v8.5",
+  "versionName": "v8.5",
+  "versionCode": 100270,
+  "apkName": "PBar-8.5.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.5/PBar-8.5.apk",
   "apkSize": 1560356,
-  "sha256": "893af1f710a0831fcf58d5cb93070aa4df9fbad83f3571df228fe6036223a79d",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.4",
+  "sha256": "a1f0939c56f101a4bbd1eb0963887c5a6ad5a43a18af9933aa074cbf49655efd",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.5",
   "notes": [
-    "Stop background work that nobody sees (#79)"
+    "The bar no longer redraws more and more during a song (#80)"
   ]
 }

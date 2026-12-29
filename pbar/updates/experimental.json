@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-79-run-267",
-  "versionName": "experimental-pr-79-run-267",
-  "versionCode": 100267,
-  "apkName": "PBar-8.4-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-79-run-267/PBar-8.4-experimental.2.apk",
+  "tag": "experimental-pr-80-run-269",
+  "versionName": "experimental-pr-80-run-269",
+  "versionCode": 100269,
+  "apkName": "PBar-8.5-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-80-run-269/PBar-8.5-experimental.1.apk",
   "apkSize": 20618980,
-  "sha256": "b126bcc3c0743d3cae31fc201d4fe0371a5ccdfd630aadc38ffa4e0d4a29d05d",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-79-run-267",
+  "sha256": "727d79f1f11d684de6798bb938d5f22f9b3ee089b80ea43961746e03a0ecce03",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-80-run-269",
   "notes": [
-    "Check screen-off work against a limit, not a ratio of two tiny numbers",
-    "Stop background work that nobody sees"
+    "The bar no longer redraws more and more during a song"
   ]
 }
