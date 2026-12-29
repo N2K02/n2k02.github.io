@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-40-run-182",
-  "versionName": "experimental-pr-40-run-182",
-  "versionCode": 100182,
-  "apkName": "MovieTogether-4.5-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-40-run-182/MovieTogether-4.5-experimental.3.apk",
+  "tag": "experimental-pr-41-run-185",
+  "versionName": "experimental-pr-41-run-185",
+  "versionCode": 100185,
+  "apkName": "MovieTogether-4.6-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-41-run-185/MovieTogether-4.6-experimental.2.apk",
   "apkSize": 38226439,
-  "sha256": "8a859c86c012929a1ee1c6233985f2d49383607613535adcd2f20fddf951bdec",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-40-run-182",
+  "sha256": "a8fc4ddd0032570f6626b496fa64c6131d035ecb45bc6d336a84a7423038b823",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-41-run-185",
   "notes": [
-    "Emulator check: drag the movie to its end like a person does",
-    "Emulator check: go near the end without counting pixels",
-    "A finished movie no longer starts again by itself",
+    "Use shared updater 0.1.49",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#42)",
+    "Restore safe automatic merged branch cleanup",
+    "A finished movie no longer starts again by itself (#40)",
     "Updates are a much smaller download (#39)",
     "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)",
     "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#37)",
     "Rooms work on Android 17, phones stay in step, subtitles made on the phone (#36)",
     "Use main push as the only automatic stable APK trigger (#34)",
-    "ci: daily APK, artifact, run, tag and cache retention (#33)",
-    "chore(deps): upgrade N2K02 theme and updater packages (#32)"
+    "ci: daily APK, artifact, run, tag and cache retention (#33)"
   ]
 }

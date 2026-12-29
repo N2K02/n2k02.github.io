@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v9.2",
-  "versionName": "9.2",
-  "versionCode": 101494,
-  "apkName": "VREC-9.2.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.2/VREC-9.2.apk",
-  "apkSize": 21549058,
-  "sha256": "17b367bb2b8b8d0421fca5f7b2b49c208d7d4c1cee5ee1a3d304cdb7fdb1c9a0",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.2",
+  "tag": "v9.3",
+  "versionName": "9.3",
+  "versionCode": 101498,
+  "apkName": "VREC-9.3.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.3/VREC-9.3.apk",
+  "apkSize": 21557030,
+  "sha256": "317e6184a6023e073306d4ffa1a04426014ada8e2e0486f08ba9da3d412d2cb4",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.3",
   "notes": [
-    "Polish UI: consolidate colors, improve cards and details (#117)"
+    "Deleted recordings stay deleted, and a transcript keeps one language (#118)"
   ],
   "backends": [
     "adb",

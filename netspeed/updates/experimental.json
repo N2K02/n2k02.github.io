@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-254",
-  "versionName": "experimental-pr-57-run-254",
-  "versionCode": 100254,
-  "apkName": "NetSpeed-7.4-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-57-run-254/NetSpeed-7.4-experimental.3.apk",
+  "tag": "experimental-pr-59-run-256",
+  "versionName": "experimental-pr-59-run-256",
+  "versionCode": 100256,
+  "apkName": "NetSpeed-7.5-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-59-run-256/NetSpeed-7.5-experimental.1.apk",
   "apkSize": 20307439,
-  "sha256": "92ef642edf46101f38b11526a9858697e4b3c8b98641032370f046b2c48663d7",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-57-run-254",
+  "sha256": "361f83a086614e5d2cd56dbfca42f8b96726ee28298c1ec3e40b006af8f285af",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-59-run-256",
   "notes": [
-    "Restore safe scheduled cleanup of fully merged branches",
-    "Shared updater 0.1.49: a finished download is not fetched again",
-    "Data totals say Unavailable instead of zero or an earlier day's total"
+    "Fix merged branch cleanup on trusted main pushes",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#58)"
   ]
 }

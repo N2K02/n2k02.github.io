@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v10.1",
-  "versionName": "v10.1",
-  "versionCode": 101156,
-  "apkName": "AAYoutube-10.1.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v10.1/AAYoutube-10.1.apk",
-  "apkSize": 18950940,
-  "sha256": "c7d611faaaf1ae8b47d3fcbd756b464a75f75013054638e4f736b73aa4738424",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v10.1",
+  "tag": "v10.2",
+  "versionName": "v10.2",
+  "versionCode": 101181,
+  "apkName": "AAYoutube-10.2.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v10.2/AAYoutube-10.2.apk",
+  "apkSize": 16714747,
+  "sha256": "f4601ca77583777ba032858b65002c5c33bbcf13a6ffe87507424942083c9820",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v10.2",
   "notes": [
-    "Use much less battery while playing with the screen off (#66)"
+    "Smooth sound in the background and on Android Auto, and the next video with the screen off (#67)"
   ]
 }

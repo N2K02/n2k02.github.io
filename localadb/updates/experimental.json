@@ -1,14 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-43-run-421",
-  "versionName": "experimental-pr-43-run-421",
-  "versionCode": 100421,
-  "apkName": "LocalAdb-4.5-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-43-run-421/LocalAdb-4.5-experimental.1.apk",
+  "tag": "experimental-pr-44-run-425",
+  "versionName": "experimental-pr-44-run-425",
+  "versionCode": 100425,
+  "apkName": "LocalAdb-4.5-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-44-run-425/LocalAdb-4.5-experimental.2.apk",
   "apkSize": 40613472,
-  "sha256": "6e289db53f66cae8a7757734eb3caf779ebeb7181c9a500f58d464ee5830c20f",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-43-run-421",
+  "sha256": "c221ae86ee6d4762474fa7d7353b48e34d9bf61db83ba6a0782e7ae856469914",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-44-run-425",
   "notes": [
-    "Report Shizuku as back only when it answers, and wait for a late Wi-Fi debugging"
+    "Restore safe scheduled cleanup of fully merged branches",
+    "Emulator tests: say why a tap or key did not arrive",
+    "Emulator tests: type only once the field is ready, and check what arrived",
+    "Start on boot: report only a Shizuku that answers, and wait for late Wireless debugging (#43)"
   ]
 }

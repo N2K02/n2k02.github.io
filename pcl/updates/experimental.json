@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-94-run-646",
-  "versionName": "experimental-pr-94-run-646",
-  "versionCode": 100646,
-  "apkName": "PCL-8.4-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-94-run-646/PCL-8.4-experimental.1.apk",
+  "tag": "experimental-pr-96-run-648",
+  "versionName": "experimental-pr-96-run-648",
+  "versionCode": 100648,
+  "apkName": "PCL-8.5-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-96-run-648/PCL-8.5-experimental.1.apk",
   "apkSize": 20746153,
-  "sha256": "1c2434ad2fd684c40de191ed79b27b62f79789c76696307bca8e1582308e8890",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-94-run-646",
+  "sha256": "fcd8454dcf5c4ba6a5e56a347f13d81f873ffded95782e55d2116740363b4e5f",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-96-run-648",
   "notes": [
-    "Restore safe automatic cleanup for fully merged branches"
+    "Use shared updater 0.1.49",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#95)"
   ]
 }

@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v7.4",
-  "versionName": "v7.4",
-  "versionCode": 100253,
-  "apkName": "HFreebuds-7.4.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/v7.4/HFreebuds-7.4.apk",
+  "tag": "v7.5",
+  "versionName": "v7.5",
+  "versionCode": 100257,
+  "apkName": "HFreebuds-7.5.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/v7.5/HFreebuds-7.5.apk",
   "apkSize": 1437429,
-  "sha256": "147b14d6500bc2e7213bddbc0693865536c3d9c53ac10cd439df87772707773c",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/v7.4",
+  "sha256": "0b51e22fc9b08fffb65f3755dfa406f13931a8a26d257fc5257b85e7fcd085a8",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/v7.5",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#50)"
+    "Smart noise control never overrides a noise mode picked while connecting (#51)"
   ]
 }

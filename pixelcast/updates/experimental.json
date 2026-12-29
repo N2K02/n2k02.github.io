@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-52-run-222",
-  "versionName": "experimental-pr-52-run-222",
-  "versionCode": 100222,
-  "apkName": "PixelCast-6.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-52-run-222/PixelCast-6.9-experimental.1.apk",
-  "apkSize": 31650226,
-  "sha256": "32adf1fcf1829185d381a1c37f5d18d340d0a01fdf74e292403c0e3609fba2f8",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-52-run-222",
+  "tag": "experimental-pr-52-run-223",
+  "versionName": "experimental-pr-52-run-223",
+  "versionCode": 100223,
+  "apkName": "PixelCast-6.9-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-52-run-223/PixelCast-6.9-experimental.2.apk",
+  "apkSize": 31654322,
+  "sha256": "220d068e550e173ece1d702ab80e568e5f3d4ce12f87c9be5b36bbbf2b18c15b",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-52-run-223",
   "notes": [
+    "Use shared updater 0.1.49",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#53)",
     "Restore safe automatic merged branch cleanup"
   ]
 }

@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-53-run-260",
-  "versionName": "experimental-pr-53-run-260",
-  "versionCode": 100260,
-  "apkName": "BCam-7.0-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-53-run-260/BCam-7.0-experimental.1.apk",
+  "tag": "experimental-pr-54-run-263",
+  "versionName": "experimental-pr-54-run-263",
+  "versionCode": 100263,
+  "apkName": "BCam-7.1-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-54-run-263/BCam-7.1-experimental.2.apk",
   "apkSize": 28360901,
-  "sha256": "161a7e19dc72761d440e4f61e1a03b2296d2324487fa47f1ab9e6740a8ed94e0",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-53-run-260",
+  "sha256": "eb0d75006790b6a936a71bf4263ca885258b5339c7ae7f0d68788db02be9c4ab",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-54-run-263",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
+    "Use shared updater 0.1.49",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#55)",
+    "Restore safe automatic merged branch cleanup"
   ]
 }

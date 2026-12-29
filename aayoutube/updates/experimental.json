@@ -1,23 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1179",
-  "versionName": "experimental-pr-67-run-1179",
-  "versionCode": 101179,
-  "apkName": "AAYoutube-10.2-experimental.17.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1179/AAYoutube-10.2-experimental.17.apk",
+  "tag": "experimental-pr-69-run-1182",
+  "versionName": "experimental-pr-69-run-1182",
+  "versionCode": 101182,
+  "apkName": "AAYoutube-10.3-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-69-run-1182/AAYoutube-10.3-experimental.1.apk",
   "apkSize": 24173741,
-  "sha256": "bccc114c4ddd0fea38bfa54d84684a4f74384947ba490f27a87a512d025eea8e",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1179",
+  "sha256": "10fbaafeb5b0ab00a4f3a305451f66bad41b6ed6d21c0b0893a584534c938b2b",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-69-run-1182",
   "notes": [
-    "Restore safe scheduled cleanup of fully merged branches",
-    "A change of player also survives a second change, a skip and Pause right after it",
-    "The check's clock may start anew between two looks",
-    "The contract test looks for the shown state where it is decided now",
-    "The check's clock survives the app's log, which takes long numbers out",
-    "The player that waits for the old one stays still when its speed is set, and the check reads the position from the page",
-    "A lost player goes on from where the video was, not from its last report",
-    "Contract tests know the new change-over",
-    "A change of player neither skips nor repeats: the new one meets the old one first, and old position reports are brought up to date",
-    "Show Play as soon as another app is heard, not only once the wait for it is decided"
+    "Use shared updater 0.1.49",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#68)"
   ]
 }

@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-51-run-255",
-  "versionName": "experimental-pr-51-run-255",
-  "versionCode": 100255,
-  "apkName": "HFreebuds-7.5-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-51-run-255/HFreebuds-7.5-experimental.2.apk",
+  "tag": "experimental-pr-53-run-258",
+  "versionName": "experimental-pr-53-run-258",
+  "versionCode": 100258,
+  "apkName": "HFreebuds-7.6-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-53-run-258/HFreebuds-7.6-experimental.1.apk",
   "apkSize": 20602270,
-  "sha256": "98f685671175d00346c64335e9ce2c11bfc79fd1baeb2d558cee720f62f01f8f",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-51-run-255",
+  "sha256": "c091ea449a1c548897801c49b8d8d43e17d4c3c1fc69f1105deba5d8e1c1b790",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-53-run-258",
   "notes": [
-    "Shared updater 0.1.49: a finished download is not fetched again",
-    "Smart noise control never overrides a noise mode picked while connecting"
+    "Fix merged branch cleanup on trusted main pushes",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#52)"
   ]
 }

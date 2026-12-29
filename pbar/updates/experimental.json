@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-81-run-271",
-  "versionName": "experimental-pr-81-run-271",
-  "versionCode": 100271,
-  "apkName": "PBar-8.6-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-81-run-271/PBar-8.6-experimental.1.apk",
+  "tag": "experimental-pr-82-run-274",
+  "versionName": "experimental-pr-82-run-274",
+  "versionCode": 100274,
+  "apkName": "PBar-8.7-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-82-run-274/PBar-8.7-experimental.2.apk",
   "apkSize": 20618980,
-  "sha256": "4c3ef5488ff068728c91234682835d025d0f3ae3da7a5b4872b39092e5bad4cc",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-81-run-271",
+  "sha256": "9a13d9e0654636daa83527d6b5ffc07b4d3234948c00bfcacc27bef3e31a6736",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-82-run-274",
   "notes": [
-    "Small jumps in short videos show on the bar"
+    "Use shared updater 0.1.49",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#83)",
+    "Restore safe automatic merged branch cleanup"
   ]
 }

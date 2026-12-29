@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v10.7",
-  "versionName": "v10.7",
-  "versionCode": 100438,
-  "apkName": "SpeedTester-10.7.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.7/SpeedTester-10.7.apk",
+  "tag": "v10.8",
+  "versionName": "v10.8",
+  "versionCode": 100445,
+  "apkName": "SpeedTester-10.8.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.8/SpeedTester-10.8.apk",
   "apkSize": 2965550,
-  "sha256": "0415ade22e5d36da644d4978b12a69e05e5a95d74cb40a96ab95a98356b6dc09",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.7",
+  "sha256": "33812d90126ad1aea94c202028111be34c41e2a787ca0588943bbf22a6222a18",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.8",
   "notes": [
-    "Quick Settings tile that starts a speed test in one tap, light vibration feedback (#62)"
+    "A cancelled tile unlock can't start a speed test later (#63)"
   ]
 }

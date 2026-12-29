@@ -1,17 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-442",
-  "versionName": "experimental-pr-63-run-442",
-  "versionCode": 100442,
-  "apkName": "SpeedTester-10.8-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-63-run-442/SpeedTester-10.8-experimental.4.apk",
+  "tag": "experimental-pr-65-run-446",
+  "versionName": "experimental-pr-65-run-446",
+  "versionCode": 100446,
+  "apkName": "SpeedTester-10.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-65-run-446/SpeedTester-10.9-experimental.1.apk",
   "apkSize": 2965550,
-  "sha256": "3dca3e3551b1282291f990f663802b4b3c015b76dc2212c2a8f092293e90aece",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-63-run-442",
+  "sha256": "24a7e2f862d7e8599400c0f9f44026bf025d51c4602d1641bd4aa4192c23bb5e",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-65-run-446",
   "notes": [
-    "Shared updater 0.1.49: a finished download is not fetched again",
-    "Stop the test after the unlock animation in the emulator check",
-    "Touch the tile on the lock screen in the emulator check",
-    "A cancelled tile unlock can't start a speed test later"
+    "Fix merged branch cleanup on trusted main pushes",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#64)"
   ]
 }
