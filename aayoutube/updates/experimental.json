@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1157",
-  "versionName": "experimental-pr-67-run-1157",
-  "versionCode": 101157,
-  "apkName": "AAYoutube-10.2-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1157/AAYoutube-10.2-experimental.1.apk",
-  "apkSize": 27077934,
-  "sha256": "db5d50056abc6f42bcd15bd00b927c1b878b7891abe04a36c8bd3aacce4c231d",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1157",
+  "tag": "experimental-pr-67-run-1158",
+  "versionName": "experimental-pr-67-run-1158",
+  "versionCode": 101158,
+  "apkName": "AAYoutube-10.2-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1158/AAYoutube-10.2-experimental.2.apk",
+  "apkSize": 27082030,
+  "sha256": "c8e73bc5fb95bdef4629f3b90814fa4fe3628eee66edace40e8d0b973f47cd85",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1158",
   "notes": [
+    "Never change a playing stream in the background, and measure the gaps in the sound",
     "Keep the unseen video undecoded when another stream starts, and its sound without a gap"
   ]
 }
