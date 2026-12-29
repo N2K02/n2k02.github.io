@@ -1,18 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-44-run-426",
-  "versionName": "experimental-pr-44-run-426",
-  "versionCode": 100426,
-  "apkName": "LocalAdb-4.5-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-44-run-426/LocalAdb-4.5-experimental.3.apk",
+  "tag": "experimental-pr-46-run-428",
+  "versionName": "experimental-pr-46-run-428",
+  "versionCode": 100428,
+  "apkName": "LocalAdb-4.6-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-46-run-428/LocalAdb-4.6-experimental.1.apk",
   "apkSize": 40613472,
-  "sha256": "1350f03e9a2b880a71257b7d5463c7d2b4e5d791ecdd9e3298ca8449ace76104",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-44-run-426",
+  "sha256": "5a9341e4dd7615f722691a73b09da6348a608e4fb48a357ec39df1d54fe5044d",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-46-run-428",
   "notes": [
-    "Emulator tests: read back a field without children",
-    "Restore safe scheduled cleanup of fully merged branches",
-    "Emulator tests: say why a tap or key did not arrive",
-    "Emulator tests: type only once the field is ready, and check what arrived",
-    "Start on boot: report only a Shizuku that answers, and wait for late Wireless debugging (#43)"
+    "Use shared updater 0.1.49",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#45)"
   ]
 }
