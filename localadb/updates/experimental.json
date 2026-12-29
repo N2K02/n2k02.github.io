@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-41-run-414",
-  "versionName": "experimental-pr-41-run-414",
-  "versionCode": 100414,
-  "apkName": "LocalAdb-4.3-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-41-run-414/LocalAdb-4.3-experimental.1.apk",
-  "apkSize": 40580704,
-  "sha256": "7bb58fd62f59fdc009c099ad22bac16102c633f78203c480a3d429d27e240292",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-41-run-414",
+  "tag": "experimental-pr-42-run-418",
+  "versionName": "experimental-pr-42-run-418",
+  "versionCode": 100418,
+  "apkName": "LocalAdb-4.4-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-42-run-418/LocalAdb-4.4-experimental.1.apk",
+  "apkSize": 40597088,
+  "sha256": "773fa9a9ff450b7f2bcad1ccbddb0af223cc6eea3b275b4fd064abf70b44b4cc",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-42-run-418",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20)"
+    "Restart test: a closed screen from before is not an opened one",
+    "Restart test: run the 15-minute check through Android's job namespace",
+    "Bring ADB and Shizuku back after a restart without opening the app"
   ]
 }
