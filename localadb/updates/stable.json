@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v4.3",
-  "versionName": "v4.3",
-  "versionCode": 100415,
-  "apkName": "LocalAdb-4.3.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.3/LocalAdb-4.3.apk",
-  "apkSize": 17622782,
-  "sha256": "a359765e9e91b2d1994616bc8d280929cf3c29cb0e1cd66f843486861297447c",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.3",
+  "tag": "v4.4",
+  "versionName": "v4.4",
+  "versionCode": 100420,
+  "apkName": "LocalAdb-4.4.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.4/LocalAdb-4.4.apk",
+  "apkSize": 17639166,
+  "sha256": "76f4eba99d720d5aa92dc9b0641c1da8017259038738ef9beff91063ab73614a",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.4",
   "notes": [
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#41)"
+    "Start on boot: bring Shizuku back after a restart by itself (#42)"
   ]
 }
