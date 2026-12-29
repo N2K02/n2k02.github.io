@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-42-run-418",
-  "versionName": "experimental-pr-42-run-418",
-  "versionCode": 100418,
-  "apkName": "LocalAdb-4.4-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-42-run-418/LocalAdb-4.4-experimental.1.apk",
+  "tag": "experimental-pr-42-run-419",
+  "versionName": "experimental-pr-42-run-419",
+  "versionCode": 100419,
+  "apkName": "LocalAdb-4.4-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-42-run-419/LocalAdb-4.4-experimental.2.apk",
   "apkSize": 40597088,
-  "sha256": "773fa9a9ff450b7f2bcad1ccbddb0af223cc6eea3b275b4fd064abf70b44b4cc",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-42-run-418",
+  "sha256": "e4c5962116ec5d85c673c7bc1de0c07491eb806d688edffd1cfe4bace8b11999",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-42-run-419",
   "notes": [
+    "Start on boot opts back in after a restart, also after Quit, as in the other apps",
     "Restart test: a closed screen from before is not an opened one",
     "Restart test: run the 15-minute check through Android's job namespace",
     "Bring ADB and Shizuku back after a restart without opening the app"
