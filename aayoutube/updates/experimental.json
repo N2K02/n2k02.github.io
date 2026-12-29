@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-1172",
-  "versionName": "experimental-pr-67-run-1172",
-  "versionCode": 101172,
-  "apkName": "AAYoutube-10.2-experimental.12.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1172/AAYoutube-10.2-experimental.12.apk",
+  "tag": "experimental-pr-67-run-1173",
+  "versionName": "experimental-pr-67-run-1173",
+  "versionCode": 101173,
+  "apkName": "AAYoutube-10.2-experimental.13.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-67-run-1173/AAYoutube-10.2-experimental.13.apk",
   "apkSize": 24153261,
-  "sha256": "79b6c422efbe3f37acdd738317ae88b52f7255351c129d58f070be14ff985aec",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1172",
+  "sha256": "03417c06808b27b376f2301fc7c2b4db86d033a0e04bb3cdadeb1036a10303cc",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-67-run-1173",
   "notes": [
+    "The parking window is made anew when Android closed it",
+    "Another screen: the new page asks for the sound only when it plays",
+    "The parking window is ready before another screen takes the video",
+    "A player that is heard always has a window, so Video to Music on Android Auto goes on",
+    "Moving to another screen: the old player is heard until the new one plays",
+    "Phone preview beside Android Auto: YouTube's page can no longer stop its picture between two syncs",
+    "The sound comes first: no other quality while a video is heard, and the unseen video ends only with the screen off",
     "Test Keep watching where it is used now",
     "Show a hidden page to the browser before anything plays on it",
-    "Keep playing through YouTube's \"Continue watching?\" question",
-    "Check: show why the other app fails",
-    "Quality waits for a pause after coming back, and a check beside another app's sounds",
-    "No cut on the way back, and keep the saving beside other apps",
-    "Let YouTube's hidden page follow the video once a second",
-    "Sound check: a call may not silence the video for longer than it lasts",
-    "Play on as soon as Android gives the sound back after a call",
-    "Sound check: tell Android's own wait after a call from the app's"
+    "Keep playing through YouTube's \"Continue watching?\" question"
   ]
 }
