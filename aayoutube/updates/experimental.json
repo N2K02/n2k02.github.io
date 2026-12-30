@@ -1,22 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-71-run-1192",
-  "versionName": "experimental-pr-71-run-1192",
-  "versionCode": 101192,
-  "apkName": "AAYoutube-10.4-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-71-run-1192/AAYoutube-10.4-experimental.6.apk",
-  "apkSize": 24173741,
-  "sha256": "73feb81b5d571350f0092083ebdac5f4b0fcf3a941b6f74ed0a834ca3addeaf7",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-71-run-1192",
+  "tag": "experimental-pr-72-run-1193",
+  "versionName": "experimental-pr-72-run-1193",
+  "versionCode": 101193,
+  "apkName": "AAYoutube-10.4-experimental.7.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-72-run-1193/AAYoutube-10.4-experimental.7.apk",
+  "apkSize": 24202474,
+  "sha256": "02c30b0b906a59d7ae49846bae8f1bab8c815d58bb462f4d08ab1955dc1cb08d",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-72-run-1193",
   "notes": [
+    "Smart Song Mode: a shorter overlap of the two sounds, as measured on Android",
+    "Sound check: a stand-in video that is asked for a size while it loads still starts",
+    "Smart Song Mode: log every change, and let the sound check look for it",
+    "Sound check: say where the sound is louder than usual, as two copies at once would be",
+    "Smart Song Mode: line the sound up by clocks that have settled, as a phone shows a new speed late",
+    "Smart Song Mode: no gap in the sound, and the picture back when it is seen",
     "Sound check: a song that Next cuts short after a second is no burst",
     "Fade the old song out before Next, so that it is not heard again",
-    "Keep the car's sound between two videos",
-    "Give the next song in its test an address of its own",
-    "Limit every song in the car's music mode as it loads",
-    "Keep the device limit on a line of its own, as its test reads it",
-    "Let Auto end in the car at what its screen can show",
-    "Keep the phone preview's quality away from the car, and let Previous restart the first video",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#70)"
+    "Add Smart Song Mode: automatic audio-only bandwidth saving",
+    "Keep the car's sound between two videos"
   ]
 }
