@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-72-run-1193",
-  "versionName": "experimental-pr-72-run-1193",
-  "versionCode": 101193,
-  "apkName": "AAYoutube-10.4-experimental.7.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-72-run-1193/AAYoutube-10.4-experimental.7.apk",
-  "apkSize": 24202474,
-  "sha256": "02c30b0b906a59d7ae49846bae8f1bab8c815d58bb462f4d08ab1955dc1cb08d",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-72-run-1193",
+  "tag": "experimental-pr-72-run-1195",
+  "versionName": "experimental-pr-72-run-1195",
+  "versionCode": 101195,
+  "apkName": "AAYoutube-10.4-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-72-run-1195/AAYoutube-10.4-experimental.8.apk",
+  "apkSize": 24206570,
+  "sha256": "da8b875c4cbeec72f1bbb008cb9ef8bb42a0f09524ea97c1fbb403633368d6b5",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-72-run-1195",
   "notes": [
+    "Fix #4: keep current video quality when cover not ready on return",
+    "Fix PR #72 review items #2-#5, #7-#10: bitrate, stale audio, picture restore, lifecycle, diagnostics",
     "Smart Song Mode: a shorter overlap of the two sounds, as measured on Android",
     "Sound check: a stand-in video that is asked for a size while it loads still starts",
     "Smart Song Mode: log every change, and let the sound check look for it",
@@ -16,8 +18,6 @@
     "Smart Song Mode: line the sound up by clocks that have settled, as a phone shows a new speed late",
     "Smart Song Mode: no gap in the sound, and the picture back when it is seen",
     "Sound check: a song that Next cuts short after a second is no burst",
-    "Fade the old song out before Next, so that it is not heard again",
-    "Add Smart Song Mode: automatic audio-only bandwidth saving",
-    "Keep the car's sound between two videos"
+    "Fade the old song out before Next, so that it is not heard again"
   ]
 }
