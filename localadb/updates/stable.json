@@ -1,15 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v4.6",
-  "versionName": "v4.6",
-  "versionCode": 100429,
-  "apkName": "LocalAdb-4.6.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.6/LocalAdb-4.6.apk",
+  "tag": "v4.7",
+  "versionName": "v4.7",
+  "versionCode": 100430,
+  "apkName": "LocalAdb-4.7.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.7/LocalAdb-4.7.apk",
   "apkSize": 17639166,
-  "sha256": "244752cd369d9b9191bd52bae50b38718a48650613c216f1fa40bfbd214b4013",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.6",
+  "sha256": "96e883afc120b3a61e826f06ec1536e9b22e7f5b04d9029193873da6a444158b",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.7",
   "notes": [
-    "Use shared updater 0.1.49 (#46)",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#45)"
+    "Rebuild, no code changes"
   ]
 }

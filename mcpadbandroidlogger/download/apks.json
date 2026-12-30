@@ -6,9 +6,9 @@
       "apkUrl": "https://github.com/N2K02/McpAdbAndroidLogger/releases/download/adb-v4.3/McpAdbAndroidLogger-ADB-4.3.apk"
     },
     "shizuku": {
-      "tag": "shizuku-v5.5",
-      "apkName": "McpAdbAndroidLogger-SHIZUKU-5.5.apk",
-      "apkUrl": "https://github.com/N2K02/McpAdbAndroidLogger/releases/download/shizuku-v5.5/McpAdbAndroidLogger-SHIZUKU-5.5.apk"
+      "tag": "shizuku-v5.6",
+      "apkName": "McpAdbAndroidLogger-SHIZUKU-5.6.apk",
+      "apkUrl": "https://github.com/N2K02/McpAdbAndroidLogger/releases/download/shizuku-v5.6/McpAdbAndroidLogger-SHIZUKU-5.6.apk"
     }
   },
   "experimental": {

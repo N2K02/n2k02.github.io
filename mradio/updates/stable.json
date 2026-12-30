@@ -1,14 +1,16 @@
 {
   "channel": "stable",
-  "tag": "v8.2",
-  "versionName": "v8.2",
-  "versionCode": 100438,
-  "apkName": "MRadio-8.2.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v8.2/MRadio-8.2.apk",
+  "tag": "v8.3",
+  "versionName": "v8.3",
+  "versionCode": 100440,
+  "apkName": "MRadio-8.3.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v8.3/MRadio-8.3.apk",
   "apkSize": 2839666,
-  "sha256": "06d697eff804d97a832c1f183b8914dca8c405aad795b99acded5dd03e0e5ba4",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v8.2",
+  "sha256": "9a8d6d958f4410869d6d764382a7d00860c594693082ea0e4b338d95fe7c62f2",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v8.3",
   "notes": [
-    "The radio alarm rings at the alarm volume, also with media muted or during a call (#58)"
+    "Restore safe automatic merged-branch cleanup [skip ci]",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#61)",
+    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#60)"
   ]
 }
