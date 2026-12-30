@@ -1,15 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-1182",
-  "versionName": "experimental-pr-69-run-1182",
-  "versionCode": 101182,
-  "apkName": "AAYoutube-10.3-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-69-run-1182/AAYoutube-10.3-experimental.1.apk",
+  "tag": "experimental-pr-71-run-1186",
+  "versionName": "experimental-pr-71-run-1186",
+  "versionCode": 101186,
+  "apkName": "AAYoutube-10.4-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-71-run-1186/AAYoutube-10.4-experimental.2.apk",
   "apkSize": 24173741,
-  "sha256": "10fbaafeb5b0ab00a4f3a305451f66bad41b6ed6d21c0b0893a584534c938b2b",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-69-run-1182",
+  "sha256": "c7e4ef6c835c8f3eaadb2813587c5262e3265e79ec3381f4385d64f89ee28f22",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-71-run-1186",
   "notes": [
-    "Use shared updater 0.1.49",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#68)"
+    "Keep the device limit on a line of its own, as its test reads it",
+    "Let Auto end in the car at what its screen can show",
+    "Keep the phone preview's quality away from the car, and let Previous restart the first video",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#70)"
   ]
 }
