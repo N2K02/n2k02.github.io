@@ -1,15 +1,14 @@
 {
   "channel": "stable",
-  "tag": "v6.9",
-  "versionName": "v6.9",
-  "versionCode": 100224,
-  "apkName": "PixelCast-6.9.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v6.9/PixelCast-6.9.apk",
+  "tag": "v7.0",
+  "versionName": "v7.0",
+  "versionCode": 100225,
+  "apkName": "PixelCast-7.0.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v7.0/PixelCast-7.0.apk",
   "apkSize": 11428502,
-  "sha256": "1100bd9432fe3bbb49a6d5b8eddc4e9a707d4fd3d16ace61c49959907f4bf962",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v6.9",
+  "sha256": "6875da5d3177e933c3ed941c98e22bd91d70e7fd12d19a7308e7d5917116706e",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v7.0",
   "notes": [
-    "Use shared updater 0.1.49 (#52)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#53)"
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#54)"
   ]
 }
