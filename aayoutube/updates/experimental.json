@@ -1,15 +1,22 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-72-run-1190",
-  "versionName": "experimental-pr-72-run-1190",
-  "versionCode": 101190,
-  "apkName": "AAYoutube-10.4-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-72-run-1190/AAYoutube-10.4-experimental.4.apk",
+  "tag": "experimental-pr-71-run-1192",
+  "versionName": "experimental-pr-71-run-1192",
+  "versionCode": 101192,
+  "apkName": "AAYoutube-10.4-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-71-run-1192/AAYoutube-10.4-experimental.6.apk",
   "apkSize": 24173741,
-  "sha256": "378d35ff644d33a002cbe16bb6fb54a674c3a7ae4f1a171c48dd79c0e85a927e",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-72-run-1190",
+  "sha256": "73feb81b5d571350f0092083ebdac5f4b0fcf3a941b6f74ed0a834ca3addeaf7",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-71-run-1192",
   "notes": [
-    "Add Smart Song Mode: automatic audio-only bandwidth saving",
+    "Sound check: a song that Next cuts short after a second is no burst",
+    "Fade the old song out before Next, so that it is not heard again",
+    "Keep the car's sound between two videos",
+    "Give the next song in its test an address of its own",
+    "Limit every song in the car's music mode as it loads",
+    "Keep the device limit on a line of its own, as its test reads it",
+    "Let Auto end in the car at what its screen can show",
+    "Keep the phone preview's quality away from the car, and let Previous restart the first video",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#70)"
   ]
 }
