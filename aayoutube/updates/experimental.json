@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-72-run-1204",
-  "versionName": "experimental-pr-72-run-1204",
-  "versionCode": 101204,
-  "apkName": "AAYoutube-10.4-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-72-run-1204/AAYoutube-10.4-experimental.15.apk",
+  "tag": "experimental-pr-72-run-1205",
+  "versionName": "experimental-pr-72-run-1205",
+  "versionCode": 101205,
+  "apkName": "AAYoutube-10.4-experimental.16.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-72-run-1205/AAYoutube-10.4-experimental.16.apk",
   "apkSize": 24304874,
-  "sha256": "e34444a892d45c87d02a3eaa591088f4ad3a21b5a4112ad216fb0d404c168273",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-72-run-1204",
+  "sha256": "a50ddc55a1ef283d93b57dd4b1db3356987ae52489373e504e41166b5542fd6c",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-72-run-1205",
   "notes": [
+    "An app that takes the sound and still loads has its time again",
     "Contract tests: a video's end is not the user's pause",
     "Our own sound's end is no other app, and a video's end is not the user's pause",
     "Map check: a slow machine takes only a part of the drag",
@@ -17,7 +18,6 @@
     "Map check: Android 15 keeps the sharing while the phone is locked",
     "Map card: its log names a size once",
     "Into the car: a player that ran dry is not waited for; a new small window is not sent away while it opens",
-    "Map card: starts as small as it stays while no card is there",
-    "Map card: comes back when the map is on the phone's screen again"
+    "Map card: starts as small as it stays while no card is there"
   ]
 }
