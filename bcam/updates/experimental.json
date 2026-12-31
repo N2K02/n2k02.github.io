@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-265",
-  "versionName": "experimental-pr-57-run-265",
-  "versionCode": 100265,
-  "apkName": "BCam-7.2-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-57-run-265/BCam-7.2-experimental.1.apk",
+  "tag": "experimental-pr-57-run-266",
+  "versionName": "experimental-pr-57-run-266",
+  "versionCode": 100266,
+  "apkName": "BCam-7.2-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-57-run-266/BCam-7.2-experimental.2.apk",
   "apkSize": 31449613,
-  "sha256": "f3838fc5011dcb675cba7eedcef50fa0f62b2fa4377e225eca4974f74c136181",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-57-run-265",
+  "sha256": "77248e646f575a0bebabf4aea26968ff04ac0a47337472dbdbe19050a17d9599",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-57-run-266",
   "notes": [
+    "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
     "Update Android dependencies and build toolchain",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#56)"
   ]

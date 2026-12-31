@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-56-run-226",
-  "versionName": "experimental-pr-56-run-226",
-  "versionCode": 100226,
-  "apkName": "PixelCast-7.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-56-run-226/PixelCast-7.1-experimental.1.apk",
+  "tag": "experimental-pr-56-run-227",
+  "versionName": "experimental-pr-56-run-227",
+  "versionCode": 100227,
+  "apkName": "PixelCast-7.1-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-56-run-227/PixelCast-7.1-experimental.2.apk",
   "apkSize": 31859233,
-  "sha256": "72d5630deb659c178d6b2b9685784f9c967a44500479117387984f6d14cb8275",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-56-run-226",
+  "sha256": "be526d121372e9ba70f3c5a1888e8f66b5027797d645d739c439a42037ee1e1e",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-56-run-227",
   "notes": [
+    "Guard Material3 ABI and exercise release reliability in emulator",
     "Update Android libraries and build toolchain",
     "Keep stable build numbers above test builds [skip ci] (#55)"
   ]

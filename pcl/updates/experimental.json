@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-98-run-650",
-  "versionName": "experimental-pr-98-run-650",
-  "versionCode": 100650,
-  "apkName": "PCL-8.6-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-98-run-650/PCL-8.6-experimental.1.apk",
+  "tag": "experimental-pr-98-run-651",
+  "versionName": "experimental-pr-98-run-651",
+  "versionCode": 100651,
+  "apkName": "PCL-8.6-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-98-run-651/PCL-8.6-experimental.2.apk",
   "apkSize": 20959189,
-  "sha256": "20452f89e5d11edea068e666b8dc846901d34db5a68e15185f854d88b0f394ef",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-98-run-650",
+  "sha256": "9ed7e5e7f1b01d6237181b8edc1bc2bb1fb5781ec31988a4ce42c64660407a42",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-98-run-651",
   "notes": [
+    "Verify release ABI and exercise actual Quit with emulator evidence",
     "Update Android dependency and toolchain pins",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#97)"
   ]
