@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-256",
-  "versionName": "experimental-pr-59-run-256",
-  "versionCode": 100256,
-  "apkName": "NetSpeed-7.5-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-59-run-256/NetSpeed-7.5-experimental.1.apk",
-  "apkSize": 20307439,
-  "sha256": "361f83a086614e5d2cd56dbfca42f8b96726ee28298c1ec3e40b006af8f285af",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-59-run-256",
+  "tag": "experimental-pr-61-run-258",
+  "versionName": "experimental-pr-61-run-258",
+  "versionCode": 100258,
+  "apkName": "NetSpeed-7.6-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-61-run-258/NetSpeed-7.6-experimental.1.apk",
+  "apkSize": 20520542,
+  "sha256": "37f1d3b5a5f4832aca99ca03de160e61696467287e80aa9b982841fcce11b322",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-61-run-258",
   "notes": [
-    "Fix merged branch cleanup on trusted main pushes",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#58)"
+    "Update Android dependencies and build toolchain",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#60)"
   ]
 }

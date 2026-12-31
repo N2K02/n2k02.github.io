@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-446",
-  "versionName": "experimental-pr-65-run-446",
-  "versionCode": 100446,
-  "apkName": "SpeedTester-10.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-65-run-446/SpeedTester-10.9-experimental.1.apk",
-  "apkSize": 2965550,
-  "sha256": "24a7e2f862d7e8599400c0f9f44026bf025d51c4602d1641bd4aa4192c23bb5e",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-65-run-446",
+  "tag": "experimental-pr-67-run-448",
+  "versionName": "experimental-pr-67-run-448",
+  "versionCode": 100448,
+  "apkName": "SpeedTester-11.0-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-67-run-448/SpeedTester-11.0-experimental.1.apk",
+  "apkSize": 2978133,
+  "sha256": "cef9e4c72a22cfd440557a1eafa5d22fdab23e84e6134ccaf7b056b15523c80c",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-67-run-448",
   "notes": [
-    "Fix merged branch cleanup on trusted main pushes",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#64)"
+    "Update Android dependencies and build toolchain",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#66)"
   ]
 }

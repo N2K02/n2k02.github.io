@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-54-run-263",
-  "versionName": "experimental-pr-54-run-263",
-  "versionCode": 100263,
-  "apkName": "BCam-7.1-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-54-run-263/BCam-7.1-experimental.2.apk",
-  "apkSize": 28360901,
-  "sha256": "eb0d75006790b6a936a71bf4263ca885258b5339c7ae7f0d68788db02be9c4ab",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-54-run-263",
+  "tag": "experimental-pr-57-run-265",
+  "versionName": "experimental-pr-57-run-265",
+  "versionCode": 100265,
+  "apkName": "BCam-7.2-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-57-run-265/BCam-7.2-experimental.1.apk",
+  "apkSize": 31449613,
+  "sha256": "f3838fc5011dcb675cba7eedcef50fa0f62b2fa4377e225eca4974f74c136181",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-57-run-265",
   "notes": [
-    "Use shared updater 0.1.49",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#55)",
-    "Restore safe automatic merged branch cleanup"
+    "Update Android dependencies and build toolchain",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#56)"
   ]
 }

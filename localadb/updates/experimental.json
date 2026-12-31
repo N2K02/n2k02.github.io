@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-428",
-  "versionName": "experimental-pr-46-run-428",
-  "versionCode": 100428,
-  "apkName": "LocalAdb-4.6-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-46-run-428/LocalAdb-4.6-experimental.1.apk",
-  "apkSize": 40613472,
-  "sha256": "5a9341e4dd7615f722691a73b09da6348a608e4fb48a357ec39df1d54fe5044d",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-46-run-428",
+  "tag": "experimental-pr-48-run-431",
+  "versionName": "experimental-pr-48-run-431",
+  "versionCode": 100431,
+  "apkName": "LocalAdb-4.8-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-48-run-431/LocalAdb-4.8-experimental.1.apk",
+  "apkSize": 41006799,
+  "sha256": "f83bd8688953c2932f0e0b3b59d50409f45495d58f9dbe4967a1efe329529dfe",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-48-run-431",
   "notes": [
-    "Use shared updater 0.1.49",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#45)"
+    "Update Android dependency and toolchain pins",
+    "Keep stable build numbers above test builds [skip ci] (#47)"
   ]
 }

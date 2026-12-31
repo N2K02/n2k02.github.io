@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-96-run-648",
-  "versionName": "experimental-pr-96-run-648",
-  "versionCode": 100648,
-  "apkName": "PCL-8.5-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-96-run-648/PCL-8.5-experimental.1.apk",
-  "apkSize": 20746153,
-  "sha256": "fcd8454dcf5c4ba6a5e56a347f13d81f873ffded95782e55d2116740363b4e5f",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-96-run-648",
+  "tag": "experimental-pr-98-run-650",
+  "versionName": "experimental-pr-98-run-650",
+  "versionCode": 100650,
+  "apkName": "PCL-8.6-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-98-run-650/PCL-8.6-experimental.1.apk",
+  "apkSize": 20959189,
+  "sha256": "20452f89e5d11edea068e666b8dc846901d34db5a68e15185f854d88b0f394ef",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-98-run-650",
   "notes": [
-    "Use shared updater 0.1.49",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#95)"
+    "Update Android dependency and toolchain pins",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#97)"
   ]
 }

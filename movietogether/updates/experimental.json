@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-41-run-185",
-  "versionName": "experimental-pr-41-run-185",
-  "versionCode": 100185,
-  "apkName": "MovieTogether-4.6-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-41-run-185/MovieTogether-4.6-experimental.2.apk",
-  "apkSize": 38226439,
-  "sha256": "a8fc4ddd0032570f6626b496fa64c6131d035ecb45bc6d336a84a7423038b823",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-41-run-185",
+  "tag": "experimental-pr-44-run-187",
+  "versionName": "experimental-pr-44-run-187",
+  "versionCode": 100187,
+  "apkName": "MovieTogether-4.7-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-44-run-187/MovieTogether-4.7-experimental.1.apk",
+  "apkSize": 38504610,
+  "sha256": "b5d70d77845c3efc68913b4f10f1fdb08fc10ae5ce0d49098b1a276458d104ac",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-44-run-187",
   "notes": [
-    "Use shared updater 0.1.49",
+    "Update Android libraries and build toolchain",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#43)",
+    "Use shared updater 0.1.49 (#41)",
     "Add AGENTS.md, shared rules for AI assistants [skip ci] (#42)",
-    "Restore safe automatic merged branch cleanup",
     "A finished movie no longer starts again by itself (#40)",
     "Updates are a much smaller download (#39)",
     "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)",
     "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#37)",
     "Rooms work on Android 17, phones stay in step, subtitles made on the phone (#36)",
-    "Use main push as the only automatic stable APK trigger (#34)",
-    "ci: daily APK, artifact, run, tag and cache retention (#33)"
+    "Use main push as the only automatic stable APK trigger (#34)"
   ]
 }

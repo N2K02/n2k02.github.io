@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-82-run-274",
-  "versionName": "experimental-pr-82-run-274",
-  "versionCode": 100274,
-  "apkName": "PBar-8.7-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-82-run-274/PBar-8.7-experimental.2.apk",
-  "apkSize": 20618980,
-  "sha256": "9a13d9e0654636daa83527d6b5ffc07b4d3234948c00bfcacc27bef3e31a6736",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-82-run-274",
+  "tag": "experimental-pr-85-run-276",
+  "versionName": "experimental-pr-85-run-276",
+  "versionCode": 100276,
+  "apkName": "PBar-8.8-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-85-run-276/PBar-8.8-experimental.1.apk",
+  "apkSize": 20831972,
+  "sha256": "6cb68931fa10cff5a0d320d0c315c2409f3a7d428a9db552ce373c32b91fef6d",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-85-run-276",
   "notes": [
-    "Use shared updater 0.1.49",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#83)",
-    "Restore safe automatic merged branch cleanup"
+    "Update Android libraries and build toolchain",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#84)"
   ]
 }

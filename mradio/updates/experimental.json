@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-439",
-  "versionName": "experimental-pr-59-run-439",
-  "versionCode": 100439,
-  "apkName": "MRadio-8.2-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-59-run-439/MRadio-8.2-experimental.5.apk",
-  "apkSize": 25134943,
-  "sha256": "efe4f0998a1fb720b2b731dfe64fbf7b93efb02cfb4844e191ee4241de348d05",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-59-run-439",
+  "tag": "experimental-pr-63-run-441",
+  "versionName": "experimental-pr-63-run-441",
+  "versionCode": 100441,
+  "apkName": "MRadio-8.4-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-63-run-441/MRadio-8.4-experimental.1.apk",
+  "apkSize": 25532465,
+  "sha256": "55de9517d1ad5a87adb636f28fdd0fa2801ceb1043b040f85ac70f1880450da1",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-63-run-441",
   "notes": [
-    "Restore safe automatic merged branch cleanup",
-    "The radio alarm rings at the alarm volume, also with media muted or during a call (#58)"
+    "Update Android libraries and build toolchain",
+    "Keep stable build numbers above test builds [skip ci] (#62)"
   ]
 }

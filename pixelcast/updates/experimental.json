@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-52-run-223",
-  "versionName": "experimental-pr-52-run-223",
-  "versionCode": 100223,
-  "apkName": "PixelCast-6.9-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-52-run-223/PixelCast-6.9-experimental.2.apk",
-  "apkSize": 31654322,
-  "sha256": "220d068e550e173ece1d702ab80e568e5f3d4ce12f87c9be5b36bbbf2b18c15b",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-52-run-223",
+  "tag": "experimental-pr-56-run-226",
+  "versionName": "experimental-pr-56-run-226",
+  "versionCode": 100226,
+  "apkName": "PixelCast-7.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-56-run-226/PixelCast-7.1-experimental.1.apk",
+  "apkSize": 31859233,
+  "sha256": "72d5630deb659c178d6b2b9685784f9c967a44500479117387984f6d14cb8275",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-56-run-226",
   "notes": [
-    "Use shared updater 0.1.49",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#53)",
-    "Restore safe automatic merged branch cleanup"
+    "Update Android libraries and build toolchain",
+    "Keep stable build numbers above test builds [skip ci] (#55)"
   ]
 }
