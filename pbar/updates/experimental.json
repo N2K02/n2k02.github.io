@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-86-run-282",
-  "versionName": "experimental-pr-86-run-282",
-  "versionCode": 100282,
-  "apkName": "PBar-8.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-86-run-282/PBar-8.9-experimental.1.apk",
+  "tag": "experimental-pr-87-run-283",
+  "versionName": "experimental-pr-87-run-283",
+  "versionCode": 100283,
+  "apkName": "PBar-8.9-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-283/PBar-8.9-experimental.2.apk",
   "apkSize": 20831972,
-  "sha256": "d7f6fd5756215995ba076b98dff297ed1e8e5dd55233413f84b41169435c1692",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-86-run-282",
+  "sha256": "dea8b0a6f02e0996f0ed2d9eaf83873c0dc44efa1f7c9d14a7d2983f6be44453",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-283",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work"
+    "Pause hidden timer polling and stop saturated progress redraws"
   ]
 }

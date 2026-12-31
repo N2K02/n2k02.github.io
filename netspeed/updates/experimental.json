@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-62-run-266",
-  "versionName": "experimental-pr-62-run-266",
-  "versionCode": 100267,
-  "apkName": "NetSpeed-7.7-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-62-run-266/NetSpeed-7.7-experimental.2.apk",
-  "apkSize": 20520542,
-  "sha256": "d68fb71cbf105e4a2e2b41c5987b59f4900c626f2bdbb4cfea92b67ab1e27542",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-62-run-266",
+  "tag": "experimental-pr-63-run-267",
+  "versionName": "experimental-pr-63-run-267",
+  "versionCode": 100268,
+  "apkName": "NetSpeed-7.7-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-267/NetSpeed-7.7-experimental.3.apk",
+  "apkSize": 20536926,
+  "sha256": "1181f0cde3dfeacd5dac27aafbc97f06ccc5ccd7213845aa7239cffe10ac064f",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-267",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work"
+    "Avoid redundant traffic accounting and preserve sample windows"
   ]
 }

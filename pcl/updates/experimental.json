@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-99-run-653",
-  "versionName": "experimental-pr-99-run-653",
-  "versionCode": 100653,
-  "apkName": "PCL-8.6-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-99-run-653/PCL-8.6-experimental.4.apk",
-  "apkSize": 20746153,
-  "sha256": "6bd118bf93990f666c771f53cac3a29e9e373ce8bd2c3df9cb5069b23bef443d",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-99-run-653",
+  "tag": "experimental-pr-99-run-655",
+  "versionName": "experimental-pr-99-run-655",
+  "versionCode": 100655,
+  "apkName": "PCL-8.7-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-99-run-655/PCL-8.7-experimental.1.apk",
+  "apkSize": 20959175,
+  "sha256": "1e9327a9742d9bbcad67cae43bbf58c411cc1ea33a43e33e70e28b5bbc6a1fd8",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-99-run-655",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#97)"
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

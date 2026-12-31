@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-272",
-  "versionName": "experimental-pr-59-run-272",
-  "versionCode": 100272,
-  "apkName": "BCam-7.3-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-272/BCam-7.3-experimental.2.apk",
-  "apkSize": 31449613,
-  "sha256": "c0d3caa04fd988bb122d0f9fcd8e2d202d57a8ae6c2cade56486a0ca03f70080",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-272",
+  "tag": "experimental-pr-59-run-273",
+  "versionName": "experimental-pr-59-run-273",
+  "versionCode": 100273,
+  "apkName": "BCam-7.3-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-273/BCam-7.3-experimental.3.apk",
+  "apkSize": 31453709,
+  "sha256": "06cac5ad12b90ca139e46a1668c2cbd0b2dbf0a3ea8fc5012df482a8a00c6da3",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-273",
   "notes": [
+    "Map bundled inference model and reuse LiteRT output tensors",
     "Suspend recording overlay blink callbacks while screen is off"
   ]
 }

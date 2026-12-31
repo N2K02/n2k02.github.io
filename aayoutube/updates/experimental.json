@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1219",
-  "versionName": "experimental-pr-74-run-1219",
-  "versionCode": 101219,
-  "apkName": "AAYoutube-10.5-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1219/AAYoutube-10.5-experimental.3.apk",
+  "tag": "experimental-pr-74-run-1220",
+  "versionName": "experimental-pr-74-run-1220",
+  "versionCode": 101220,
+  "apkName": "AAYoutube-10.5-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1220/AAYoutube-10.5-experimental.4.apk",
   "apkSize": 24575634,
-  "sha256": "dfdb72c33700253bdacaa78786737cf72e89c8f26f75ffd92422fb2df07b0652",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1219",
+  "sha256": "71f3f70ca9e2ef75ce20367c2c89e63e92a38a8dbf4e60c5d0afcb9126e2bafa",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1220",
   "notes": [
+    "Profile same-source and same-signer disposable Android memory controls",
     "Resolve no_std Android loader symbol and compare matched app baselines",
     "Wire generated native libraries with AGP variant source API",
     "Use a lean Rust native engine for bounded timed-text metadata"

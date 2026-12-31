@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-64-run-446",
-  "versionName": "experimental-pr-64-run-446",
-  "versionCode": 100446,
-  "apkName": "MRadio-8.4-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-64-run-446/MRadio-8.4-experimental.6.apk",
-  "apkSize": 25134943,
-  "sha256": "e39526816094ea711372a8237130a6b474ff9080498bf82108c8a9ea957d3eca",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-64-run-446",
+  "tag": "experimental-pr-65-run-449",
+  "versionName": "experimental-pr-65-run-449",
+  "versionCode": 100498,
+  "apkName": "MRadio-8.5-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-449/MRadio-8.5-experimental.1.apk",
+  "apkSize": 25532465,
+  "sha256": "deaaef29950c5e4502799434f7f9c53f11908df67c699770ad57d7f0d4077d48",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-449",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work",
-    "Keep stable build numbers above test builds [skip ci] (#62)"
+    "Bound remote radio inputs and commit playlist imports atomically off UI thread"
   ]
 }

@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1508",
-  "versionName": "9.6-experimental.1",
-  "versionCode": 101508,
-  "apkName": "VREC-9.6-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1508/VREC-9.6-experimental.1.apk",
+  "tag": "experimental-pr-124-run-1510",
+  "versionName": "9.6-experimental.3",
+  "versionCode": 101510,
+  "apkName": "VREC-9.6-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1510/VREC-9.6-experimental.3.apk",
   "apkSize": 21932719,
-  "sha256": "bf68f6e8ad4a6270d194ef4bef9c184ac41dfa96229adea00fd8612e1aeacd46",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1508",
+  "sha256": "1646c8356a876a90cf887b6b2a643cefa26fd48e6a14e3bf9eac0a2b45933e22",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1510",
   "notes": [
+    "Verify recording sheet dismissal after emulator launcher ANR",
     "Verify complete Ogg imports with a bounded Rust integrity scanner"
   ],
   "backends": [

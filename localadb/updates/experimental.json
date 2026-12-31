@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-49-run-435",
-  "versionName": "experimental-pr-49-run-435",
-  "versionCode": 100435,
-  "apkName": "LocalAdb-4.8-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-49-run-435/LocalAdb-4.8-experimental.3.apk",
-  "apkSize": 40613472,
-  "sha256": "2cc1e7d204163b74ab70b743569ad28090a43f8e399102af6bab3f8ba241a8af",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-49-run-435",
+  "tag": "experimental-pr-49-run-437",
+  "versionName": "experimental-pr-49-run-437",
+  "versionCode": 100487,
+  "apkName": "LocalAdb-4.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-49-run-437/LocalAdb-4.9-experimental.1.apk",
+  "apkSize": 41006799,
+  "sha256": "2a1f97d4b795c2dad700434cbc211d1653f0ce3c942a8f5a92e78078d9ee6c7b",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-49-run-437",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work",
-    "Keep stable build numbers above test builds [skip ci] (#47)"
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }
