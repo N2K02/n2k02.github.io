@@ -18,9 +18,9 @@
       "apkUrl": "https://github.com/N2K02/McpAdbAndroidLogger/releases/download/experimental-adb-pr-56-run-710/McpAdbAndroidLogger-ADB-4.3-experimental.6.apk"
     },
     "shizuku": {
-      "tag": "experimental-shizuku-pr-82-run-808",
-      "apkName": "McpAdbAndroidLogger-SHIZUKU-5.8-experimental.7.apk",
-      "apkUrl": "https://github.com/N2K02/McpAdbAndroidLogger/releases/download/experimental-shizuku-pr-82-run-808/McpAdbAndroidLogger-SHIZUKU-5.8-experimental.7.apk"
+      "tag": "experimental-shizuku-pr-82-run-812",
+      "apkName": "McpAdbAndroidLogger-SHIZUKU-5.8-experimental.8.apk",
+      "apkUrl": "https://github.com/N2K02/McpAdbAndroidLogger/releases/download/experimental-shizuku-pr-82-run-812/McpAdbAndroidLogger-SHIZUKU-5.8-experimental.8.apk"
     }
   }
 }

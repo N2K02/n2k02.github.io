@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-449",
-  "versionName": "experimental-pr-50-run-449",
-  "versionCode": 100493,
-  "apkName": "LocalAdb-4.9-experimental.7.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-449/LocalAdb-4.9-experimental.7.apk",
-  "apkSize": 41171313,
-  "sha256": "7631b980d97e0190d3818a86096320809c5905499ea27f5dadba94a0baabebac",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-449",
+  "tag": "experimental-pr-50-run-451",
+  "versionName": "experimental-pr-50-run-451",
+  "versionCode": 100494,
+  "apkName": "LocalAdb-4.9-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-451/LocalAdb-4.9-experimental.8.apk",
+  "apkSize": 43494160,
+  "sha256": "4210356348cea143075d092844e7233dc970bbef422832777bad7cf9fefc85b5",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-451",
   "notes": [
+    "Verify updater transitive NetworkCore on the actual runtime graph",
+    "Add bounded Rust helper recovery and verified shared updater successor",
     "Test actual toggle ancestor for Shizuku consent verification",
     "Align permission toggle accessibility with real state and verify fresh consent precondition",
     "Preserve exact fixture accessible button labels for real consent smoke",
@@ -16,8 +18,6 @@
     "Stage 2: Rust exact permission readback and stale Binder/identity consent guards",
     "Keep compact Home metrics regression aligned with accurate eligible-app label",
     "Add original Rust Shizuku lifecycle policy with verified Next compatibility foundation",
-    "Pin verified experimental Rust ADB parser and gate exact native consumer APKs",
-    "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Use updater 0.1.54 and verify experimental APK version identity"
+    "Pin verified experimental Rust ADB parser and gate exact native consumer APKs"
   ]
 }
