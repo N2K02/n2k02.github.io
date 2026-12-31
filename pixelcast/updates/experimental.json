@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-233",
-  "versionName": "experimental-pr-58-run-233",
-  "versionCode": 100282,
-  "apkName": "PixelCast-7.2-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-233/PixelCast-7.2-experimental.2.apk",
+  "tag": "experimental-pr-58-run-234",
+  "versionName": "experimental-pr-58-run-234",
+  "versionCode": 100283,
+  "apkName": "PixelCast-7.2-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-234/PixelCast-7.2-experimental.3.apk",
   "apkSize": 31859478,
-  "sha256": "d8fecfb97504c42cd78f7b6ea31556f7baef8487442ea755429a6711f8913a08",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-233",
+  "sha256": "9ab6076be11f9453b3d22a333ac03a41e5e9691d2b675f5cbc8251dc8fdd8c6e",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-234",
   "notes": [
+    "Label subtitle fixtures with the current emulator app context",
     "Relabel synthetic emulator media for the currently installed app UID",
     "Use concrete JNI source directory and host-portable test linkage",
     "Implement experimental Rust HTTP range parser and comparison tests"

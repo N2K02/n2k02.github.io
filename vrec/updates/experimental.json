@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1510",
-  "versionName": "9.6-experimental.3",
-  "versionCode": 101510,
-  "apkName": "VREC-9.6-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1510/VREC-9.6-experimental.3.apk",
-  "apkSize": 21932719,
-  "sha256": "1646c8356a876a90cf887b6b2a643cefa26fd48e6a14e3bf9eac0a2b45933e22",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1510",
+  "tag": "experimental-pr-124-run-1511",
+  "versionName": "9.6-experimental.4",
+  "versionCode": 101511,
+  "apkName": "VREC-9.6-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1511/VREC-9.6-experimental.4.apk",
+  "apkSize": 21933611,
+  "sha256": "d837a2585c11e7606ce2b23ad8451d27435f1b017c37e3dfbda81a7df908f24b",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1511",
   "notes": [
+    "Pin verified ADB core 0.1.12 and protect recorder socket and stop contracts",
     "Verify recording sheet dismissal after emulator launcher ANR",
     "Verify complete Ogg imports with a bounded Rust integrity scanner"
   ],

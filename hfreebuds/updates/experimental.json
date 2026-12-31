@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-267",
-  "versionName": "experimental-pr-57-run-267",
-  "versionCode": 100317,
-  "apkName": "HFreebuds-7.9-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-57-run-267/HFreebuds-7.9-experimental.1.apk",
+  "tag": "experimental-pr-58-run-268",
+  "versionName": "experimental-pr-58-run-268",
+  "versionCode": 100318,
+  "apkName": "HFreebuds-7.9-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-268/HFreebuds-7.9-experimental.2.apk",
   "apkSize": 20815373,
-  "sha256": "0cb6c65a90ad202835d98d5febef0a34afc67f7f1d266eb29400e333ae0d1e81",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-57-run-267",
+  "sha256": "adf15a389cb900060ba4122885ab21ed235606d9ec17426ab125c9d9d7c558b0",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-268",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work"
+    "Bound Bluetooth frame parsing and reduce protocol allocations"
   ]
 }

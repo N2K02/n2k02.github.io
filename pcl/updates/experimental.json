@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-99-run-655",
-  "versionName": "experimental-pr-99-run-655",
-  "versionCode": 100655,
-  "apkName": "PCL-8.7-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-99-run-655/PCL-8.7-experimental.1.apk",
-  "apkSize": 20959175,
-  "sha256": "1e9327a9742d9bbcad67cae43bbf58c411cc1ea33a43e33e70e28b5bbc6a1fd8",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-99-run-655",
+  "tag": "experimental-pr-100-run-657",
+  "versionName": "experimental-pr-100-run-657",
+  "versionCode": 100657,
+  "apkName": "PCL-8.7-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-657/PCL-8.7-experimental.2.apk",
+  "apkSize": 20959179,
+  "sha256": "2ece17331f8c90903eb66f79407e8891805d03cd8d1f73f12ada730967c25d83",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-657",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work"
+    "Protect both stream openers with owned-session cleanup",
+    "Bound contact synchronization and bind checksums to serialized session transfers"
   ]
 }

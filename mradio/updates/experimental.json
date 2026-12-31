@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-449",
-  "versionName": "experimental-pr-65-run-449",
-  "versionCode": 100498,
-  "apkName": "MRadio-8.5-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-449/MRadio-8.5-experimental.1.apk",
+  "tag": "experimental-pr-65-run-451",
+  "versionName": "experimental-pr-65-run-451",
+  "versionCode": 100500,
+  "apkName": "MRadio-8.5-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-451/MRadio-8.5-experimental.3.apk",
   "apkSize": 25532465,
-  "sha256": "deaaef29950c5e4502799434f7f9c53f11908df67c699770ad57d7f0d4077d48",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-449",
+  "sha256": "99e2efe3f9298918773028b02668f59992e2cd730bb001188d8bbff35a596065",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-451",
   "notes": [
+    "Keep standardized experimental version in the signed MRadio manifest",
+    "Exercise atomic M3U import through the release SAF UI",
     "Bound remote radio inputs and commit playlist imports atomically off UI thread"
   ]
 }

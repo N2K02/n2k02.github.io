@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-455",
-  "versionName": "experimental-pr-69-run-455",
-  "versionCode": 100455,
-  "apkName": "SpeedTester-11.1-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-455/SpeedTester-11.1-experimental.1.apk",
+  "tag": "experimental-pr-69-run-456",
+  "versionName": "experimental-pr-69-run-456",
+  "versionCode": 100456,
+  "apkName": "SpeedTester-11.1-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-456/SpeedTester-11.1-experimental.2.apk",
   "apkSize": 3105454,
-  "sha256": "d120db2c51eea6788d1b32156c9e9be4dae75f28c13b5ca4f4bd6509fe956cf0",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-455",
+  "sha256": "7bb6447770a7c5b359766ac66775fb1d61ea5b4e60c703d67a022acd487cf346",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-456",
   "notes": [
+    "Pin published shared updater 0.1.54",
     "Add bounded Rust throughput summaries and native parity benchmarks"
   ]
 }
