@@ -1,23 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-72-run-1213",
-  "versionName": "experimental-pr-72-run-1213",
-  "versionCode": 101213,
-  "apkName": "AAYoutube-10.4-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-72-run-1213/AAYoutube-10.4-experimental.23.apk",
-  "apkSize": 24477017,
-  "sha256": "ccb3e0e9eda1206feb9b803dd6cd95ea12340447fad689d9910a7c8fe85c2680",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-72-run-1213",
+  "tag": "experimental-pr-73-run-1214",
+  "versionName": "experimental-pr-73-run-1214",
+  "versionCode": 101214,
+  "apkName": "AAYoutube-10.4-experimental.24.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-73-run-1214/AAYoutube-10.4-experimental.24.apk",
+  "apkSize": 24173741,
+  "sha256": "78332566880a813e9f32e7026e45b4129103c551921fba145a547254de5b142c",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-73-run-1214",
   "notes": [
-    "Update verified Android libraries and enforce published shared runtime pins",
-    "Paint search history contrast on opening and asynchronous insertion",
-    "Improve search history contrast, dismiss stale menus and coalesce viewport resizes; verify reliability",
-    "Improve contrast of YouTube search suggestions and history",
-    "Keep audio cover across automatic seeks and improve background return layout",
-    "Avoid redundant Smart Song stream reloads and reveal high-quality frames promptly",
-    "Keep Smart Song quality restoration covered and speed up PiP recovery",
-    "No map without a video on the car's screen, and one answer is enough",
-    "An app that takes the sound and still loads has its time again",
-    "Contract tests: a video's end is not the user's pause"
+    "Document Rust as preferred language for suitable native Android work",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#70)"
   ]
 }

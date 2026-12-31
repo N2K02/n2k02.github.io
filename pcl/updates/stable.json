@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v8.5",
-  "versionName": "v8.5",
-  "versionCode": 100649,
-  "apkName": "PCL-8.5.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/v8.5/PCL-8.5.apk",
-  "apkSize": 1580837,
-  "sha256": "002a209dafe323ad0aa277d3fbe2bb09bcd7a8e35cbedd25f5dab30d2122e685",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/v8.5",
+  "tag": "v8.6",
+  "versionName": "v8.6",
+  "versionCode": 100654,
+  "apkName": "PCL-8.6.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/v8.6/PCL-8.6.apk",
+  "apkSize": 1581160,
+  "sha256": "87d6393e50b05330d0afee1e4b5b2bd342d89868a0a18ed7a517a4069d036a32",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/v8.6",
   "notes": [
-    "Use shared updater 0.1.49 (#96)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#95)"
+    "Release verified Android reliability and dependency updates (#98)",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#97)"
   ]
 }

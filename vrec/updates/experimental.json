@@ -1,19 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-122-run-1505",
-  "versionName": "9.5-experimental.5",
-  "versionCode": 101505,
-  "apkName": "VREC-9.5-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-122-run-1505/VREC-9.5-experimental.5.apk",
-  "apkSize": 21612701,
-  "sha256": "24d27ae068a1d01be640b30384ae7302eb436aab23a1619e902385c17668c5da",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-122-run-1505",
+  "tag": "experimental-pr-123-run-1506",
+  "versionName": "9.5-experimental.6",
+  "versionCode": 101506,
+  "apkName": "VREC-9.5-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-123-run-1506/VREC-9.5-experimental.6.apk",
+  "apkSize": 21557318,
+  "sha256": "dc6ad229398131576d7beb63a451292d14749112dae7e4896391ead3b0baae6d",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-123-run-1506",
   "notes": [
-    "Use one verified UI collector and assert continuous recording through Quit",
-    "Repin approved shared releases and verify resolved consumer dependencies",
-    "Reject stale UI trees and wait for the recovered call screen",
-    "Verify release ABI and exercise actual Quit with emulator evidence",
-    "Update Android dependency and toolchain pins",
+    "Document Rust as preferred language for suitable native Android work",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#121)"
   ],
   "backends": [

@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v7.7",
-  "versionName": "v7.7",
-  "versionCode": 100260,
-  "apkName": "HFreebuds-7.7.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/v7.7/HFreebuds-7.7.apk",
-  "apkSize": 1437429,
-  "sha256": "0b136f502888fe5fac456fbc1c0170bd460cc8b09c08ab81b311516b56e9d7c5",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/v7.7",
+  "tag": "v7.8",
+  "versionName": "v7.8",
+  "versionCode": 100316,
+  "apkName": "HFreebuds-7.8.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/v7.8/HFreebuds-7.8.apk",
+  "apkSize": 1453924,
+  "sha256": "90680450e7a4bd96bb38cd98b903a6e8e761750b2094a36fb67571dc49f0e480",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/v7.8",
   "notes": [
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#54)"
+    "Release verified Android reliability and dependency updates (#56)",
+    "Keep stable build numbers above test builds [skip ci] (#55)"
   ]
 }

@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v7.1",
-  "versionName": "v7.1",
-  "versionCode": 100264,
-  "apkName": "BCam-7.1.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v7.1/BCam-7.1.apk",
-  "apkSize": 9093435,
-  "sha256": "19f98abd7f7d06199d9e83e831debda062678c159ca11bd21f9214c626b93ff2",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v7.1",
+  "tag": "v7.2",
+  "versionName": "v7.2",
+  "versionCode": 100270,
+  "apkName": "BCam-7.2.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/v7.2/BCam-7.2.apk",
+  "apkSize": 10756739,
+  "sha256": "04574316bdb44ffe5d20db06c9b71ecd4bce949c75d1c02b0affb87244e8bf8e",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/v7.2",
   "notes": [
-    "Use shared updater 0.1.49 (#54)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#55)"
+    "Release verified Android reliability and dependency updates (#57)",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#56)"
   ]
 }

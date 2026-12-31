@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v3.3",
-  "versionName": "v3.3",
-  "versionCode": 100162,
-  "apkName": "ChargeWatt-3.3.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/v3.3/ChargeWatt-3.3.apk",
-  "apkSize": 1365485,
-  "sha256": "6bbe1a67bc2b172b9c10b0749268daf08cdfd1a252f1196794fcc3c85546c9e4",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/v3.3",
+  "tag": "v3.4",
+  "versionName": "v3.4",
+  "versionCode": 100168,
+  "apkName": "ChargeWatt-3.4.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/v3.4/ChargeWatt-3.4.apk",
+  "apkSize": 1381980,
+  "sha256": "f1501f0287b00422dd80a2d77d8fff8840726bf1a8df6649438c4395423710c6",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/v3.4",
   "notes": [
-    "Use shared updater 0.1.49 (#28)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#29)"
+    "Release verified Android reliability and dependency updates (#31)",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#30)"
   ]
 }

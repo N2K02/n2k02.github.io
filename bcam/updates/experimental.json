@@ -1,18 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-268",
-  "versionName": "experimental-pr-57-run-268",
-  "versionCode": 100268,
-  "apkName": "BCam-7.2-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-57-run-268/BCam-7.2-experimental.4.apk",
-  "apkSize": 31449613,
-  "sha256": "4c6b988f52070e814fc77ca0cb08b1d14c1384bd17f108626043bdb508d4b308",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-57-run-268",
+  "tag": "experimental-pr-58-run-269",
+  "versionName": "experimental-pr-58-run-269",
+  "versionCode": 100269,
+  "apkName": "BCam-7.2-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-58-run-269/BCam-7.2-experimental.5.apk",
+  "apkSize": 28360901,
+  "sha256": "a0acc2ee95e56d7154541c8622b05bcf4b8d49f4dd48c60367345af496bb7364",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-58-run-269",
   "notes": [
-    "Pin published theme and updater and preserve emulator reliability checks",
-    "Use actual focused activity in emulator reliability checks and regressions",
-    "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
-    "Update Android dependencies and build toolchain",
+    "Document Rust as preferred language for suitable native Android work",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#56)"
   ]
 }

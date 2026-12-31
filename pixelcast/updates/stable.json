@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v7.0",
-  "versionName": "v7.0",
-  "versionCode": 100225,
-  "apkName": "PixelCast-7.0.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v7.0/PixelCast-7.0.apk",
-  "apkSize": 11428502,
-  "sha256": "6875da5d3177e933c3ed941c98e22bd91d70e7fd12d19a7308e7d5917116706e",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v7.0",
+  "tag": "v7.1",
+  "versionName": "v7.1",
+  "versionCode": 100280,
+  "apkName": "PixelCast-7.1.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/v7.1/PixelCast-7.1.apk",
+  "apkSize": 11444997,
+  "sha256": "c14df029e172e07e2764134606e571bdfc6cea7d8dbb5692259b05741fe4c5ed",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/v7.1",
   "notes": [
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#54)"
+    "Release verified Android reliability and dependency updates (#56)",
+    "Keep stable build numbers above test builds [skip ci] (#55)"
   ]
 }

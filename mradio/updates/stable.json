@@ -1,16 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v8.3",
-  "versionName": "v8.3",
-  "versionCode": 100440,
-  "apkName": "MRadio-8.3.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v8.3/MRadio-8.3.apk",
-  "apkSize": 2839666,
-  "sha256": "9a8d6d958f4410869d6d764382a7d00860c594693082ea0e4b338d95fe7c62f2",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v8.3",
+  "tag": "v8.4",
+  "versionName": "v8.4",
+  "versionCode": 100497,
+  "apkName": "MRadio-8.4.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/v8.4/MRadio-8.4.apk",
+  "apkSize": 2962756,
+  "sha256": "1bdce1a3e30a7791d611a7c33aa101b11dde45d893e751be810a79ca6735c3c7",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/v8.4",
   "notes": [
-    "Restore safe automatic merged-branch cleanup [skip ci]",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#61)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#60)"
+    "Release verified Android reliability and dependency updates (#63)",
+    "Keep stable build numbers above test builds [skip ci] (#62)"
   ]
 }

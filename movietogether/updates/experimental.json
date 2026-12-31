@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-44-run-190",
-  "versionName": "experimental-pr-44-run-190",
-  "versionCode": 100190,
-  "apkName": "MovieTogether-4.7-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-44-run-190/MovieTogether-4.7-experimental.4.apk",
-  "apkSize": 38504610,
-  "sha256": "5d6c4b78facc38d34602653dbf1059dd35993b5ade550f1803c421ed8bd08ddc",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-44-run-190",
+  "tag": "experimental-pr-45-run-191",
+  "versionName": "experimental-pr-45-run-191",
+  "versionCode": 100191,
+  "apkName": "MovieTogether-4.7-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-45-run-191/MovieTogether-4.7-experimental.5.apk",
+  "apkSize": 38226439,
+  "sha256": "acb237af0981f703de3b74c733c3006fac8a1f769a94972a8bafc42eebcc9f04",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-45-run-191",
   "notes": [
-    "Position end-race smoke through deterministic player controls",
-    "Pin published theme 0.1.21 and updater 0.1.52 and guard resolved versions",
-    "Guard Material3 ABI and exercise release reliability in emulator",
-    "Update Android libraries and build toolchain",
+    "Document Rust as preferred language for suitable native Android work",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#43)",
     "Use shared updater 0.1.49 (#41)",
     "Add AGENTS.md, shared rules for AI assistants [skip ci] (#42)",
     "A finished movie no longer starts again by itself (#40)",
     "Updates are a much smaller download (#39)",
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)",
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#37)",
+    "Rooms work on Android 17, phones stay in step, subtitles made on the phone (#36)",
+    "Use main push as the only automatic stable APK trigger (#34)"
   ]
 }

@@ -1,19 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-452",
-  "versionName": "experimental-pr-67-run-452",
-  "versionCode": 100452,
-  "apkName": "SpeedTester-11.0-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-67-run-452/SpeedTester-11.0-experimental.5.apk",
-  "apkSize": 2978133,
-  "sha256": "65f64cbb4523f9df1ddc45614578d39367dc05d232de4b2418cec85deb164086",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-67-run-452",
+  "tag": "experimental-pr-68-run-453",
+  "versionName": "experimental-pr-68-run-453",
+  "versionCode": 100453,
+  "apkName": "SpeedTester-11.0-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-68-run-453/SpeedTester-11.0-experimental.6.apk",
+  "apkSize": 2965550,
+  "sha256": "9f7821f8dee7b67d5e6e32de76def7c2601a571b638393e3744128e975d4f4af",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-68-run-453",
   "notes": [
-    "Verify app-owned window and task removal during Quit",
-    "Pin published theme and updater and preserve emulator reliability checks",
-    "Use actual focused activity in emulator reliability checks and regressions",
-    "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
-    "Update Android dependencies and build toolchain",
+    "Document Rust as preferred language for suitable native Android work",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#66)"
   ]
 }

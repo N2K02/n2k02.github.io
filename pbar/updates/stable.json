@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v8.7",
-  "versionName": "v8.7",
-  "versionCode": 100275,
-  "apkName": "PBar-8.7.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.7/PBar-8.7.apk",
-  "apkSize": 1560356,
-  "sha256": "dcd1675383cb518f66b383b2be5667674afa99383dea286672581ce524662644",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.7",
+  "tag": "v8.8",
+  "versionName": "v8.8",
+  "versionCode": 100281,
+  "apkName": "PBar-8.8.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/v8.8/PBar-8.8.apk",
+  "apkSize": 1576851,
+  "sha256": "3748e2127373acc861ca7c9ec32346102deb04cecdd46cafc11178cd046f145c",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/v8.8",
   "notes": [
-    "Use shared updater 0.1.49 (#82)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#83)"
+    "Release verified Android reliability and dependency updates (#85)",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#84)"
   ]
 }

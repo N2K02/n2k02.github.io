@@ -1,16 +1,16 @@
 {
   "channel": "stable",
-  "tag": "v9.4",
-  "versionName": "9.4",
-  "versionCode": 101500,
-  "apkName": "VREC-9.4.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.4/VREC-9.4.apk",
-  "apkSize": 21557282,
-  "sha256": "5b69df5b0b45f4a3cddb97202871f4c699b8e193584b61fd3ce81a5c025a53c6",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.4",
+  "tag": "v9.5",
+  "versionName": "9.5",
+  "versionCode": 101507,
+  "apkName": "VREC-9.5.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/v9.5/VREC-9.5.apk",
+  "apkSize": 21612681,
+  "sha256": "c0b59c1ff2d951e59054d2619ec985ed150b3a02f50d16cb3e1d8cd040b4f0dd",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/v9.5",
   "notes": [
-    "Use shared updater 0.1.49 (#120)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#119)"
+    "Release verified Android reliability and dependency updates (#122)",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#121)"
   ],
   "backends": [
     "adb",

@@ -1,20 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-61-run-263",
-  "versionName": "experimental-pr-61-run-263",
-  "versionCode": 100263,
-  "apkName": "NetSpeed-7.6-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-61-run-263/NetSpeed-7.6-experimental.6.apk",
-  "apkSize": 20520542,
-  "sha256": "a85453d85204cdf25ae8188a23d54744d40cc77e982e8faf2d69a2196ab68dac",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-61-run-263",
+  "tag": "experimental-pr-62-run-264",
+  "versionName": "experimental-pr-62-run-264",
+  "versionCode": 100266,
+  "apkName": "NetSpeed-7.7-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-62-run-264/NetSpeed-7.7-experimental.1.apk",
+  "apkSize": 20307439,
+  "sha256": "e419f5894aa48e4ca7e57f9a5d5fed187d6a9b39627c5ba44987369390011fbd",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-62-run-264",
   "notes": [
-    "Drive actual emulator display orientation and preserve fullscreen probe state",
-    "Keep fullscreen probe state and verify actual rotation and meter pixels",
-    "Pin published theme and updater and preserve emulator reliability checks",
-    "Use actual focused activity in emulator reliability checks and regressions",
-    "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
-    "Update Android dependencies and build toolchain",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#60)"
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

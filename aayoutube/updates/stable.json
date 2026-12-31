@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v10.3",
-  "versionName": "v10.3",
-  "versionCode": 101183,
-  "apkName": "AAYoutube-10.3.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v10.3/AAYoutube-10.3.apk",
-  "apkSize": 16714747,
-  "sha256": "51cec3c916589f2bdae78c87852e6fb412980acb0fedf0b595434d2081ca66fd",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v10.3",
+  "tag": "v10.4",
+  "versionName": "v10.4",
+  "versionCode": 101215,
+  "apkName": "AAYoutube-10.4.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/v10.4/AAYoutube-10.4.apk",
+  "apkSize": 16882913,
+  "sha256": "e72271af979df245db303777b3d11c824ca34ec569cbf75aa39790f113daf9fd",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/v10.4",
   "notes": [
-    "Use shared updater 0.1.49 (#69)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#68)"
+    "Release verified Android reliability and dependency updates (#72)",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#70)"
   ]
 }

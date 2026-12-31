@@ -1,19 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-445",
-  "versionName": "experimental-pr-63-run-445",
-  "versionCode": 100445,
-  "apkName": "MRadio-8.4-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-63-run-445/MRadio-8.4-experimental.5.apk",
-  "apkSize": 25532465,
-  "sha256": "f125409bb034b86667172d3ae6016ce7bdd52c93324f2bc4e96eebeb4d614e27",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-63-run-445",
+  "tag": "experimental-pr-64-run-446",
+  "versionName": "experimental-pr-64-run-446",
+  "versionCode": 100446,
+  "apkName": "MRadio-8.4-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-64-run-446/MRadio-8.4-experimental.6.apk",
+  "apkSize": 25134943,
+  "sha256": "e39526816094ea711372a8237130a6b474ff9080498bf82108c8a9ea957d3eca",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-64-run-446",
   "notes": [
-    "Pin published theme 0.1.21 and updater 0.1.52 and guard resolved versions",
-    "Guard Material3 ABI and exercise release reliability in emulator",
-    "Restore Media3 controller command negotiation with trusted defaults",
-    "Exercise release playback against a deterministic local station",
-    "Update Android libraries and build toolchain",
+    "Document Rust as preferred language for suitable native Android work",
     "Keep stable build numbers above test builds [skip ci] (#62)"
   ]
 }
