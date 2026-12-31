@@ -1,16 +1,21 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-86-run-286",
-  "versionName": "experimental-pr-86-run-286",
-  "versionCode": 100286,
-  "apkName": "PBar-8.9-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-86-run-286/PBar-8.9-experimental.5.apk",
-  "apkSize": 20831972,
-  "sha256": "c2cb2418b290d2e491a4bc3bbc4c3bf053c33a17aa98bfc201b99ed266aefe3c",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-86-run-286",
+  "tag": "experimental-pr-87-run-291",
+  "versionName": "experimental-pr-87-run-291",
+  "versionCode": 100291,
+  "apkName": "PBar-8.9-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-291/PBar-8.9-experimental.8.apk",
+  "apkSize": 20906021,
+  "sha256": "18015a71230bdd7f52ce9b56db7a25fbe2ae9bb2ce9b83bdb243eb9fc620ae52",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-291",
   "notes": [
-    "docs: permit Rust throughout every suitable project layer",
-    "docs: allow justified Rust migration of existing APIs",
-    "Document Rust as preferred language for suitable native Android work"
+    "Verify instrumentation target from binary Android manifest",
+    "Run JNI assertions from isolated no-dependency release smoke harness",
+    "Fix Android instrumentation test dependencies and preserve native crash evidence",
+    "Resolve generated JNI directory to a concrete Gradle SourceSet file",
+    "Move progress ETA numerical core to Rust",
+    "docs: prefer Rust across all suitable Android components [skip ci]",
+    "Pin published shared updater 0.1.54",
+    "Pause hidden timer polling and stop saturated progress redraws"
   ]
 }

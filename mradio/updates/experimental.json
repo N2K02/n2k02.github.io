@@ -1,16 +1,19 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-64-run-454",
-  "versionName": "experimental-pr-64-run-454",
-  "versionCode": 100503,
-  "apkName": "MRadio-8.5-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-64-run-454/MRadio-8.5-experimental.6.apk",
-  "apkSize": 25532465,
-  "sha256": "0ecdced45f1b411e098950186dab351254ee9b9d559f88ad8075dbfe06585447",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-64-run-454",
+  "tag": "experimental-pr-65-run-455",
+  "versionName": "experimental-pr-65-run-455",
+  "versionCode": 100504,
+  "apkName": "MRadio-8.5-experimental.7.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-455/MRadio-8.5-experimental.7.apk",
+  "apkSize": 27797968,
+  "sha256": "18dd861d3fff760e5faadcb4022c730089cb5ec741f284b97ab72697a0be077f",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-455",
   "notes": [
-    "docs: permit Rust throughout every suitable project layer",
-    "docs: allow justified Rust migration of existing APIs",
-    "Document Rust as preferred language for suitable native Android work"
+    "Integrate shared ARNE single-network live recovery (experimental)",
+    "docs: prefer Rust across all suitable Android components [skip ci]",
+    "Pin published shared updater 0.1.54",
+    "Keep standardized experimental version in the signed MRadio manifest",
+    "Exercise atomic M3U import through the release SAF UI",
+    "Bound remote radio inputs and commit playlist imports atomically off UI thread"
   ]
 }

@@ -1,17 +1,20 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-123-run-1514",
-  "versionName": "9.6-experimental.7",
-  "versionCode": 101514,
-  "apkName": "VREC-9.6-experimental.7.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-123-run-1514/VREC-9.6-experimental.7.apk",
-  "apkSize": 21612697,
-  "sha256": "d5eeac19f5a04608e2ba9b63270c6b8fb1923de76f737255c323788e60e76fed",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-123-run-1514",
+  "tag": "experimental-pr-124-run-1515",
+  "versionName": "9.6-experimental.8",
+  "versionCode": 101515,
+  "apkName": "VREC-9.6-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1515/VREC-9.6-experimental.8.apk",
+  "apkSize": 21941361,
+  "sha256": "0816b2de480ba80ec84a5a0d4ab7e0f4c5b3fd7f1c7fa789b115647d406d054b",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1515",
   "notes": [
-    "docs: permit Rust throughout every suitable project layer",
-    "docs: allow justified Rust migration of existing APIs",
-    "Document Rust as preferred language for suitable native Android work"
+    "Pin verified experimental Rust ADB parser and gate exact native consumer APKs",
+    "docs: prefer Rust across all suitable Android components [skip ci]",
+    "Pin verified updater 0.1.54 and guard resolved Android classpaths",
+    "Pin verified ADB core 0.1.12 and protect recorder socket and stop contracts",
+    "Verify recording sheet dismissal after emulator launcher ANR",
+    "Verify complete Ogg imports with a bounded Rust integrity scanner"
   ],
   "backends": [
     "adb",

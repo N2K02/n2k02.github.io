@@ -1,16 +1,22 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-99-run-660",
-  "versionName": "experimental-pr-99-run-660",
-  "versionCode": 100660,
-  "apkName": "PCL-8.7-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-99-run-660/PCL-8.7-experimental.5.apk",
-  "apkSize": 20959179,
-  "sha256": "72d930d3dd6c09d5bdd0cf1fc4348f3318ba8931194818484ffe88c1814f6a51",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-99-run-660",
+  "tag": "experimental-pr-100-run-665",
+  "versionName": "experimental-pr-100-run-665",
+  "versionCode": 100665,
+  "apkName": "PCL-8.7-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-665/PCL-8.7-experimental.8.apk",
+  "apkSize": 21035488,
+  "sha256": "d8f27da2caabcd14c8f9f278f716d4b2dc821fb791a6b0fa3a1e3562dc2c1ccb",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-665",
   "notes": [
-    "docs: permit Rust throughout every suitable project layer",
-    "docs: allow justified Rust migration of existing APIs",
-    "Document Rust as preferred language for suitable native Android work"
+    "Verify instrumentation target from binary Android manifest",
+    "Run JNI assertions from isolated no-dependency release smoke harness",
+    "Fix Android instrumentation test dependencies and preserve native crash evidence",
+    "Resolve generated JNI directory to a concrete Gradle SourceSet file",
+    "Move bounded contact snapshot counting to Rust",
+    "docs: prefer Rust across all suitable Android components [skip ci]",
+    "Use published updater 0.1.54 on all four classpaths",
+    "Protect both stream openers with owned-session cleanup",
+    "Bound contact synchronization and bind checksums to serialized session transfers"
   ]
 }

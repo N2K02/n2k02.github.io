@@ -1,16 +1,20 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-73-run-1223",
-  "versionName": "experimental-pr-73-run-1223",
-  "versionCode": 101223,
-  "apkName": "AAYoutube-10.5-experimental.7.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-73-run-1223/AAYoutube-10.5-experimental.7.apk",
-  "apkSize": 24477017,
-  "sha256": "ed5595500eae677703636a056aa0ccb5be82e4e99ca9f3057c427729870055f8",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-73-run-1223",
+  "tag": "experimental-pr-74-run-1224",
+  "versionName": "experimental-pr-74-run-1224",
+  "versionCode": 101224,
+  "apkName": "AAYoutube-10.5-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1224/AAYoutube-10.5-experimental.8.apk",
+  "apkSize": 26423345,
+  "sha256": "ebee312a5cfdd6678b85644fcdb1692259de73bfccc8ac5852eb85f508778332",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1224",
   "notes": [
-    "docs: permit Rust throughout every suitable project layer",
-    "docs: allow justified Rust migration of existing APIs",
-    "Document Rust as preferred language for suitable native Android work"
+    "Use verified shared ARNE for bounded metadata artwork",
+    "docs: prefer Rust across all suitable Android components [skip ci]",
+    "Pin independently validated Updater 0.1.54 and guard resolution regression",
+    "Profile same-source and same-signer disposable Android memory controls",
+    "Resolve no_std Android loader symbol and compare matched app baselines",
+    "Wire generated native libraries with AGP variant source API",
+    "Use a lean Rust native engine for bounded timed-text metadata"
   ]
 }

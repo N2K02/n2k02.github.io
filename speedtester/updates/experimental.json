@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-68-run-458",
-  "versionName": "experimental-pr-68-run-458",
-  "versionCode": 100458,
-  "apkName": "SpeedTester-11.1-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-68-run-458/SpeedTester-11.1-experimental.4.apk",
-  "apkSize": 2965550,
-  "sha256": "f74b4fb8d6b2d14b88e0583b288a048be3d4c59cc5df07ac7808c40305b03299",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-68-run-458",
+  "tag": "experimental-pr-69-run-459",
+  "versionName": "experimental-pr-69-run-459",
+  "versionCode": 100459,
+  "apkName": "SpeedTester-11.1-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-459/SpeedTester-11.1-experimental.5.apk",
+  "apkSize": 4842573,
+  "sha256": "119d1f9230e39a47aac3a1e48849a2264334db55ea03c11b904339455658047b",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-459",
   "notes": [
-    "docs: permit Rust throughout every suitable project layer",
-    "docs: allow justified Rust migration of existing APIs",
-    "Document Rust as preferred language for suitable native Android work"
+    "feat: opt-in ARNE per-link measurement with verified network core",
+    "Pin published shared updater 0.1.54",
+    "Add bounded Rust throughput summaries and native parity benchmarks"
   ]
 }
