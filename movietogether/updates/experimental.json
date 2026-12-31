@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-198",
-  "versionName": "experimental-pr-46-run-198",
-  "versionCode": 100198,
-  "apkName": "MovieTogether-4.8-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-198/MovieTogether-4.8-experimental.6.apk",
-  "apkSize": 38525524,
-  "sha256": "682dfe4cecc5eb0f01bb211848d7e063196dbbe6d1c686dd036211d6a6e31fe4",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-198",
+  "tag": "experimental-pr-46-run-200",
+  "versionName": "experimental-pr-46-run-200",
+  "versionCode": 100200,
+  "apkName": "MovieTogether-4.8-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-200/MovieTogether-4.8-experimental.8.apk",
+  "apkSize": 39386366,
+  "sha256": "907c90f7e7de5508308d6c9fb2e709af93abf1489a9ad83f12d1946be5b7e2f2",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-200",
   "notes": [
+    "Use bounded Rust PCM front-end for local speech recognition",
+    "Pin verified ARNE updater experimental artifact",
     "Use shared optional ARNE LAN range parser (experimental)",
     "docs: prefer Rust across all suitable Android components [skip ci]",
     "Pin published shared updater 0.1.54",
@@ -16,8 +18,6 @@
     "Implement experimental Rust HTTP range parser and comparison tests",
     "Release verified Android reliability and dependency updates (#44)",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#43)",
-    "Use shared updater 0.1.49 (#41)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#42)",
-    "A finished movie no longer starts again by itself (#40)"
+    "Use shared updater 0.1.49 (#41)"
   ]
 }

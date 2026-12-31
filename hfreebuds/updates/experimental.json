@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-277",
-  "versionName": "experimental-pr-58-run-277",
-  "versionCode": 100322,
-  "apkName": "HFreebuds-7.9-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-277/HFreebuds-7.9-experimental.6.apk",
-  "apkSize": 22712557,
-  "sha256": "b1ebc5bc831ea748b677a681ee6b108185dc55c452a98a4b619d2380475cd377",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-277",
+  "tag": "experimental-pr-58-run-279",
+  "versionName": "experimental-pr-58-run-279",
+  "versionCode": 100324,
+  "apkName": "HFreebuds-7.9-experimental.8.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-279/HFreebuds-7.9-experimental.8.apk",
+  "apkSize": 22745325,
+  "sha256": "1a4dd6d92f3a1ec1ddc59dc19abfcfd0eb4ec69eb1ca99508bc3ed9fabb2fb73",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-279",
   "notes": [
+    "Improve smart-noise habit recency using bounded Rust learning",
+    "Pin verified shared ARNE updater and exact transitive NetworkCore",
     "Validate unique signer digest across apksigner output variants",
     "Use real JSON parser for JVM catalogue regression fixture",
     "Verify native probe target from binary manifest and installed instrumentation",
@@ -16,7 +18,6 @@
     "Integrate shared ARNE catalog GET and own Rust Bluetooth frame scanner",
     "docs: prefer Rust across all suitable Android components [skip ci]",
     "Verify Updates navigation before backing out of emulator page",
-    "Pin verified updater 0.1.54 and guard resolved Android classpaths",
-    "Bound Bluetooth frame parsing and reduce protocol allocations"
+    "Pin verified updater 0.1.54 and guard resolved Android classpaths"
   ]
 }

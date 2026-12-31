@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-283",
-  "versionName": "experimental-pr-59-run-283",
-  "versionCode": 100283,
-  "apkName": "BCam-7.3-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-283/BCam-7.3-experimental.11.apk",
-  "apkSize": 32072629,
-  "sha256": "0719e204525e72bb53abda11c38b288786e2cd10c86b595022107ea9cdb4c416",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-283",
+  "tag": "experimental-pr-59-run-284",
+  "versionName": "experimental-pr-59-run-284",
+  "versionCode": 100284,
+  "apkName": "BCam-7.3-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-284/BCam-7.3-experimental.12.apk",
+  "apkSize": 32076725,
+  "sha256": "ed79b428f0edc7f4c42548475f8325b9339314b6d7baba881306dd88a24df365",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-284",
   "notes": [
+    "Validate LiteRT detections in Rust and cancel incomplete frame scans",
     "Pin verified experimental updater and transitive ARNE core",
     "Verify signer certificate digest across apksigner output formats",
     "Verify instrumentation target from binary Android manifest",
@@ -17,7 +18,6 @@
     "Resolve generated JNI directory to a concrete Gradle SourceSet file",
     "Move bounded video tensor preparation to Rust",
     "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin published shared updater 0.1.54",
-    "Map bundled inference model and reuse LiteRT output tensors"
+    "Pin published shared updater 0.1.54"
   ]
 }

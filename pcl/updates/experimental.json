@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-667",
-  "versionName": "experimental-pr-100-run-667",
-  "versionCode": 100667,
-  "apkName": "PCL-8.7-experimental.10.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-667/PCL-8.7-experimental.10.apk",
+  "tag": "experimental-pr-100-run-668",
+  "versionName": "experimental-pr-100-run-668",
+  "versionCode": 100668,
+  "apkName": "PCL-8.7-experimental.11.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-668/PCL-8.7-experimental.11.apk",
   "apkSize": 22905031,
-  "sha256": "4e878ff0fa079156561ec95e593ef6c6d22b290ea1ed0d2b7080134c5b096b13",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-667",
+  "sha256": "1b2d846d5680e4f634c4e1adbdf5caf5e2bb6106a3d5fa845ee89495aa258af4",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-668",
   "notes": [
+    "Move bounded local call predictor scoring to Rust",
     "Pin verified experimental updater and transitive ARNE core",
     "Verify signer certificate digest across apksigner output formats",
     "Verify instrumentation target from binary Android manifest",
@@ -17,7 +18,6 @@
     "Resolve generated JNI directory to a concrete Gradle SourceSet file",
     "Move bounded contact snapshot counting to Rust",
     "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Use published updater 0.1.54 on all four classpaths",
-    "Protect both stream openers with owned-session cleanup"
+    "Use published updater 0.1.54 on all four classpaths"
   ]
 }
