@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-438",
-  "versionName": "experimental-pr-50-run-438",
-  "versionCode": 100488,
-  "apkName": "LocalAdb-4.9-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-438/LocalAdb-4.9-experimental.2.apk",
+  "tag": "experimental-pr-50-run-439",
+  "versionName": "experimental-pr-50-run-439",
+  "versionCode": 100489,
+  "apkName": "LocalAdb-4.9-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-439/LocalAdb-4.9-experimental.3.apk",
   "apkSize": 41023183,
-  "sha256": "0b058cf2535aa88e2c9629c8db275df131503d276ea19d249555467c049936c5",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-438",
+  "sha256": "dec3f6306553a22137f4b0e323a603cf295c0a99cdde2f966ea89aa9f53b7565",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-439",
   "notes": [
+    "Use updater 0.1.54 and verify experimental APK version identity",
     "Use ADB core 0.1.12 and verify packaged Stop races"
   ]
 }

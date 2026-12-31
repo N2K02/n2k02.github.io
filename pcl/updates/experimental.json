@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-657",
-  "versionName": "experimental-pr-100-run-657",
-  "versionCode": 100657,
-  "apkName": "PCL-8.7-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-657/PCL-8.7-experimental.2.apk",
-  "apkSize": 20959179,
-  "sha256": "2ece17331f8c90903eb66f79407e8891805d03cd8d1f73f12ada730967c25d83",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-657",
+  "tag": "experimental-pr-100-run-658",
+  "versionName": "experimental-pr-100-run-658",
+  "versionCode": 100658,
+  "apkName": "PCL-8.7-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-658/PCL-8.7-experimental.3.apk",
+  "apkSize": 20975563,
+  "sha256": "a2701236c1cce241f02810865392079def99aa0e9b40c9adbda55ed627d3bb4a",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-658",
   "notes": [
+    "Use published updater 0.1.54 on all four classpaths",
     "Protect both stream openers with owned-session cleanup",
     "Bound contact synchronization and bind checksums to serialized session transfers"
   ]
