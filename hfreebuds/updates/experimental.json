@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-271",
-  "versionName": "experimental-pr-57-run-271",
-  "versionCode": 100320,
-  "apkName": "HFreebuds-7.9-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-57-run-271/HFreebuds-7.9-experimental.4.apk",
+  "tag": "experimental-pr-57-run-272",
+  "versionName": "experimental-pr-57-run-272",
+  "versionCode": 100321,
+  "apkName": "HFreebuds-7.9-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-57-run-272/HFreebuds-7.9-experimental.5.apk",
   "apkSize": 20815373,
-  "sha256": "795668d352119ebb2289ebba72c79d158c5ebc5437542ac4fc3f5ea254598cff",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-57-run-271",
+  "sha256": "138fdcff0deebd5b0584620cc186ba2bccb22dbc5e8417dd243ffa57b1825206",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-57-run-272",
   "notes": [
+    "docs: permit Rust throughout every suitable project layer",
     "docs: allow justified Rust migration of existing APIs",
     "Document Rust as preferred language for suitable native Android work"
   ]

@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-275",
-  "versionName": "experimental-pr-58-run-275",
-  "versionCode": 100275,
-  "apkName": "BCam-7.3-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-58-run-275/BCam-7.3-experimental.5.apk",
+  "tag": "experimental-pr-58-run-276",
+  "versionName": "experimental-pr-58-run-276",
+  "versionCode": 100276,
+  "apkName": "BCam-7.3-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-58-run-276/BCam-7.3-experimental.6.apk",
   "apkSize": 31449613,
-  "sha256": "d81e2b85e4130cf1128ae9599f340d6fd95fada988718c6b14d934c03fe5fb85",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-58-run-275",
+  "sha256": "2d6d35481b9418c9da2350ea6c7e5c3dd0622df2430977d4c128a30764479531",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-58-run-276",
   "notes": [
+    "docs: permit Rust throughout every suitable project layer",
     "docs: allow justified Rust migration of existing APIs",
     "Document Rust as preferred language for suitable native Android work"
   ]

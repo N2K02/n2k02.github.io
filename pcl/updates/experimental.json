@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-99-run-659",
-  "versionName": "experimental-pr-99-run-659",
-  "versionCode": 100659,
-  "apkName": "PCL-8.7-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-99-run-659/PCL-8.7-experimental.4.apk",
+  "tag": "experimental-pr-99-run-660",
+  "versionName": "experimental-pr-99-run-660",
+  "versionCode": 100660,
+  "apkName": "PCL-8.7-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-99-run-660/PCL-8.7-experimental.5.apk",
   "apkSize": 20959179,
-  "sha256": "7edd83a9a66e81da8df626b5b3b573714d31d08b46ba908c66d88da23abe8db5",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-99-run-659",
+  "sha256": "72d930d3dd6c09d5bdd0cf1fc4348f3318ba8931194818484ffe88c1814f6a51",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-99-run-660",
   "notes": [
+    "docs: permit Rust throughout every suitable project layer",
     "docs: allow justified Rust migration of existing APIs",
     "Document Rust as preferred language for suitable native Android work"
   ]

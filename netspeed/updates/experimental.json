@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-268",
-  "versionName": "experimental-pr-63-run-268",
-  "versionCode": 100269,
-  "apkName": "NetSpeed-7.7-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-268/NetSpeed-7.7-experimental.4.apk",
-  "apkSize": 20536926,
-  "sha256": "35a32f5c3b72d711a2f5b5fbb47d698820492997bff2402c960388d3371f77e4",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-268",
+  "tag": "experimental-pr-62-run-270",
+  "versionName": "experimental-pr-62-run-270",
+  "versionCode": 100271,
+  "apkName": "NetSpeed-7.7-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-62-run-270/NetSpeed-7.7-experimental.6.apk",
+  "apkSize": 20520542,
+  "sha256": "879e647245d1e1a910921aecb9a505bb282ec5a7b164792e673651a180e074c5",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-62-run-270",
   "notes": [
-    "Pin published shared updater 0.1.54",
-    "Avoid redundant traffic accounting and preserve sample windows"
+    "docs: permit Rust throughout every suitable project layer",
+    "docs: allow justified Rust migration of existing APIs",
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-123-run-1513",
-  "versionName": "9.6-experimental.6",
-  "versionCode": 101513,
-  "apkName": "VREC-9.6-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-123-run-1513/VREC-9.6-experimental.6.apk",
+  "tag": "experimental-pr-123-run-1514",
+  "versionName": "9.6-experimental.7",
+  "versionCode": 101514,
+  "apkName": "VREC-9.6-experimental.7.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-123-run-1514/VREC-9.6-experimental.7.apk",
   "apkSize": 21612697,
-  "sha256": "26462fb869378a8545d9ac4e6051392d1450a9a8fee1b01a491b9e06a0b67a2e",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-123-run-1513",
+  "sha256": "d5eeac19f5a04608e2ba9b63270c6b8fb1923de76f737255c323788e60e76fed",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-123-run-1514",
   "notes": [
+    "docs: permit Rust throughout every suitable project layer",
     "docs: allow justified Rust migration of existing APIs",
     "Document Rust as preferred language for suitable native Android work"
   ],

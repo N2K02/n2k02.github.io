@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-86-run-285",
-  "versionName": "experimental-pr-86-run-285",
-  "versionCode": 100285,
-  "apkName": "PBar-8.9-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-86-run-285/PBar-8.9-experimental.4.apk",
+  "tag": "experimental-pr-86-run-286",
+  "versionName": "experimental-pr-86-run-286",
+  "versionCode": 100286,
+  "apkName": "PBar-8.9-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-86-run-286/PBar-8.9-experimental.5.apk",
   "apkSize": 20831972,
-  "sha256": "98f925ef4597b4fd436d8d388ccfe7b94e4c836fb70655bb07824b52f034924c",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-86-run-285",
+  "sha256": "c2cb2418b290d2e491a4bc3bbc4c3bf053c33a17aa98bfc201b99ed266aefe3c",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-86-run-286",
   "notes": [
+    "docs: permit Rust throughout every suitable project layer",
     "docs: allow justified Rust migration of existing APIs",
     "Document Rust as preferred language for suitable native Android work"
   ]

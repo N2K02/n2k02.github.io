@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-64-run-453",
-  "versionName": "experimental-pr-64-run-453",
-  "versionCode": 100502,
-  "apkName": "MRadio-8.5-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-64-run-453/MRadio-8.5-experimental.5.apk",
+  "tag": "experimental-pr-64-run-454",
+  "versionName": "experimental-pr-64-run-454",
+  "versionCode": 100503,
+  "apkName": "MRadio-8.5-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-64-run-454/MRadio-8.5-experimental.6.apk",
   "apkSize": 25532465,
-  "sha256": "93183d926ba537f2eea98f23354dcf8b69964b18e050c30019fc6687d9076b2e",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-64-run-453",
+  "sha256": "0ecdced45f1b411e098950186dab351254ee9b9d559f88ad8075dbfe06585447",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-64-run-454",
   "notes": [
+    "docs: permit Rust throughout every suitable project layer",
     "docs: allow justified Rust migration of existing APIs",
     "Document Rust as preferred language for suitable native Android work"
   ]
