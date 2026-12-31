@@ -1,18 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-31-run-166",
-  "versionName": "experimental-pr-31-run-166",
-  "versionCode": 100166,
-  "apkName": "ChargeWatt-3.4-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-31-run-166/ChargeWatt-3.4-experimental.2.apk",
+  "tag": "experimental-pr-32-run-169",
+  "versionName": "experimental-pr-32-run-169",
+  "versionCode": 100169,
+  "apkName": "ChargeWatt-3.5-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-32-run-169/ChargeWatt-3.5-experimental.1.apk",
   "apkSize": 1381980,
-  "sha256": "ec393d4d4b5c1c0740683f80b94f9a8546d9b92f281240bcc4576ce54fa47e6e",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-31-run-166",
+  "sha256": "366575ea14bd7f5d7b976172bd4801cb6ad67b459add1f125e735e00c61d5702",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-32-run-169",
   "notes": [
-    "Merge a18f01a369da8070106bd29d60f5c14a6877ace3 into 72dc135936829e40e747c8be9ec6483e4f41c3b1",
-    "Pin published theme and updater and preserve emulator reliability checks",
-    "Use actual focused activity in emulator reliability checks and regressions",
-    "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
-    "Update Android dependencies and build toolchain"
+    "Merge 0832804b6752f8f87db92a1e6b1b671d96a4e6ba into 89ad3ed183cb7903a70e1dc6d666d5dbc0d2ce5b",
+    "Bring approved stable main into Rust guidance-only PR",
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

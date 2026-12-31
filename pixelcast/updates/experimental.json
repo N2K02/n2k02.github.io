@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-229",
-  "versionName": "experimental-pr-57-run-229",
-  "versionCode": 100229,
-  "apkName": "PixelCast-7.1-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-57-run-229/PixelCast-7.1-experimental.4.apk",
-  "apkSize": 31654322,
-  "sha256": "b0c043f9d2e044cffaad4eff7b14be006299f1ab4b5e6e24728df2e821340f90",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-57-run-229",
+  "tag": "experimental-pr-58-run-233",
+  "versionName": "experimental-pr-58-run-233",
+  "versionCode": 100282,
+  "apkName": "PixelCast-7.2-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-233/PixelCast-7.2-experimental.2.apk",
+  "apkSize": 31859478,
+  "sha256": "d8fecfb97504c42cd78f7b6ea31556f7baef8487442ea755429a6711f8913a08",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-233",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work",
-    "Keep stable build numbers above test builds [skip ci] (#55)"
+    "Relabel synthetic emulator media for the currently installed app UID",
+    "Use concrete JNI source directory and host-portable test linkage",
+    "Implement experimental Rust HTTP range parser and comparison tests"
   ]
 }

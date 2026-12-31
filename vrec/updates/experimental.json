@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-123-run-1506",
-  "versionName": "9.5-experimental.6",
-  "versionCode": 101506,
-  "apkName": "VREC-9.5-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-123-run-1506/VREC-9.5-experimental.6.apk",
-  "apkSize": 21557318,
-  "sha256": "dc6ad229398131576d7beb63a451292d14749112dae7e4896391ead3b0baae6d",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-123-run-1506",
+  "tag": "experimental-pr-124-run-1508",
+  "versionName": "9.6-experimental.1",
+  "versionCode": 101508,
+  "apkName": "VREC-9.6-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1508/VREC-9.6-experimental.1.apk",
+  "apkSize": 21932719,
+  "sha256": "bf68f6e8ad4a6270d194ef4bef9c184ac41dfa96229adea00fd8612e1aeacd46",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1508",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#121)"
+    "Verify complete Ogg imports with a bounded Rust integrity scanner"
   ],
   "backends": [
     "adb",

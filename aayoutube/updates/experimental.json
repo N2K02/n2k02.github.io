@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-73-run-1214",
-  "versionName": "experimental-pr-73-run-1214",
-  "versionCode": 101214,
-  "apkName": "AAYoutube-10.4-experimental.24.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-73-run-1214/AAYoutube-10.4-experimental.24.apk",
-  "apkSize": 24173741,
-  "sha256": "78332566880a813e9f32e7026e45b4129103c551921fba145a547254de5b142c",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-73-run-1214",
+  "tag": "experimental-pr-74-run-1219",
+  "versionName": "experimental-pr-74-run-1219",
+  "versionCode": 101219,
+  "apkName": "AAYoutube-10.5-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1219/AAYoutube-10.5-experimental.3.apk",
+  "apkSize": 24575634,
+  "sha256": "dfdb72c33700253bdacaa78786737cf72e89c8f26f75ffd92422fb2df07b0652",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1219",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#70)"
+    "Resolve no_std Android loader symbol and compare matched app baselines",
+    "Wire generated native libraries with AGP variant source API",
+    "Use a lean Rust native engine for bounded timed-text metadata"
   ]
 }

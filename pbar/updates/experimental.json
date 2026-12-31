@@ -1,18 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-85-run-279",
-  "versionName": "experimental-pr-85-run-279",
-  "versionCode": 100279,
-  "apkName": "PBar-8.8-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-85-run-279/PBar-8.8-experimental.4.apk",
+  "tag": "experimental-pr-86-run-282",
+  "versionName": "experimental-pr-86-run-282",
+  "versionCode": 100282,
+  "apkName": "PBar-8.9-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-86-run-282/PBar-8.9-experimental.1.apk",
   "apkSize": 20831972,
-  "sha256": "681ab1925204cc7c66223a138deeca923b47cb8ad1f3ca05723639d43df24f98",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-85-run-279",
+  "sha256": "d7f6fd5756215995ba076b98dff297ed1e8e5dd55233413f84b41169435c1692",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-86-run-282",
   "notes": [
-    "Pin published theme 0.1.21 and updater 0.1.52 and guard resolved versions",
-    "Avoid Quickstep launcher ANR masking PBar release smoke",
-    "Guard Material3 ABI and exercise release reliability in emulator",
-    "Update Android libraries and build toolchain",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#84)"
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

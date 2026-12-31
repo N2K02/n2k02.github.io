@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-68-run-453",
-  "versionName": "experimental-pr-68-run-453",
-  "versionCode": 100453,
-  "apkName": "SpeedTester-11.0-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-68-run-453/SpeedTester-11.0-experimental.6.apk",
-  "apkSize": 2965550,
-  "sha256": "9f7821f8dee7b67d5e6e32de76def7c2601a571b638393e3744128e975d4f4af",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-68-run-453",
+  "tag": "experimental-pr-69-run-455",
+  "versionName": "experimental-pr-69-run-455",
+  "versionCode": 100455,
+  "apkName": "SpeedTester-11.1-experimental.1.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-455/SpeedTester-11.1-experimental.1.apk",
+  "apkSize": 3105454,
+  "sha256": "d120db2c51eea6788d1b32156c9e9be4dae75f28c13b5ca4f4bd6509fe956cf0",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-455",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#66)"
+    "Add bounded Rust throughput summaries and native parity benchmarks"
   ]
 }

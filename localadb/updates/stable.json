@@ -1,14 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v4.7",
-  "versionName": "v4.7",
-  "versionCode": 100430,
-  "apkName": "LocalAdb-4.7.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.7/LocalAdb-4.7.apk",
-  "apkSize": 17639166,
-  "sha256": "96e883afc120b3a61e826f06ec1536e9b22e7f5b04d9029193873da6a444158b",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.7",
+  "tag": "v4.8",
+  "versionName": "v4.8",
+  "versionCode": 100486,
+  "apkName": "LocalAdb-4.8.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/v4.8/LocalAdb-4.8.apk",
+  "apkSize": 17835885,
+  "sha256": "ddba67682e82ee00d9f4dcc1f00948d8cb99013516d1e01d91d1863bd3d2ebab",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/v4.8",
   "notes": [
-    "Rebuild, no code changes"
+    "Release verified Android reliability and dependency updates (#48)",
+    "Keep stable build numbers above test builds [skip ci] (#47)"
   ]
 }

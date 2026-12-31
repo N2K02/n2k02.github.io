@@ -1,15 +1,15 @@
 {
   "channel": "stable",
-  "tag": "v10.9",
-  "versionName": "v10.9",
-  "versionCode": 100447,
-  "apkName": "SpeedTester-10.9.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v10.9/SpeedTester-10.9.apk",
-  "apkSize": 2965550,
-  "sha256": "9f08ac05967fb7101d614134fc43b0bb275fdf7ffc09f62c0825e4f212810da6",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v10.9",
+  "tag": "v11.0",
+  "versionName": "v11.0",
+  "versionCode": 100454,
+  "apkName": "SpeedTester-11.0.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/v11.0/SpeedTester-11.0.apk",
+  "apkSize": 2978133,
+  "sha256": "d07c5220644438622ac515987eb4211721bd44394d24407da6dc9cbb8b1065a7",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/v11.0",
   "notes": [
-    "Fix merged branch cleanup on trusted main pushes (#65)",
-    "Add AGENTS.md, shared rules for AI assistants [skip ci] (#64)"
+    "Release verified Android reliability and dependency updates (#67)",
+    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#66)"
   ]
 }

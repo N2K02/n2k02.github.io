@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-269",
-  "versionName": "experimental-pr-58-run-269",
-  "versionCode": 100269,
-  "apkName": "BCam-7.2-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-58-run-269/BCam-7.2-experimental.5.apk",
-  "apkSize": 28360901,
-  "sha256": "a0acc2ee95e56d7154541c8622b05bcf4b8d49f4dd48c60367345af496bb7364",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-58-run-269",
+  "tag": "experimental-pr-59-run-272",
+  "versionName": "experimental-pr-59-run-272",
+  "versionCode": 100272,
+  "apkName": "BCam-7.3-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-272/BCam-7.3-experimental.2.apk",
+  "apkSize": 31449613,
+  "sha256": "c0d3caa04fd988bb122d0f9fcd8e2d202d57a8ae6c2cade56486a0ca03f70080",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-272",
   "notes": [
-    "Document Rust as preferred language for suitable native Android work",
-    "Update AGENTS.md, shared rules for AI assistants [skip ci] (#56)"
+    "Suspend recording overlay blink callbacks while screen is off"
   ]
 }
