@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-284",
-  "versionName": "experimental-pr-59-run-284",
-  "versionCode": 100284,
-  "apkName": "BCam-7.3-experimental.12.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-284/BCam-7.3-experimental.12.apk",
-  "apkSize": 32076725,
-  "sha256": "ed79b428f0edc7f4c42548475f8325b9339314b6d7baba881306dd88a24df365",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-284",
+  "tag": "experimental-pr-59-run-285",
+  "versionName": "experimental-pr-59-run-285",
+  "versionCode": 100285,
+  "apkName": "BCam-7.3-experimental.13.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-285/BCam-7.3-experimental.13.apk",
+  "apkSize": 32101301,
+  "sha256": "627991ef0adcda50974fbc7335a28bf0973cf5adaebd0fe5fad679141ee91fe5",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-285",
   "notes": [
+    "Pin verified adaptive NetworkCore through successor updater",
     "Validate LiteRT detections in Rust and cancel incomplete frame scans",
     "Pin verified experimental updater and transitive ARNE core",
     "Verify signer certificate digest across apksigner output formats",
@@ -17,7 +18,6 @@
     "Fix Android instrumentation test dependencies and preserve native crash evidence",
     "Resolve generated JNI directory to a concrete Gradle SourceSet file",
     "Move bounded video tensor preparation to Rust",
-    "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin published shared updater 0.1.54"
+    "docs: prefer Rust across all suitable Android components [skip ci]"
   ]
 }
