@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-658",
-  "versionName": "experimental-pr-100-run-658",
-  "versionCode": 100658,
-  "apkName": "PCL-8.7-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-658/PCL-8.7-experimental.3.apk",
-  "apkSize": 20975563,
-  "sha256": "a2701236c1cce241f02810865392079def99aa0e9b40c9adbda55ed627d3bb4a",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-658",
+  "tag": "experimental-pr-99-run-659",
+  "versionName": "experimental-pr-99-run-659",
+  "versionCode": 100659,
+  "apkName": "PCL-8.7-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-99-run-659/PCL-8.7-experimental.4.apk",
+  "apkSize": 20959179,
+  "sha256": "7edd83a9a66e81da8df626b5b3b573714d31d08b46ba908c66d88da23abe8db5",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-99-run-659",
   "notes": [
-    "Use published updater 0.1.54 on all four classpaths",
-    "Protect both stream openers with owned-session cleanup",
-    "Bound contact synchronization and bind checksums to serialized session transfers"
+    "docs: allow justified Rust migration of existing APIs",
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

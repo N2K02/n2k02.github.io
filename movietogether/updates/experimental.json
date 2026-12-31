@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-195",
-  "versionName": "experimental-pr-46-run-195",
-  "versionCode": 100195,
-  "apkName": "MovieTogether-4.8-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-195/MovieTogether-4.8-experimental.3.apk",
-  "apkSize": 38513047,
-  "sha256": "a6c9681f62c9cf09a435eacfc674082cc30c4c7437e797e942eee082169b59ae",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-195",
+  "tag": "experimental-pr-45-run-196",
+  "versionName": "experimental-pr-45-run-196",
+  "versionCode": 100196,
+  "apkName": "MovieTogether-4.8-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-45-run-196/MovieTogether-4.8-experimental.4.apk",
+  "apkSize": 38504610,
+  "sha256": "f84a1a1afdb02871b6bce272903184919f59f6eec1c4361280695cfb262aa6af",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-45-run-196",
   "notes": [
-    "Pin published shared updater 0.1.54",
-    "Keep standardized experimental version in the signed APK manifest",
-    "Implement experimental Rust HTTP range parser and comparison tests",
+    "docs: allow justified Rust migration of existing APIs",
     "Release verified Android reliability and dependency updates (#44)",
+    "Document Rust as preferred language for suitable native Android work",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#43)",
     "Use shared updater 0.1.49 (#41)",
     "Add AGENTS.md, shared rules for AI assistants [skip ci] (#42)",
     "A finished movie no longer starts again by itself (#40)",
     "Updates are a much smaller download (#39)",
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)"
+    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)",
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#37)"
   ]
 }

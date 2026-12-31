@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-270",
-  "versionName": "experimental-pr-58-run-270",
-  "versionCode": 100319,
-  "apkName": "HFreebuds-7.9-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-270/HFreebuds-7.9-experimental.3.apk",
+  "tag": "experimental-pr-57-run-271",
+  "versionName": "experimental-pr-57-run-271",
+  "versionCode": 100320,
+  "apkName": "HFreebuds-7.9-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-57-run-271/HFreebuds-7.9-experimental.4.apk",
   "apkSize": 20815373,
-  "sha256": "6b6bf2f167c5b010cec3eeb41a2ed81d022c91909a83414cb2638456c433a827",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-270",
+  "sha256": "795668d352119ebb2289ebba72c79d158c5ebc5437542ac4fc3f5ea254598cff",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-57-run-271",
   "notes": [
-    "Verify Updates navigation before backing out of emulator page",
-    "Pin verified updater 0.1.54 and guard resolved Android classpaths",
-    "Bound Bluetooth frame parsing and reduce protocol allocations"
+    "docs: allow justified Rust migration of existing APIs",
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

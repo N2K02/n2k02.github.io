@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-87-run-284",
-  "versionName": "experimental-pr-87-run-284",
-  "versionCode": 100284,
-  "apkName": "PBar-8.9-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-284/PBar-8.9-experimental.3.apk",
-  "apkSize": 20848356,
-  "sha256": "4cc38ff3a750e14e152e84f0ae2b6daefb76a704a24a292e40791900139fe2c4",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-284",
+  "tag": "experimental-pr-86-run-285",
+  "versionName": "experimental-pr-86-run-285",
+  "versionCode": 100285,
+  "apkName": "PBar-8.9-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-86-run-285/PBar-8.9-experimental.4.apk",
+  "apkSize": 20831972,
+  "sha256": "98f925ef4597b4fd436d8d388ccfe7b94e4c836fb70655bb07824b52f034924c",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-86-run-285",
   "notes": [
-    "Pin published shared updater 0.1.54",
-    "Pause hidden timer polling and stop saturated progress redraws"
+    "docs: allow justified Rust migration of existing APIs",
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

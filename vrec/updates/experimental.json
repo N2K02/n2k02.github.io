@@ -1,18 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1512",
-  "versionName": "9.6-experimental.5",
-  "versionCode": 101512,
-  "apkName": "VREC-9.6-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1512/VREC-9.6-experimental.5.apk",
-  "apkSize": 21936655,
-  "sha256": "64d2b84ef7c9085ee1fe32a2cd2b7584af2c32a673f51d3832309ff81d8b685a",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1512",
+  "tag": "experimental-pr-123-run-1513",
+  "versionName": "9.6-experimental.6",
+  "versionCode": 101513,
+  "apkName": "VREC-9.6-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-123-run-1513/VREC-9.6-experimental.6.apk",
+  "apkSize": 21612697,
+  "sha256": "26462fb869378a8545d9ac4e6051392d1450a9a8fee1b01a491b9e06a0b67a2e",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-123-run-1513",
   "notes": [
-    "Pin verified updater 0.1.54 and guard resolved Android classpaths",
-    "Pin verified ADB core 0.1.12 and protect recorder socket and stop contracts",
-    "Verify recording sheet dismissal after emulator launcher ANR",
-    "Verify complete Ogg imports with a bounded Rust integrity scanner"
+    "docs: allow justified Rust migration of existing APIs",
+    "Document Rust as preferred language for suitable native Android work"
   ],
   "backends": [
     "adb",

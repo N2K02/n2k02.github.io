@@ -1,17 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-33-run-172",
-  "versionName": "experimental-pr-33-run-172",
-  "versionCode": 100172,
-  "apkName": "ChargeWatt-3.5-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-172/ChargeWatt-3.5-experimental.3.apk",
-  "apkSize": 1398364,
-  "sha256": "5679e09aef072c812ebe58a4ea07f66233ad9f5f57874bdf4ff31a50c856cafe",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-172",
+  "tag": "experimental-pr-32-run-174",
+  "versionName": "experimental-pr-32-run-174",
+  "versionCode": 100174,
+  "apkName": "ChargeWatt-3.5-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-32-run-174/ChargeWatt-3.5-experimental.4.apk",
+  "apkSize": 1381980,
+  "sha256": "a6e02d66dbc52efedbd2d57e494f0f2ff58d56022acd2a17c0eb72b5a71b8d3b",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-32-run-174",
   "notes": [
-    "Merge a505ef8d1e7c83280374e09d3a47db5eea260531 into 89ad3ed183cb7903a70e1dc6d666d5dbc0d2ce5b",
-    "Pin published shared updater 0.1.54",
-    "Verify submenu navigation and retry only lost taps",
-    "Suspend background widget sampling while dashboard owns updates"
+    "Merge b5b0bb93f6d6d230cae1b0042993b03b3895ba7c into 89ad3ed183cb7903a70e1dc6d666d5dbc0d2ce5b",
+    "docs: allow justified Rust migration of existing APIs",
+    "Bring approved stable main into Rust guidance-only PR",
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }

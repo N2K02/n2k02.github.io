@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-274",
-  "versionName": "experimental-pr-59-run-274",
-  "versionCode": 100274,
-  "apkName": "BCam-7.3-experimental.4.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-274/BCam-7.3-experimental.4.apk",
-  "apkSize": 31461901,
-  "sha256": "5f9715b061c728edfeeec69f3111304cf67c9365731e6370550c56956fa28abf",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-274",
+  "tag": "experimental-pr-58-run-275",
+  "versionName": "experimental-pr-58-run-275",
+  "versionCode": 100275,
+  "apkName": "BCam-7.3-experimental.5.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-58-run-275/BCam-7.3-experimental.5.apk",
+  "apkSize": 31449613,
+  "sha256": "d81e2b85e4130cf1128ae9599f340d6fd95fada988718c6b14d934c03fe5fb85",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-58-run-275",
   "notes": [
-    "Pin published shared updater 0.1.54",
-    "Map bundled inference model and reuse LiteRT output tensors",
-    "Suspend recording overlay blink callbacks while screen is off"
+    "docs: allow justified Rust migration of existing APIs",
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }
