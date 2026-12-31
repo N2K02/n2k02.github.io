@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-442",
-  "versionName": "experimental-pr-63-run-442",
-  "versionCode": 100442,
-  "apkName": "MRadio-8.4-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-63-run-442/MRadio-8.4-experimental.2.apk",
+  "tag": "experimental-pr-63-run-443",
+  "versionName": "experimental-pr-63-run-443",
+  "versionCode": 100443,
+  "apkName": "MRadio-8.4-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-63-run-443/MRadio-8.4-experimental.3.apk",
   "apkSize": 25532465,
-  "sha256": "408ffc0c4f332a689da87d83d0334357667e9b514f6e4764a9914d44f87817d8",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-63-run-442",
+  "sha256": "d9bd4a2d34dee59e7dd39383ddf2e004ade33203191f9da89c0bbfc42dcccf2f",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-63-run-443",
   "notes": [
+    "Restore Media3 controller command negotiation with trusted defaults",
     "Exercise release playback against a deterministic local station",
     "Update Android libraries and build toolchain",
     "Keep stable build numbers above test builds [skip ci] (#62)"
