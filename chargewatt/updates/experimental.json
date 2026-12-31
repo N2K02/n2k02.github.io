@@ -1,18 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-32-run-176",
-  "versionName": "experimental-pr-32-run-176",
-  "versionCode": 100176,
-  "apkName": "ChargeWatt-3.5-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-32-run-176/ChargeWatt-3.5-experimental.5.apk",
-  "apkSize": 1381980,
-  "sha256": "15d3dfa67007e87c25ae7152afbc762366edef6effad7147a55e5ec2df1c5438",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-32-run-176",
+  "tag": "experimental-pr-33-run-182",
+  "versionName": "experimental-pr-33-run-182",
+  "versionCode": 100182,
+  "apkName": "ChargeWatt-3.5-experimental.7.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-182/ChargeWatt-3.5-experimental.7.apk",
+  "apkSize": 1460125,
+  "sha256": "60c5d32b4b899c4b2bbdefac4c30168f29608530ce693be22d778d67e999ef12",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-182",
   "notes": [
-    "Merge 06a3685dda92733135255bc001dde9cf8fd8778d into 89ad3ed183cb7903a70e1dc6d666d5dbc0d2ce5b",
-    "docs: permit Rust throughout every suitable project layer",
-    "docs: allow justified Rust migration of existing APIs",
-    "Bring approved stable main into Rust guidance-only PR",
-    "Document Rust as preferred language for suitable native Android work"
+    "Merge b00494140101dafe1693069baeb83d31028bf75d into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Verify signer certificate digest across apksigner output formats",
+    "Verify instrumentation target from binary Android manifest",
+    "Run JNI assertions from isolated no-dependency release smoke harness",
+    "Fix Android instrumentation test dependencies and preserve native crash evidence",
+    "Resolve generated JNI directory to a concrete Gradle SourceSet file",
+    "Move charging learner numerical core to Rust",
+    "docs: prefer Rust across all suitable Android components [skip ci]",
+    "Preserve configuration smoke failure evidence before restoration",
+    "Keep standardized experimental sequence in the signed ChargeWatt manifest"
   ]
 }
