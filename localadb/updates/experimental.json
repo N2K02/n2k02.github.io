@@ -1,14 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-48-run-431",
-  "versionName": "experimental-pr-48-run-431",
-  "versionCode": 100431,
-  "apkName": "LocalAdb-4.8-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-48-run-431/LocalAdb-4.8-experimental.1.apk",
+  "tag": "experimental-pr-48-run-434",
+  "versionName": "experimental-pr-48-run-434",
+  "versionCode": 100434,
+  "apkName": "LocalAdb-4.8-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-48-run-434/LocalAdb-4.8-experimental.2.apk",
   "apkSize": 41006799,
-  "sha256": "f83bd8688953c2932f0e0b3b59d50409f45495d58f9dbe4967a1efe329529dfe",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-48-run-431",
+  "sha256": "bf004fc3f8eacfc2f26addb001d746c7b443c6d2d7f925f03b5a9cc3344d685a",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-48-run-434",
   "notes": [
+    "Repin approved shared releases and verify resolved consumer dependencies",
+    "Align reboot assertion with the actual boot recovery budget",
+    "Verify release ABI and exercise actual Quit with emulator evidence",
     "Update Android dependency and toolchain pins",
     "Keep stable build numbers above test builds [skip ci] (#47)"
   ]
