@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-44-run-188",
-  "versionName": "experimental-pr-44-run-188",
-  "versionCode": 100188,
-  "apkName": "MovieTogether-4.7-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-44-run-188/MovieTogether-4.7-experimental.2.apk",
+  "tag": "experimental-pr-44-run-189",
+  "versionName": "experimental-pr-44-run-189",
+  "versionCode": 100189,
+  "apkName": "MovieTogether-4.7-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-44-run-189/MovieTogether-4.7-experimental.3.apk",
   "apkSize": 38504610,
-  "sha256": "d780d9e6da89fcb6fa8b31329ab6ab61cd41c1abd3100393f5be2015f642ab2e",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-44-run-188",
+  "sha256": "225422061a336ad3dda78690d2087e23bf33a2d8677fec2768be75e65d112066",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-44-run-189",
   "notes": [
+    "Pin published theme 0.1.21 and updater 0.1.52 and guard resolved versions",
     "Guard Material3 ABI and exercise release reliability in emulator",
     "Update Android libraries and build toolchain",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#43)",
@@ -17,7 +18,6 @@
     "A finished movie no longer starts again by itself (#40)",
     "Updates are a much smaller download (#39)",
     "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)",
-    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#37)",
-    "Rooms work on Android 17, phones stay in step, subtitles made on the phone (#36)"
+    "More reliable in-app updates (shared theme 0.1.19, updater 0.1.46) (#37)"
   ]
 }

@@ -1,14 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-56-run-261",
-  "versionName": "experimental-pr-56-run-261",
-  "versionCode": 100261,
-  "apkName": "HFreebuds-7.8-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-56-run-261/HFreebuds-7.8-experimental.1.apk",
+  "tag": "experimental-pr-56-run-264",
+  "versionName": "experimental-pr-56-run-264",
+  "versionCode": 100264,
+  "apkName": "HFreebuds-7.8-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-56-run-264/HFreebuds-7.8-experimental.2.apk",
   "apkSize": 20815373,
-  "sha256": "ff8aeba7dcc06c4d1862225fde60c93ba2af62f223da8e1a104a8e3f874946c7",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-56-run-261",
+  "sha256": "7f02b8c4d2df61cd613adccc4078b5dd9a57369007204814d4e111a8590f20d8",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-56-run-264",
   "notes": [
+    "Pin published theme and updater and preserve emulator reliability checks",
+    "Use actual focused activity in emulator reliability checks and regressions",
+    "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
     "Update Android dependencies and build toolchain",
     "Keep stable build numbers above test builds [skip ci] (#55)"
   ]
