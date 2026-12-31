@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-666",
-  "versionName": "experimental-pr-100-run-666",
-  "versionCode": 100666,
-  "apkName": "PCL-8.7-experimental.9.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-666/PCL-8.7-experimental.9.apk",
-  "apkSize": 21035492,
-  "sha256": "b852324d844ee27a4303fbf552638b6346e0866d93b938374881833aca9b1add",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-666",
+  "tag": "experimental-pr-100-run-667",
+  "versionName": "experimental-pr-100-run-667",
+  "versionCode": 100667,
+  "apkName": "PCL-8.7-experimental.10.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-667/PCL-8.7-experimental.10.apk",
+  "apkSize": 22905031,
+  "sha256": "4e878ff0fa079156561ec95e593ef6c6d22b290ea1ed0d2b7080134c5b096b13",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-667",
   "notes": [
+    "Pin verified experimental updater and transitive ARNE core",
     "Verify signer certificate digest across apksigner output formats",
     "Verify instrumentation target from binary Android manifest",
     "Run JNI assertions from isolated no-dependency release smoke harness",
@@ -17,7 +18,6 @@
     "Move bounded contact snapshot counting to Rust",
     "docs: prefer Rust across all suitable Android components [skip ci]",
     "Use published updater 0.1.54 on all four classpaths",
-    "Protect both stream openers with owned-session cleanup",
-    "Bound contact synchronization and bind checksums to serialized session transfers"
+    "Protect both stream openers with owned-session cleanup"
   ]
 }

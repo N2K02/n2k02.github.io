@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-282",
-  "versionName": "experimental-pr-59-run-282",
-  "versionCode": 100282,
-  "apkName": "BCam-7.3-experimental.10.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-282/BCam-7.3-experimental.10.apk",
-  "apkSize": 31466163,
-  "sha256": "90c034fdffee71bb669665981fc1b19dcfe5ff919f56cbc72173d756e85692d5",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-282",
+  "tag": "experimental-pr-59-run-283",
+  "versionName": "experimental-pr-59-run-283",
+  "versionCode": 100283,
+  "apkName": "BCam-7.3-experimental.11.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-283/BCam-7.3-experimental.11.apk",
+  "apkSize": 32072629,
+  "sha256": "0719e204525e72bb53abda11c38b288786e2cd10c86b595022107ea9cdb4c416",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-283",
   "notes": [
+    "Pin verified experimental updater and transitive ARNE core",
     "Verify signer certificate digest across apksigner output formats",
     "Verify instrumentation target from binary Android manifest",
     "Run JNI assertions from isolated no-dependency release smoke harness",
@@ -17,7 +18,6 @@
     "Move bounded video tensor preparation to Rust",
     "docs: prefer Rust across all suitable Android components [skip ci]",
     "Pin published shared updater 0.1.54",
-    "Map bundled inference model and reuse LiteRT output tensors",
-    "Suspend recording overlay blink callbacks while screen is off"
+    "Map bundled inference model and reuse LiteRT output tensors"
   ]
 }
