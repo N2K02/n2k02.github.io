@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-268",
-  "versionName": "experimental-pr-58-run-268",
-  "versionCode": 100318,
-  "apkName": "HFreebuds-7.9-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-268/HFreebuds-7.9-experimental.2.apk",
+  "tag": "experimental-pr-58-run-270",
+  "versionName": "experimental-pr-58-run-270",
+  "versionCode": 100319,
+  "apkName": "HFreebuds-7.9-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-270/HFreebuds-7.9-experimental.3.apk",
   "apkSize": 20815373,
-  "sha256": "adf15a389cb900060ba4122885ab21ed235606d9ec17426ab125c9d9d7c558b0",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-268",
+  "sha256": "6b6bf2f167c5b010cec3eeb41a2ed81d022c91909a83414cb2638456c433a827",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-270",
   "notes": [
+    "Verify Updates navigation before backing out of emulator page",
+    "Pin verified updater 0.1.54 and guard resolved Android classpaths",
     "Bound Bluetooth frame parsing and reduce protocol allocations"
   ]
 }
