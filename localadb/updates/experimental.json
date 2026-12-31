@@ -1,19 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-444",
-  "versionName": "experimental-pr-50-run-444",
-  "versionCode": 100492,
-  "apkName": "LocalAdb-4.9-experimental.6.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-444/LocalAdb-4.9-experimental.6.apk",
+  "tag": "experimental-pr-50-run-449",
+  "versionName": "experimental-pr-50-run-449",
+  "versionCode": 100493,
+  "apkName": "LocalAdb-4.9-experimental.7.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-449/LocalAdb-4.9-experimental.7.apk",
   "apkSize": 41171313,
-  "sha256": "ed3baa54c3679f3107ffccb2eedab4bfd46d31cabbf52945959a8591cd96962f",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-444",
+  "sha256": "7631b980d97e0190d3818a86096320809c5905499ea27f5dadba94a0baabebac",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-449",
   "notes": [
+    "Test actual toggle ancestor for Shizuku consent verification",
+    "Align permission toggle accessibility with real state and verify fresh consent precondition",
+    "Preserve exact fixture accessible button labels for real consent smoke",
+    "Fix release R8 approval model rule comments and add regression",
+    "Stage 2: Rust exact permission readback and stale Binder/identity consent guards",
     "Keep compact Home metrics regression aligned with accurate eligible-app label",
     "Add original Rust Shizuku lifecycle policy with verified Next compatibility foundation",
     "Pin verified experimental Rust ADB parser and gate exact native consumer APKs",
     "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Use updater 0.1.54 and verify experimental APK version identity",
-    "Use ADB core 0.1.12 and verify packaged Stop races"
+    "Use updater 0.1.54 and verify experimental APK version identity"
   ]
 }

@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-33-run-184",
-  "versionName": "experimental-pr-33-run-184",
-  "versionCode": 100184,
-  "apkName": "ChargeWatt-3.5-experimental.8.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-184/ChargeWatt-3.5-experimental.8.apk",
-  "apkSize": 3184956,
-  "sha256": "26ac080f22906a17fc304feaea42736ebb1f58da60e96a6686cb37337816e8c4",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-184",
+  "tag": "experimental-pr-33-run-185",
+  "versionName": "experimental-pr-33-run-185",
+  "versionCode": 100185,
+  "apkName": "ChargeWatt-3.5-experimental.9.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-185/ChargeWatt-3.5-experimental.9.apk",
+  "apkSize": 3209532,
+  "sha256": "8328b5f00e5537530cd051b1259305ced63e9b302fdeafa006c9f3ef3a6befff",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-185",
   "notes": [
-    "Merge 940eedd9658b7d95d64ee8a54e5995a818fbda0c into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Merge 293382ff62c8612cf27ee328d9144b930b7297d4 into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Pin verified adaptive NetworkCore through successor updater",
     "Harden adaptive charging learner and verify update-page transitions",
     "Pin verified experimental updater and transitive ARNE core",
     "Verify signer certificate digest across apksigner output formats",
@@ -17,7 +18,6 @@
     "Run JNI assertions from isolated no-dependency release smoke harness",
     "Fix Android instrumentation test dependencies and preserve native crash evidence",
     "Resolve generated JNI directory to a concrete Gradle SourceSet file",
-    "Move charging learner numerical core to Rust",
-    "docs: prefer Rust across all suitable Android components [skip ci]"
+    "Move charging learner numerical core to Rust"
   ]
 }
