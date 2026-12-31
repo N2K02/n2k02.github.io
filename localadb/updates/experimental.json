@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-439",
-  "versionName": "experimental-pr-50-run-439",
-  "versionCode": 100489,
-  "apkName": "LocalAdb-4.9-experimental.3.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-439/LocalAdb-4.9-experimental.3.apk",
-  "apkSize": 41023183,
-  "sha256": "dec3f6306553a22137f4b0e323a603cf295c0a99cdde2f966ea89aa9f53b7565",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-439",
+  "tag": "experimental-pr-49-run-441",
+  "versionName": "experimental-pr-49-run-441",
+  "versionCode": 100490,
+  "apkName": "LocalAdb-4.9-experimental.4.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-49-run-441/LocalAdb-4.9-experimental.4.apk",
+  "apkSize": 41006799,
+  "sha256": "fad274ca996dba28b6bde4ecec479dfef05886e99d76e4b09c56057577f6eca5",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-49-run-441",
   "notes": [
-    "Use updater 0.1.54 and verify experimental APK version identity",
-    "Use ADB core 0.1.12 and verify packaged Stop races"
+    "docs: permit Rust throughout every suitable project layer",
+    "docs: allow justified Rust migration of existing APIs",
+    "Document Rust as preferred language for suitable native Android work"
   ]
 }
