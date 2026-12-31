@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-441",
-  "versionName": "experimental-pr-63-run-441",
-  "versionCode": 100441,
-  "apkName": "MRadio-8.4-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-63-run-441/MRadio-8.4-experimental.1.apk",
+  "tag": "experimental-pr-63-run-442",
+  "versionName": "experimental-pr-63-run-442",
+  "versionCode": 100442,
+  "apkName": "MRadio-8.4-experimental.2.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-63-run-442/MRadio-8.4-experimental.2.apk",
   "apkSize": 25532465,
-  "sha256": "55de9517d1ad5a87adb636f28fdd0fa2801ceb1043b040f85ac70f1880450da1",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-63-run-441",
+  "sha256": "408ffc0c4f332a689da87d83d0334357667e9b514f6e4764a9914d44f87817d8",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-63-run-442",
   "notes": [
+    "Exercise release playback against a deterministic local station",
     "Update Android libraries and build toolchain",
     "Keep stable build numbers above test builds [skip ci] (#62)"
   ]
