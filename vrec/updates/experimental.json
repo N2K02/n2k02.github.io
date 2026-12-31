@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-122-run-1502",
-  "versionName": "9.5-experimental.2",
-  "versionCode": 101502,
-  "apkName": "VREC-9.5-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-122-run-1502/VREC-9.5-experimental.2.apk",
-  "apkSize": 21612777,
-  "sha256": "27656023679ec42d19161b645e45aed317d6283bf6b044f01939f6257a9bd54c",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-122-run-1502",
+  "tag": "experimental-pr-122-run-1503",
+  "versionName": "9.5-experimental.3",
+  "versionCode": 101503,
+  "apkName": "VREC-9.5-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-122-run-1503/VREC-9.5-experimental.3.apk",
+  "apkSize": 21612773,
+  "sha256": "a7e0b164066185b073cdfa6c8029b2f2b487b8056d8c821393f6e4e51c60d16d",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-122-run-1503",
   "notes": [
+    "Reject stale UI trees and wait for the recovered call screen",
     "Verify release ABI and exercise actual Quit with emulator evidence",
     "Update Android dependency and toolchain pins",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#121)"

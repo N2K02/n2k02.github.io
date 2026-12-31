@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-61-run-259",
-  "versionName": "experimental-pr-61-run-259",
-  "versionCode": 100259,
-  "apkName": "NetSpeed-7.6-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-61-run-259/NetSpeed-7.6-experimental.2.apk",
+  "tag": "experimental-pr-61-run-260",
+  "versionName": "experimental-pr-61-run-260",
+  "versionCode": 100260,
+  "apkName": "NetSpeed-7.6-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-61-run-260/NetSpeed-7.6-experimental.3.apk",
   "apkSize": 20520542,
-  "sha256": "a152ab1f93e11b5201cc810d263a0ea4c23833c47e8616961202d6d1ad3c043b",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-61-run-259",
+  "sha256": "ad47f51280541811aa2c570847209c86342006091911492706a067222b356e19",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-61-run-260",
   "notes": [
+    "Use actual focused activity in emulator reliability checks and regressions",
     "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
     "Update Android dependencies and build toolchain",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#60)"

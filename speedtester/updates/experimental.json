@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-67-run-448",
-  "versionName": "experimental-pr-67-run-448",
-  "versionCode": 100448,
-  "apkName": "SpeedTester-11.0-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-67-run-448/SpeedTester-11.0-experimental.1.apk",
+  "tag": "experimental-pr-67-run-450",
+  "versionName": "experimental-pr-67-run-450",
+  "versionCode": 100450,
+  "apkName": "SpeedTester-11.0-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-67-run-450/SpeedTester-11.0-experimental.3.apk",
   "apkSize": 2978133,
-  "sha256": "cef9e4c72a22cfd440557a1eafa5d22fdab23e84e6134ccaf7b056b15523c80c",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-67-run-448",
+  "sha256": "fd3d43c1f7a6e3d458a26527fcfed630d665a88c9483ca71195bdd64060af032",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-67-run-450",
   "notes": [
+    "Use actual focused activity in emulator reliability checks and regressions",
+    "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
     "Update Android dependencies and build toolchain",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#66)"
   ]

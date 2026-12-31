@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-57-run-266",
-  "versionName": "experimental-pr-57-run-266",
-  "versionCode": 100266,
-  "apkName": "BCam-7.2-experimental.2.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-57-run-266/BCam-7.2-experimental.2.apk",
+  "tag": "experimental-pr-57-run-267",
+  "versionName": "experimental-pr-57-run-267",
+  "versionCode": 100267,
+  "apkName": "BCam-7.2-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-57-run-267/BCam-7.2-experimental.3.apk",
   "apkSize": 31449613,
-  "sha256": "77248e646f575a0bebabf4aea26968ff04ac0a47337472dbdbe19050a17d9599",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-57-run-266",
+  "sha256": "1163c33d538f1117e0726bbe2a6fd207df755067e223bb17ca9618dc0d09a202",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-57-run-267",
   "notes": [
+    "Use actual focused activity in emulator reliability checks and regressions",
     "Verify Material3 ABI and exercise release Quit with emulator reliability evidence",
     "Update Android dependencies and build toolchain",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#56)"

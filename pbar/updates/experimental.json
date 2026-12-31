@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-85-run-276",
-  "versionName": "experimental-pr-85-run-276",
-  "versionCode": 100276,
-  "apkName": "PBar-8.8-experimental.1.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-85-run-276/PBar-8.8-experimental.1.apk",
+  "tag": "experimental-pr-85-run-278",
+  "versionName": "experimental-pr-85-run-278",
+  "versionCode": 100278,
+  "apkName": "PBar-8.8-experimental.3.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-85-run-278/PBar-8.8-experimental.3.apk",
   "apkSize": 20831972,
-  "sha256": "6cb68931fa10cff5a0d320d0c315c2409f3a7d428a9db552ce373c32b91fef6d",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-85-run-276",
+  "sha256": "dcb8ad1a4f705a9b149a90f0e2a04cc5b6b3761c4f3bc160d03406207849a135",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-85-run-278",
   "notes": [
+    "Avoid Quickstep launcher ANR masking PBar release smoke",
+    "Guard Material3 ABI and exercise release reliability in emulator",
     "Update Android libraries and build toolchain",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#84)"
   ]
