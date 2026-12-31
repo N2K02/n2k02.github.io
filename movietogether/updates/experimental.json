@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-45-run-197",
-  "versionName": "experimental-pr-45-run-197",
-  "versionCode": 100197,
-  "apkName": "MovieTogether-4.8-experimental.5.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-45-run-197/MovieTogether-4.8-experimental.5.apk",
-  "apkSize": 38504610,
-  "sha256": "cda6127cef6e0b6ce54518c2b5bf4034eba6535a96a2563ef1ccebef48c4b755",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-45-run-197",
+  "tag": "experimental-pr-46-run-198",
+  "versionName": "experimental-pr-46-run-198",
+  "versionCode": 100198,
+  "apkName": "MovieTogether-4.8-experimental.6.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-198/MovieTogether-4.8-experimental.6.apk",
+  "apkSize": 38525524,
+  "sha256": "682dfe4cecc5eb0f01bb211848d7e063196dbbe6d1c686dd036211d6a6e31fe4",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-198",
   "notes": [
-    "docs: permit Rust throughout every suitable project layer",
-    "docs: allow justified Rust migration of existing APIs",
+    "Use shared optional ARNE LAN range parser (experimental)",
+    "docs: prefer Rust across all suitable Android components [skip ci]",
+    "Pin published shared updater 0.1.54",
+    "Keep standardized experimental version in the signed APK manifest",
+    "Implement experimental Rust HTTP range parser and comparison tests",
     "Release verified Android reliability and dependency updates (#44)",
-    "Document Rust as preferred language for suitable native Android work",
     "Update AGENTS.md, shared rules for AI assistants [skip ci] (#43)",
     "Use shared updater 0.1.49 (#41)",
     "Add AGENTS.md, shared rules for AI assistants [skip ci] (#42)",
-    "A finished movie no longer starts again by itself (#40)",
-    "Updates are a much smaller download (#39)",
-    "Light vibration feedback on buttons, switches and menus (shared theme 0.1.20) (#38)"
+    "A finished movie no longer starts again by itself (#40)"
   ]
 }
