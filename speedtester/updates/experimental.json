@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-474",
-  "versionName": "experimental-pr-69-run-474",
-  "versionCode": 100474,
-  "apkName": "SpeedTester-11.1-experimental.17.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-474/SpeedTester-11.1-experimental.17.apk",
-  "apkSize": 5049863,
-  "sha256": "67081d76a2946922e6e48f7e83f8182fc1fb34f4f3f7c6639e24a2ae0afc9032",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-474",
+  "tag": "experimental-pr-69-run-477",
+  "versionName": "experimental-pr-69-run-477",
+  "versionCode": 100477,
+  "apkName": "SpeedTester-11.1-experimental.18.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-477/SpeedTester-11.1-experimental.18.apk",
+  "apkSize": 5086727,
+  "sha256": "359d6ba453b5eec54fa1ea7e11b339d594c86877ea8277133549d7fa96e08a1c",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-477",
   "notes": [
-    "Improved: Live speedometer and measured latency use the native measurement engine.",
-    "Improved: Upload request sizes adapt to response times and server limits.",
-    "Changed: Removed unused internal database and navigation dependencies."
+    "Improved: Controls and selection colors follow Android's current system theme, with neutral dark panels.",
+    "Added: Optional verified Shizuku automatic updates when the app is not in use; pending and active tests require manual updates."
   ]
 }

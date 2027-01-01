@@ -1,17 +1,18 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-473",
-  "versionName": "experimental-pr-65-run-473",
-  "versionCode": 100516,
-  "apkName": "MRadio-8.5-experimental.19.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-473/MRadio-8.5-experimental.19.apk",
+  "tag": "experimental-pr-65-run-475",
+  "versionName": "experimental-pr-65-run-475",
+  "versionCode": 100518,
+  "apkName": "MRadio-8.5-experimental.21.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-475/MRadio-8.5-experimental.21.apk",
   "apkSize": 27798830,
-  "sha256": "8993d03ff5e8b2c2443b2190486c507f6fe9dba9347f5d3ce6467d3804518bbb",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-473",
+  "sha256": "c1d2c8cb9c4f95fb15211a56f56ca9c10041e6646e5dc196bf2926759137a314",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-475",
   "notes": [
     "Improved: Ordinary interface controls use Android's system accent with neutral dark surfaces.",
     "Fixed: System bar icons stay readable when switching light and dark mode.",
     "Improved: Radio widget follows the current Android light, dark and accent colors.",
+    "Fixed: Selected station names and details stay clearly readable with a system-accent outline.",
     "Improved: The shared update page displays concise release changes."
   ]
 }

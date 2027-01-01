@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-289",
-  "versionName": "experimental-pr-63-run-289",
-  "versionCode": 100289,
-  "apkName": "NetSpeed-7.7-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-289/NetSpeed-7.7-experimental.23.apk",
-  "apkSize": 22725263,
-  "sha256": "9f9561fa746f98ba04d0e2b538aecea010c1de89ecae8fab5f951e7a77f2d1eb",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-289",
+  "tag": "experimental-pr-63-run-290",
+  "versionName": "experimental-pr-63-run-290",
+  "versionCode": 100290,
+  "apkName": "NetSpeed-7.7-experimental.24.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-290/NetSpeed-7.7-experimental.24.apk",
+  "apkSize": 22794895,
+  "sha256": "a1b650120c122e6a02880bd2a5cee4e7685b7293dbd262c7a4198b421aba5447",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-290",
   "notes": [
-    "Changed: Completed Android 8/8.1 compatibility verification for display cutouts; fullscreen meter and touch-through behavior are unchanged."
+    "Improved: Android system accent and selected-state colors adapt to the current theme, with neutral dark cards and unchanged customizable floating meter.",
+    "Added: Optional verified Shizuku automatic updates only when NetSpeed's meter, service and pending work are stopped."
   ]
 }
