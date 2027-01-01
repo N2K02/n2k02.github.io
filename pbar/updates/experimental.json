@@ -1,16 +1,12 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-87-run-312",
-  "versionName": "experimental-pr-87-run-312",
-  "versionCode": 100312,
-  "apkName": "PBar-8.9-experimental.25.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-312/PBar-8.9-experimental.25.apk",
+  "tag": "experimental-pr-87-run-314",
+  "versionName": "experimental-pr-87-run-314",
+  "versionCode": 100314,
+  "apkName": "PBar-8.9-experimental.27.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-314/PBar-8.9-experimental.27.apk",
   "apkSize": 22991721,
-  "sha256": "ca479270bda710d6ce2e62528f6aceb57bf05bf8ff518c846fd83d540d71e91a",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-312",
-  "notes": [
-    "Improved: Update status cards keep neutral backgrounds when checking, available, current or awaiting installation.",
-    "Improved: Error details use a neutral panel instead of a large colored warning background.",
-    "Improved: Status icons keep meaningful system accents while the text uses readable theme-matched colors."
-  ]
+  "sha256": "044f44bca9aae82ce496f54f5b0de7180417815091dbaeaf11ef69421f622fd5",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-314",
+  "notes": []
 }

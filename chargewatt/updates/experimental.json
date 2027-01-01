@@ -1,16 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-33-run-197",
-  "versionName": "experimental-pr-33-run-197",
-  "versionCode": 100197,
-  "apkName": "ChargeWatt-3.5-experimental.16.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-197/ChargeWatt-3.5-experimental.16.apk",
-  "apkSize": 3283605,
-  "sha256": "0004105d6afce2ac327521ca581c2bc0778e64a45eb7764522e423b9cfff2d52",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-197",
+  "tag": "experimental-pr-33-run-201",
+  "versionName": "experimental-pr-33-run-201",
+  "versionCode": 100201,
+  "apkName": "ChargeWatt-3.5-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-201/ChargeWatt-3.5-experimental.17.apk",
+  "apkSize": 3320637,
+  "sha256": "c8ce8f7af4cb444e8e2c586a012c9d22319388cd3e3eee5a8300f7bb41b18ea3",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-201",
   "notes": [
-    "Changed: Automatic refresh, charger classification and temperature insights now use the Rust battery engine.",
-    "Improved: Reading comparisons no longer need to retain a complete previous battery reading.",
-    "Improved: Charger-specific learning reuses classification keys instead of constructing them on every sample."
+    "Changed: App controls and selected navigation use shared system accent colors.",
+    "Added: System widget appearance follows the phone by default when no style has been selected.",
+    "Improved: The default widget adapts its colors without changing the chosen Dark, Transparent or Compact styles.",
+    "Improved: Update status and error panels use neutral surfaces with readable system-colored controls."
   ]
 }

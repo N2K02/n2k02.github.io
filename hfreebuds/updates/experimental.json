@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-293",
-  "versionName": "experimental-pr-58-run-293",
-  "versionCode": 100335,
-  "apkName": "HFreebuds-7.9-experimental.19.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-293/HFreebuds-7.9-experimental.19.apk",
+  "tag": "experimental-pr-58-run-294",
+  "versionName": "experimental-pr-58-run-294",
+  "versionCode": 100336,
+  "apkName": "HFreebuds-7.9-experimental.20.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-294/HFreebuds-7.9-experimental.20.apk",
   "apkSize": 22991430,
-  "sha256": "7a9109377a562c8f492087665bb0073bcbd4f97ea85c9602af5f04f6abdf9fcc",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-293",
+  "sha256": "fc5fb23c4fb4e63ff7cf95e4e6a8cf614c90be5fb63b57f39afad26e1691c051",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-294",
   "notes": [
-    "Improved: Controls and page colors follow Android's current system theme, with neutral dark cards and the existing tile layout.",
-    "Improved: Shared verified APK updater; installation remains manual to protect Bluetooth and Find Device sessions."
+    "Improved: Update status cards now use neutral surfaces while action buttons follow Android’s system accent."
   ]
 }

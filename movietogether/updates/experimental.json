@@ -1,17 +1,18 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-213",
-  "versionName": "experimental-pr-46-run-213",
-  "versionCode": 100213,
-  "apkName": "MovieTogether-4.8-experimental.18.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-213/MovieTogether-4.8-experimental.18.apk",
+  "tag": "experimental-pr-46-run-215",
+  "versionName": "experimental-pr-46-run-215",
+  "versionCode": 100215,
+  "apkName": "MovieTogether-4.8-experimental.20.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-215/MovieTogether-4.8-experimental.20.apk",
   "apkSize": 39587333,
-  "sha256": "0f114b5d0e535de841fdb6cbaad2c0b960c8a96208fe45c548d7f2917b20a453",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-213",
+  "sha256": "844fab09072ba33191c32c688e3aac533e10d400b020b5d1384bc23d4e4c341f",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-215",
   "notes": [
     "Changed: Controls automatically use the Android system wallpaper accent colors.",
     "Changed: Dark mode keeps charcoal panels and near-black backgrounds while using system accent colors.",
     "Improved: Native Android controls follow the system accent on Android 12 and newer.",
-    "Added: Optional Shizuku updates when fully idle; active or pending playback and device sessions require manual installation."
+    "Added: Optional Shizuku updates when fully idle; active or pending playback and device sessions require manual installation.",
+    "Improved: Update status cards remain neutral charcoal in dark mode; the main Download action follows the system accent."
   ]
 }

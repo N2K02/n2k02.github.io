@@ -1,17 +1,18 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-255",
-  "versionName": "experimental-pr-58-run-255",
-  "versionCode": 100300,
-  "apkName": "PixelCast-7.2-experimental.20.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-255/PixelCast-7.2-experimental.20.apk",
+  "tag": "experimental-pr-58-run-257",
+  "versionName": "experimental-pr-58-run-257",
+  "versionCode": 100302,
+  "apkName": "PixelCast-7.2-experimental.22.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-257/PixelCast-7.2-experimental.22.apk",
   "apkSize": 32950148,
-  "sha256": "18072ce17bf71d054ad9d5151b91a19f2380f3b16ce8bf6e8de87bd2f5e89ffc",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-255",
+  "sha256": "f536e0afce6d582c2e2c0e2646419bf59e4150c26ddcbf80ca9dd615e43431e3",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-257",
   "notes": [
     "Changed: Controls automatically use the Android system wallpaper accent colors.",
     "Changed: Dark mode keeps charcoal panels and near-black backgrounds while using system accent colors.",
     "Improved: Native Android controls follow the system accent on Android 12 and newer.",
-    "Added: Optional Shizuku updates when fully idle; active or pending playback and device sessions require manual installation."
+    "Added: Optional Shizuku updates when fully idle; active or pending playback and device sessions require manual installation.",
+    "Improved: Update status cards remain neutral charcoal in dark mode; the main Download action follows the system accent."
   ]
 }

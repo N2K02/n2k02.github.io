@@ -1,17 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1539",
-  "versionName": "9.6-experimental.24",
-  "versionCode": 101539,
-  "apkName": "VREC-9.6-experimental.24.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1539/VREC-9.6-experimental.24.apk",
-  "apkSize": 22570821,
-  "sha256": "a57c1b5f819f5cacecb0b890778603e6fa3ec0d32145ab56ce77f9633fb3fc32",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1539",
+  "tag": "experimental-pr-124-run-1540",
+  "versionName": "9.6-experimental.25",
+  "versionCode": 101540,
+  "apkName": "VREC-9.6-experimental.25.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1540/VREC-9.6-experimental.25.apk",
+  "apkSize": 22571501,
+  "sha256": "4b1d930e4c655c8a55565bafcb13a0e4f648e87c244842931f1b845f78c8eecf",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1540",
   "notes": [
-    "Improved: Ordinary controls use Android's system accent while dark app surfaces stay neutral.",
-    "Fixed: System bar icons remain readable when switching light and dark mode.",
-    "Improved: The shared update page displays concise release changes."
+    "Changed: Update status cards use neutral backgrounds instead of colored fills.",
+    "Improved: Compact status icons identify available, completed and failed updates.",
+    "Improved: Update error details and current-version messages use readable neutral surfaces."
   ],
   "backends": [
     "adb",
