@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-205",
-  "versionName": "experimental-pr-46-run-205",
-  "versionCode": 100205,
-  "apkName": "MovieTogether-4.8-experimental.13.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-205/MovieTogether-4.8-experimental.13.apk",
-  "apkSize": 39489029,
-  "sha256": "78f1624b88572373e5fbf49725f105d826864fb4f2cc42e4d54a4f0f449af21a",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-205",
+  "tag": "experimental-pr-46-run-206",
+  "versionName": "experimental-pr-46-run-206",
+  "versionCode": 100206,
+  "apkName": "MovieTogether-4.8-experimental.14.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-206/MovieTogether-4.8-experimental.14.apk",
+  "apkSize": 39501317,
+  "sha256": "ec51476dce937d0de74c4b5b57573f73758aaf1e12f83838fccbe5297ef53fbc",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-206",
   "notes": [
+    "Resample direct decoded PCM buffers in Rust without input copies",
     "Unify grouped Settings and dark surfaces with verified Rust updater",
     "Modernize app dashboard with verified shared theme and release UI checks",
     "Port fractional rate streaming speech resampler to Rust",
@@ -17,7 +18,6 @@
     "Use bounded Rust PCM front-end for local speech recognition",
     "Pin verified ARNE updater experimental artifact",
     "Use shared optional ARNE LAN range parser (experimental)",
-    "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin published shared updater 0.1.54"
+    "docs: prefer Rust across all suitable Android components [skip ci]"
   ]
 }

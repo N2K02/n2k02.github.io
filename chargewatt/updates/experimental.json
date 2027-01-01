@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-33-run-192",
-  "versionName": "experimental-pr-33-run-192",
-  "versionCode": 100192,
-  "apkName": "ChargeWatt-3.5-experimental.13.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-192/ChargeWatt-3.5-experimental.13.apk",
+  "tag": "experimental-pr-33-run-193",
+  "versionName": "experimental-pr-33-run-193",
+  "versionCode": 100193,
+  "apkName": "ChargeWatt-3.5-experimental.14.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-193/ChargeWatt-3.5-experimental.14.apk",
   "apkSize": 3283605,
-  "sha256": "225689b358380181111416808edf86257ef2a7884ba8dfb9df553ca11a37293f",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-192",
+  "sha256": "ca28e308cfac2dff83177715266d74cda3d44cd08b76d9c0de89d404c4042e8f",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-193",
   "notes": [
-    "Merge 4d354f161dc455d966c1b08de090591259ce70ce into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Merge 519f4426f15eb6db1ba93fc3ee3900e069c1bece into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Coalesce visually identical widget sensor jitter in Rust",
     "Assert grouped Widget destination and reachable refresh controls in UI tour contract",
     "Verify the real shared settings row rather than obsolete inlined UI literal",
     "Unify ChargeWatt settings groups with shared Theme and verified Rust Updater",
@@ -17,7 +18,6 @@
     "Normalize battery snapshots in Rust and coalesce exact widget visuals",
     "Require settings-only destination after real Back in widget UI tour",
     "Port charging minute accumulation and temporal reset policy to Rust",
-    "Pin verified adaptive NetworkCore through successor updater",
-    "Harden adaptive charging learner and verify update-page transitions"
+    "Pin verified adaptive NetworkCore through successor updater"
   ]
 }

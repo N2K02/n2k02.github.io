@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-677",
-  "versionName": "experimental-pr-100-run-677",
-  "versionCode": 100677,
-  "apkName": "PCL-8.7-experimental.16.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-677/PCL-8.7-experimental.16.apk",
-  "apkSize": 23049292,
-  "sha256": "48207504786ed995a0894b3fa1e8696c35dacd433cd98069e9f76ebc435019ea",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-677",
+  "tag": "experimental-pr-100-run-679",
+  "versionName": "experimental-pr-100-run-679",
+  "versionCode": 100679,
+  "apkName": "PCL-8.7-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-679/PCL-8.7-experimental.17.apk",
+  "apkSize": 23049288,
+  "sha256": "1f030f15933ce50198fbd8294a22c37c0d730ca03491d88ba26e920c825f7ce2",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-679",
   "notes": [
+    "Preserve outbound serializer release probe using Java callback descriptor",
+    "Serialize bounded outbound contact snapshots with Rust",
     "Preserve Settings and permissions across theme and font recreation",
     "Unify grouped Settings and dark surfaces with verified Rust updater",
     "Verify haptic feedback still wraps the dashboard theme",
@@ -16,8 +18,6 @@
     "Modernize app dashboard with verified shared theme and release UI checks",
     "Correct signed dial-search fixture local name collision",
     "Move indexed dialpad search and deduplication into Rust",
-    "Port bounded contact snapshot row framing to Rust",
-    "Pin verified adaptive NetworkCore through successor updater",
-    "Move bounded local call predictor scoring to Rust"
+    "Port bounded contact snapshot row framing to Rust"
   ]
 }

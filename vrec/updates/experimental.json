@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1527",
-  "versionName": "9.6-experimental.17",
-  "versionCode": 101527,
-  "apkName": "VREC-9.6-experimental.17.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1527/VREC-9.6-experimental.17.apk",
-  "apkSize": 22532331,
-  "sha256": "b3e1baf066af8bed48d4e321cbf7974843b4574c09b7805b677de09b84a0e7bc",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1527",
+  "tag": "experimental-pr-124-run-1529",
+  "versionName": "9.6-experimental.18",
+  "versionCode": 101529,
+  "apkName": "VREC-9.6-experimental.18.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1529/VREC-9.6-experimental.18.apk",
+  "apkSize": 22545589,
+  "sha256": "8484729773f9193d1d58a73b731331e94767628aa846266ff79626bce6346359",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1529",
   "notes": [
+    "Pin verified post-package Updater native bytes and retain exact public/version allowlists",
+    "Unify VREC grouped Settings and page backgrounds; integrate verified Rust metadata Updater",
     "Retry real emulator backup Save only while verified document picker remains foreground",
     "Keep Settings navigation and no-Logs contracts on the shared dashboard headers",
     "Modernize VREC dashboard with verified shared theme and responsive library controls",
@@ -16,9 +18,7 @@
     "Index immutable recording library snapshots with bounded Rust ranks and filters",
     "Treat XML leaf controls as valid signed backup UI matches",
     "Fix signed backup UI fixture after keyboard relayout",
-    "Move encrypted backup metadata preflight to Rust",
-    "build: pin verified ARNE successor updater and ordinary NetworkCore",
-    "feat: bounded Rust extractive ranking with private numeric bridge and exact pin guard"
+    "Move encrypted backup metadata preflight to Rust"
   ],
   "backends": [
     "adb",
