@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1231",
-  "versionName": "experimental-pr-74-run-1231",
-  "versionCode": 101231,
-  "apkName": "AAYoutube-10.5-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1231/AAYoutube-10.5-experimental.15.apk",
-  "apkSize": 26554637,
-  "sha256": "b5e5eb29f415f5fffd7901752fb2aa49636e8ddcb29c443d1286adcd78143422",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1231",
+  "tag": "experimental-pr-74-run-1234",
+  "versionName": "experimental-pr-74-run-1234",
+  "versionCode": 101234,
+  "apkName": "AAYoutube-10.5-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1234/AAYoutube-10.5-experimental.17.apk",
+  "apkSize": 26640998,
+  "sha256": "b95930047f974f4146e3315b27e13ce5d3c681518b07d38fa78d6bda1267d169",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1234",
   "notes": [
+    "Select actual mobile quality row without overscrolling grouped settings",
+    "Guard existing installer guidance in grouped settings layout",
+    "Group app settings and adopt verified Rust updater metadata",
     "Refresh phone system bar contrast during live theme changes",
     "Modernize native settings and About with verified shared dashboard theme",
     "Move smart playback decisions and return learning to bounded Rust",
     "Move adaptive playback pressure and recovery policy into Rust",
     "Pin verified successor updater and NetworkCore experimental graph",
     "Make Smart Song confidence context-aware",
-    "Pin verified shared ARNE updater and exact transitive NetworkCore",
-    "Use verified shared ARNE for bounded metadata artwork",
-    "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin independently validated Updater 0.1.54 and guard resolution regression"
+    "Pin verified shared ARNE updater and exact transitive NetworkCore"
   ]
 }
