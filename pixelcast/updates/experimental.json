@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-242",
-  "versionName": "experimental-pr-58-run-242",
-  "versionCode": 100291,
-  "apkName": "PixelCast-7.2-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-242/PixelCast-7.2-experimental.11.apk",
+  "tag": "experimental-pr-58-run-243",
+  "versionName": "experimental-pr-58-run-243",
+  "versionCode": 100292,
+  "apkName": "PixelCast-7.2-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-243/PixelCast-7.2-experimental.12.apk",
   "apkSize": 32781949,
-  "sha256": "48907df7009542d1d924dba8de82ce9a9994aa434b47e9ab31828abb8dd762cc",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-242",
+  "sha256": "2b3034af22cd6e3f8e3d1216427c5f9b2ccb471bc2bb795fb945973e598e2368",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-243",
   "notes": [
+    "Test the required native subtitle marker in the fixture",
     "Port recognized word-to-cue segmentation to Rust",
     "Pin verified successor updater and NetworkCore experimental graph",
     "Use bounded Rust PCM front-end for local speech recognition",
@@ -17,7 +18,6 @@
     "docs: prefer Rust across all suitable Android components [skip ci]",
     "Pin published shared updater 0.1.54",
     "Label subtitle fixtures with the current emulator app context",
-    "Relabel synthetic emulator media for the currently installed app UID",
-    "Use concrete JNI source directory and host-portable test linkage"
+    "Relabel synthetic emulator media for the currently installed app UID"
   ]
 }

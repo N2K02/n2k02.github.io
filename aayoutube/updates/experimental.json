@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1227",
-  "versionName": "experimental-pr-74-run-1227",
-  "versionCode": 101227,
-  "apkName": "AAYoutube-10.5-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1227/AAYoutube-10.5-experimental.11.apk",
-  "apkSize": 26497073,
-  "sha256": "ff85864bf1bf986486485a5c5f7c11e2c83f4c183bf3b990d19948424bdebddd",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1227",
+  "tag": "experimental-pr-74-run-1228",
+  "versionName": "experimental-pr-74-run-1228",
+  "versionCode": 101228,
+  "apkName": "AAYoutube-10.5-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1228/AAYoutube-10.5-experimental.12.apk",
+  "apkSize": 26521869,
+  "sha256": "16ea02031b6c996d63ad6c7620cdb579222cee9deb001c45b779195da16d31a8",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1228",
   "notes": [
+    "Move adaptive playback pressure and recovery policy into Rust",
     "Pin verified successor updater and NetworkCore experimental graph",
     "Make Smart Song confidence context-aware",
     "Pin verified shared ARNE updater and exact transitive NetworkCore",
@@ -17,7 +18,6 @@
     "Pin independently validated Updater 0.1.54 and guard resolution regression",
     "Profile same-source and same-signer disposable Android memory controls",
     "Resolve no_std Android loader symbol and compare matched app baselines",
-    "Wire generated native libraries with AGP variant source API",
-    "Use a lean Rust native engine for bounded timed-text metadata"
+    "Wire generated native libraries with AGP variant source API"
   ]
 }

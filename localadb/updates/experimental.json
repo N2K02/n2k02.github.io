@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-454",
-  "versionName": "experimental-pr-50-run-454",
-  "versionCode": 100497,
-  "apkName": "LocalAdb-4.9-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-454/LocalAdb-4.9-experimental.11.apk",
-  "apkSize": 44330822,
-  "sha256": "4c91e56b6b82773aa132f00546f82922f6bb2b1328b2f2c7419393bb807f5894",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-454",
+  "tag": "experimental-pr-50-run-457",
+  "versionName": "experimental-pr-50-run-457",
+  "versionCode": 100498,
+  "apkName": "LocalAdb-4.9-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-457/LocalAdb-4.9-experimental.12.apk",
+  "apkSize": 44347206,
+  "sha256": "2efd69dd8a9d99632ddc825a535d6b85c868484af29f5095ba2ec906e61174d9",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-457",
   "notes": [
+    "Fix live emulator test navigation for redesigned Shizuku dashboard",
+    "Match approved LocalADB dashboard mockup with dark palette and compact live cards",
+    "Modernize LocalAdb dashboard, controls and settings with adaptive Material 3 colors",
     "Move offline command suggestion ranking into bounded Rust kernel",
     "Run verified original Rust shell supervisor with generation-bound cancellation",
     "Bind one-use consent confirmations to original request and monotonic freshness",
     "Verify updater transitive NetworkCore on the actual runtime graph",
     "Add bounded Rust helper recovery and verified shared updater successor",
     "Test actual toggle ancestor for Shizuku consent verification",
-    "Align permission toggle accessibility with real state and verify fresh consent precondition",
-    "Preserve exact fixture accessible button labels for real consent smoke",
-    "Fix release R8 approval model rule comments and add regression",
-    "Stage 2: Rust exact permission readback and stale Binder/identity consent guards"
+    "Align permission toggle accessibility with real state and verify fresh consent precondition"
   ]
 }
