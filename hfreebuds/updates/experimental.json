@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-295",
-  "versionName": "experimental-pr-58-run-295",
-  "versionCode": 100337,
-  "apkName": "HFreebuds-7.9-experimental.21.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-295/HFreebuds-7.9-experimental.21.apk",
+  "tag": "experimental-pr-58-run-297",
+  "versionName": "experimental-pr-58-run-297",
+  "versionCode": 100338,
+  "apkName": "HFreebuds-7.9-experimental.22.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-297/HFreebuds-7.9-experimental.22.apk",
   "apkSize": 22991430,
-  "sha256": "88d20ea1f67e7781352fcea78400d18a2f4471184b6ebd4e8613ee2a5ffaf6c3",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-295",
+  "sha256": "96684dc319805a557fca24e27c16dba89772abdaf460d80ae02b89046167d60d",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-297",
   "notes": [
-    "Changed: Find My Earbuds generates its existing stereo chirp in bounded Rust PCM batches, retaining the same volume and selected-device routing safeguards."
+    "Changed: Earbud model recognition uses bounded Rust matching against the existing device catalog, preserving longest-match selection and Unicode compatibility."
   ]
 }

@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1262",
-  "versionName": "experimental-pr-74-run-1262",
-  "versionCode": 101262,
-  "apkName": "AAYoutube-10.5-experimental.30.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1262/AAYoutube-10.5-experimental.30.apk",
-  "apkSize": 26796585,
-  "sha256": "c56f7c0cfdeffb765974b96aa0e9e204ba247a3c9eff977069ef4f02a02f3756",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1262",
+  "tag": "experimental-pr-74-run-1268",
+  "versionName": "experimental-pr-74-run-1268",
+  "versionCode": 101268,
+  "apkName": "AAYoutube-10.5-experimental.31.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1268/AAYoutube-10.5-experimental.31.apk",
+  "apkSize": 26800681,
+  "sha256": "ede9a7704acea04d7e240936ab615b6c4ba95ce9e73dae8b45882d30ffca6832",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1268",
   "notes": [
-    "Improved: App window colors follow the shared system palette in light and dark mode.",
-    "Improved: Status and navigation bar icons follow the actual native surface contrast.",
-    "Changed: Updated the shared manual app updater; playback is not interrupted by automatic installation."
+    "Fixed: Leaving the app or coming back loads no other stream, so the sound goes on without a cut.",
+    "Fixed: No 144p picture when you come back. Videos that start in the background load in up to 720p.",
+    "Changed: On mobile data those videos load in 480p, and what already plays is never made smaller."
   ]
 }
