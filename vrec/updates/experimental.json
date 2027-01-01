@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1522",
-  "versionName": "9.6-experimental.13",
-  "versionCode": 101522,
-  "apkName": "VREC-9.6-experimental.13.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1522/VREC-9.6-experimental.13.apk",
-  "apkSize": 22504163,
-  "sha256": "faf0a0839a7a8e559e5cd48efa0d8380ffa33eada5992ed70be6388e86ff7974",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1522",
+  "tag": "experimental-pr-124-run-1524",
+  "versionName": "9.6-experimental.15",
+  "versionCode": 101524,
+  "apkName": "VREC-9.6-experimental.15.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1524/VREC-9.6-experimental.15.apk",
+  "apkSize": 22524095,
+  "sha256": "c0a9a0afa124b6149fae4250ddcc80011f4c5b61cce79e8daebaef87c59981b1",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1524",
   "notes": [
+    "Verify synthetic backup password delivery and enabled action on slow emulator",
+    "Index immutable recording library snapshots with bounded Rust ranks and filters",
     "Treat XML leaf controls as valid signed backup UI matches",
     "Fix signed backup UI fixture after keyboard relayout",
     "Move encrypted backup metadata preflight to Rust",
@@ -16,9 +18,7 @@
     "feat: bounded Rust extractive ranking with private numeric bridge and exact pin guard",
     "perf: optimize offline extractive call insights and exact updater release guard",
     "feat: pin verified ARNE experimental updater and exact NetworkCore artifact",
-    "Pin verified experimental Rust ADB parser and gate exact native consumer APKs",
-    "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin verified updater 0.1.54 and guard resolved Android classpaths"
+    "Pin verified experimental Rust ADB parser and gate exact native consumer APKs"
   ],
   "backends": [
     "adb",

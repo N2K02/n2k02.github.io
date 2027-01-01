@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-459",
-  "versionName": "experimental-pr-65-run-459",
-  "versionCode": 100507,
-  "apkName": "MRadio-8.5-experimental.10.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-459/MRadio-8.5-experimental.10.apk",
+  "tag": "experimental-pr-65-run-460",
+  "versionName": "experimental-pr-65-run-460",
+  "versionCode": 100508,
+  "apkName": "MRadio-8.5-experimental.11.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-460/MRadio-8.5-experimental.11.apk",
   "apkSize": 27528149,
-  "sha256": "04ad0796e5780803fce6e6227e887c5e183c07cadb853e7fff389e41a4f75e68",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-459",
+  "sha256": "8928cdb6a357502b9b233b973578b451daa1a0501d5996293493193fb94a4f84",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-460",
   "notes": [
+    "Scan local M3U playlists in bounded Rust with platform validation",
     "Provide abort-only Android core personality for lean PCM static linkage",
     "Migrate linked PCM station normalization to original Rust engine",
     "Pin verified successor updater and NetworkCore experimental graph",
@@ -17,7 +18,6 @@
     "docs: prefer Rust across all suitable Android components [skip ci]",
     "Pin published shared updater 0.1.54",
     "Keep standardized experimental version in the signed MRadio manifest",
-    "Exercise atomic M3U import through the release SAF UI",
-    "Bound remote radio inputs and commit playlist imports atomically off UI thread"
+    "Exercise atomic M3U import through the release SAF UI"
   ]
 }

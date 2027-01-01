@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-670",
-  "versionName": "experimental-pr-100-run-670",
-  "versionCode": 100670,
-  "apkName": "PCL-8.7-experimental.13.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-670/PCL-8.7-experimental.13.apk",
-  "apkSize": 22944807,
-  "sha256": "adad32fd50053fca2b0272dd0c9a62af72fe13bcd389c4298b6a4c736ecb6b16",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-670",
+  "tag": "experimental-pr-100-run-672",
+  "versionName": "experimental-pr-100-run-672",
+  "versionCode": 100672,
+  "apkName": "PCL-8.7-experimental.14.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-672/PCL-8.7-experimental.14.apk",
+  "apkSize": 22944811,
+  "sha256": "17aaded53826337f1cc91566add043ec7603b72026bc6bef10a5fb4f4880d763",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-672",
   "notes": [
+    "Correct signed dial-search fixture local name collision",
+    "Move indexed dialpad search and deduplication into Rust",
     "Port bounded contact snapshot row framing to Rust",
     "Pin verified adaptive NetworkCore through successor updater",
     "Move bounded local call predictor scoring to Rust",
@@ -16,8 +18,6 @@
     "Verify signer certificate digest across apksigner output formats",
     "Verify instrumentation target from binary Android manifest",
     "Run JNI assertions from isolated no-dependency release smoke harness",
-    "Fix Android instrumentation test dependencies and preserve native crash evidence",
-    "Resolve generated JNI directory to a concrete Gradle SourceSet file",
-    "Move bounded contact snapshot counting to Rust"
+    "Fix Android instrumentation test dependencies and preserve native crash evidence"
   ]
 }

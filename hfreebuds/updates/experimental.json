@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-282",
-  "versionName": "experimental-pr-58-run-282",
-  "versionCode": 100327,
-  "apkName": "HFreebuds-7.9-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-282/HFreebuds-7.9-experimental.11.apk",
-  "apkSize": 22782189,
-  "sha256": "2236b0be90aa7c697e54e8048d369b86d41e5c838ea403e77c9b080b3d2d969c",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-282",
+  "tag": "experimental-pr-58-run-283",
+  "versionName": "experimental-pr-58-run-283",
+  "versionCode": 100328,
+  "apkName": "HFreebuds-7.9-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-283/HFreebuds-7.9-experimental.12.apk",
+  "apkSize": 22798573,
+  "sha256": "16d25cfeb6e228cd8dbd512fd04eb2e5a78a054a73a40409ade8a9e5b9278448",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-283",
   "notes": [
+    "Consolidate production RFCOMM frame and parameter decoding into Rust batch",
     "Decode bounded Huawei TLV parameter ranges in Rust",
     "Pin verified adaptive NetworkCore through successor updater",
     "Cancel queued smart-noise writes when opt-in is withdrawn",
@@ -17,7 +18,6 @@
     "Validate unique signer digest across apksigner output variants",
     "Use real JSON parser for JVM catalogue regression fixture",
     "Verify native probe target from binary manifest and installed instrumentation",
-    "Fix release native smoke fixture R8 failure without product changes",
-    "Integrate shared ARNE catalog GET and own Rust Bluetooth frame scanner"
+    "Fix release native smoke fixture R8 failure without product changes"
   ]
 }

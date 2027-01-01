@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-286",
-  "versionName": "experimental-pr-59-run-286",
-  "versionCode": 100286,
-  "apkName": "BCam-7.3-experimental.14.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-286/BCam-7.3-experimental.14.apk",
+  "tag": "experimental-pr-59-run-287",
+  "versionName": "experimental-pr-59-run-287",
+  "versionCode": 100287,
+  "apkName": "BCam-7.3-experimental.15.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-287/BCam-7.3-experimental.15.apk",
   "apkSize": 32105397,
-  "sha256": "5f53b3debfa0f953f7c53277ffa980e017435e9ec74e3a07d55cc62245bc32a6",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-286",
+  "sha256": "87c828a6f8c1befdf4462ef7483a7767d5750f86e82589d4f5a19efbb27293dd",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-287",
   "notes": [
+    "Prepare opaque sRGB model tensors directly from locked Android bitmap in Rust",
     "Port bounded video evidence ranking to Rust with parity tests",
     "Pin verified adaptive NetworkCore through successor updater",
     "Validate LiteRT detections in Rust and cancel incomplete frame scans",
@@ -17,7 +18,6 @@
     "Verify instrumentation target from binary Android manifest",
     "Run JNI assertions from isolated no-dependency release smoke harness",
     "Fix Android instrumentation test dependencies and preserve native crash evidence",
-    "Resolve generated JNI directory to a concrete Gradle SourceSet file",
-    "Move bounded video tensor preparation to Rust"
+    "Resolve generated JNI directory to a concrete Gradle SourceSet file"
   ]
 }
