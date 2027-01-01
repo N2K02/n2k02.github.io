@@ -1,23 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-208",
-  "versionName": "experimental-pr-46-run-208",
-  "versionCode": 100208,
-  "apkName": "MovieTogether-4.8-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-208/MovieTogether-4.8-experimental.15.apk",
-  "apkSize": 39505413,
-  "sha256": "71b45e1e2683570208528a4f6454a48a23d591d7633a45bae7b622c87dea8a8f",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-208",
+  "tag": "experimental-pr-46-run-209",
+  "versionName": "experimental-pr-46-run-209",
+  "versionCode": 100209,
+  "apkName": "MovieTogether-4.8-experimental.16.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-209/MovieTogether-4.8-experimental.16.apk",
+  "apkSize": 39513605,
+  "sha256": "be62a8add9bc7cd64d41b29caa988b71a57259d44effd34779189d0aac60e09b",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-209",
   "notes": [
-    "Preserve API26 night window compatibility",
-    "Use shared neutral charcoal theme and verified improved Rust updater",
-    "Resample direct decoded PCM buffers in Rust without input copies",
-    "Unify grouped Settings and dark surfaces with verified Rust updater",
-    "Modernize app dashboard with verified shared theme and release UI checks",
-    "Port fractional rate streaming speech resampler to Rust",
-    "Port recognized word-to-cue segmentation to Rust",
-    "Pin verified successor updater and NetworkCore experimental graph",
-    "Use bounded Rust PCM front-end for local speech recognition",
-    "Pin verified ARNE updater experimental artifact"
+    "Changed: Watch-party playback and revision decisions now use the native Rust room engine.",
+    "Changed: Viewer synchronization, latency tracking and repeated-stall handling use bounded native state.",
+    "Improved: Release notes now describe only useful changes since the previous experimental build."
   ]
 }

@@ -1,23 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-681",
-  "versionName": "experimental-pr-100-run-681",
-  "versionCode": 100681,
-  "apkName": "PCL-8.7-experimental.18.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-681/PCL-8.7-experimental.18.apk",
-  "apkSize": 23065904,
-  "sha256": "19d55d053bc20c8f63b8ec91f0a52b715af6799e3ca89c21797332d502106acf",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-681",
+  "tag": "experimental-pr-100-run-682",
+  "versionName": "experimental-pr-100-run-682",
+  "versionCode": 100682,
+  "apkName": "PCL-8.7-experimental.19.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-682/PCL-8.7-experimental.19.apk",
+  "apkSize": 22917821,
+  "sha256": "e1de6bcd09433cc7c9a68bfdadb1b5b053830fb0e7336bba1b600e08f275cce5",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-682",
   "notes": [
-    "Preserve API26 night window compatibility",
-    "Use shared neutral charcoal theme and verified improved Rust updater",
-    "Preserve outbound serializer release probe using Java callback descriptor",
-    "Serialize bounded outbound contact snapshots with Rust",
-    "Preserve Settings and permissions across theme and font recreation",
-    "Unify grouped Settings and dark surfaces with verified Rust updater",
-    "Verify haptic feedback still wraps the dashboard theme",
-    "Keep call actions reachable in compact and large-text layouts",
-    "Modernize app dashboard with verified shared theme and release UI checks",
-    "Correct signed dial-search fixture local name collision"
+    "Changed: Incoming contact synchronization length and session decisions use native Rust.",
+    "Changed: Remote ring timeout and heartbeat safeguards use a bounded native state machine.",
+    "Changed: Reconnection safeguards keep unfinished calls suppressed after disconnect."
   ]
 }

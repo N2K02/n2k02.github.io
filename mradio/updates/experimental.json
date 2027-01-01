@@ -1,23 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-468",
-  "versionName": "experimental-pr-65-run-468",
-  "versionCode": 100513,
-  "apkName": "MRadio-8.5-experimental.16.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-468/MRadio-8.5-experimental.16.apk",
-  "apkSize": 27712814,
-  "sha256": "5be6d816cc1c763b19e2080d4124e3f523364d3b78b25ece0b38fbe069a8d141",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-468",
+  "tag": "experimental-pr-65-run-470",
+  "versionName": "experimental-pr-65-run-470",
+  "versionCode": 100514,
+  "apkName": "MRadio-8.5-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-470/MRadio-8.5-experimental.17.apk",
+  "apkSize": 27729198,
+  "sha256": "992d6afaa8836489e5fefa0a7c444f08488d5f09bc3e1a356b6e9d1584725900",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-470",
   "notes": [
-    "Keep CI exact immutable artifact gate synchronized with verified Theme and Updater",
-    "Adopt neutral charcoal theme and verified updater; assert actual dark Settings colors",
-    "Verify persisted Rust station records after a genuine cold reopen",
-    "Index and project bounded station metadata in Rust",
-    "Manually refresh updater in signed in-place smoke test",
-    "Exercise both native ABI families in APK verifier fixtures",
-    "Group phone settings and adopt verified native updater metadata",
-    "Modernize radio home and settings with verified shared dashboard theme",
-    "Scan local M3U playlists in bounded Rust with platform validation",
-    "Provide abort-only Android core personality for lean PCM static linkage"
+    "Changed: On-device listening habits and station recommendations use native processing.",
+    "Changed: Genre filtering uses a bounded native station index with the existing Unicode fallback.",
+    "Changed: Removed an unnecessary direct graphics dependency."
   ]
 }

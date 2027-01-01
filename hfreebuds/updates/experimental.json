@@ -1,23 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-287",
-  "versionName": "experimental-pr-58-run-287",
-  "versionCode": 100332,
-  "apkName": "HFreebuds-7.9-experimental.16.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-287/HFreebuds-7.9-experimental.16.apk",
+  "tag": "experimental-pr-58-run-288",
+  "versionName": "experimental-pr-58-run-288",
+  "versionCode": 100333,
+  "apkName": "HFreebuds-7.9-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-288/HFreebuds-7.9-experimental.17.apk",
   "apkSize": 22905414,
-  "sha256": "6cae7565cf1fa137abb3442379ec27c49b0226fe704795294b9cefcc15a61b8e",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-287",
+  "sha256": "a8fa730056116ed789ebe58b46556b55ac87892a4765ec38b8138bd3f728c886",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-288",
   "notes": [
-    "Neutral dark shared tile theme and verified Rust updater",
-    "Complete bounded outgoing Huawei frames in Rust",
-    "Unify grouped earbud settings and accessible controls; pin Rust updater",
-    "Modernize earbud tiles and real connection battery dashboard",
-    "Consolidate production RFCOMM frame and parameter decoding into Rust batch",
-    "Decode bounded Huawei TLV parameter ranges in Rust",
-    "Pin verified adaptive NetworkCore through successor updater",
-    "Cancel queued smart-noise writes when opt-in is withdrawn",
-    "Improve smart-noise habit recency using bounded Rust learning",
-    "Pin verified shared ARNE updater and exact transitive NetworkCore"
+    "Improved: Native battery reports preserve unreported earbuds and charging state.",
+    "Improved: ANC and gesture reports retain signed options and distinguish missing values.",
+    "Improved: Smart Noise uses native decision logic while preserving manual choices and opt-in consent."
   ]
 }
