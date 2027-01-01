@@ -1,23 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-295",
-  "versionName": "experimental-pr-59-run-295",
-  "versionCode": 100295,
-  "apkName": "BCam-7.3-experimental.20.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-295/BCam-7.3-experimental.20.apk",
-  "apkSize": 32179303,
-  "sha256": "9c2cbd0f20aa9e21370fdf613e0418cbd7a80b88906fb353bc761b6f0c4e0f6e",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-295",
+  "tag": "experimental-pr-59-run-296",
+  "versionName": "experimental-pr-59-run-296",
+  "versionCode": 100296,
+  "apkName": "BCam-7.3-experimental.21.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-296/BCam-7.3-experimental.21.apk",
+  "apkSize": 32183399,
+  "sha256": "0b91e0d962ff11986f61b88960ee5842cb6f72c225f09738d08d414f86d0949e",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-296",
   "notes": [
-    "Recognize verified neutral Android system scrim in screenshot test",
-    "Update exact experimental updater release and compatibility guard pins",
-    "Use neutral dark shared theme and verify actual app chrome RGB",
-    "Retain single-picture diagnostic contract alongside native video batch",
-    "Batch video model tensors in a reusable bounded Rust scan",
-    "Unify BCam settings groups with shared Theme and verified Rust Updater",
-    "Match BCam system status bar icons to the visible dashboard background",
-    "Modernize BCam dashboard with verified shared N2K02 Theme",
-    "Prepare opaque sRGB model tensors directly from locked Android bitmap in Rust",
-    "Port bounded video evidence ranking to Rust with parity tests"
+    "Changed: Recording safety and automatic quality decisions now run through the Rust recorder engine.",
+    "Improved: Encoder bitrate and file size limits are calculated consistently by the same engine.",
+    "Fixed: Extreme storage and recording time values cannot overflow the recording limits."
   ]
 }
