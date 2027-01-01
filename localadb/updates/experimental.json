@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-453",
-  "versionName": "experimental-pr-50-run-453",
-  "versionCode": 100496,
-  "apkName": "LocalAdb-4.9-experimental.10.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-453/LocalAdb-4.9-experimental.10.apk",
+  "tag": "experimental-pr-50-run-454",
+  "versionName": "experimental-pr-50-run-454",
+  "versionCode": 100497,
+  "apkName": "LocalAdb-4.9-experimental.11.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-454/LocalAdb-4.9-experimental.11.apk",
   "apkSize": 44330822,
-  "sha256": "41f9e20392f625722b6a73c3b449b42a3b6e59a97052bee47f5cbbb924bcbc79",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-453",
+  "sha256": "4c91e56b6b82773aa132f00546f82922f6bb2b1328b2f2c7419393bb807f5894",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-454",
   "notes": [
+    "Move offline command suggestion ranking into bounded Rust kernel",
     "Run verified original Rust shell supervisor with generation-bound cancellation",
     "Bind one-use consent confirmations to original request and monotonic freshness",
     "Verify updater transitive NetworkCore on the actual runtime graph",
@@ -17,7 +18,6 @@
     "Align permission toggle accessibility with real state and verify fresh consent precondition",
     "Preserve exact fixture accessible button labels for real consent smoke",
     "Fix release R8 approval model rule comments and add regression",
-    "Stage 2: Rust exact permission readback and stale Binder/identity consent guards",
-    "Keep compact Home metrics regression aligned with accurate eligible-app label"
+    "Stage 2: Rust exact permission readback and stale Binder/identity consent guards"
   ]
 }
