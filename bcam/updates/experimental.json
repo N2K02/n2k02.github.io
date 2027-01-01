@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-290",
-  "versionName": "experimental-pr-59-run-290",
-  "versionCode": 100290,
-  "apkName": "BCam-7.3-experimental.18.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-290/BCam-7.3-experimental.18.apk",
-  "apkSize": 32171111,
-  "sha256": "4185f9685ea04686c3684bb6e56543bcf5449bb1a4c5e273bd7a1f8bd8defa85",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-290",
+  "tag": "experimental-pr-59-run-292",
+  "versionName": "experimental-pr-59-run-292",
+  "versionCode": 100292,
+  "apkName": "BCam-7.3-experimental.19.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-292/BCam-7.3-experimental.19.apk",
+  "apkSize": 32175207,
+  "sha256": "162338ede73b2a456390508aa394ef450ec513f9c4dbfd38519ca08418227a8d",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-292",
   "notes": [
+    "Retain single-picture diagnostic contract alongside native video batch",
+    "Batch video model tensors in a reusable bounded Rust scan",
     "Unify BCam settings groups with shared Theme and verified Rust Updater",
     "Match BCam system status bar icons to the visible dashboard background",
     "Modernize BCam dashboard with verified shared N2K02 Theme",
@@ -16,8 +18,6 @@
     "Port bounded video evidence ranking to Rust with parity tests",
     "Pin verified adaptive NetworkCore through successor updater",
     "Validate LiteRT detections in Rust and cancel incomplete frame scans",
-    "Pin verified experimental updater and transitive ARNE core",
-    "Verify signer certificate digest across apksigner output formats",
-    "Verify instrumentation target from binary Android manifest"
+    "Pin verified experimental updater and transitive ARNE core"
   ]
 }
