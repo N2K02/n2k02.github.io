@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-291",
-  "versionName": "experimental-pr-63-run-291",
-  "versionCode": 100291,
-  "apkName": "NetSpeed-7.7-experimental.25.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-291/NetSpeed-7.7-experimental.25.apk",
+  "tag": "experimental-pr-63-run-293",
+  "versionName": "experimental-pr-63-run-293",
+  "versionCode": 100293,
+  "apkName": "NetSpeed-7.7-experimental.26.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-293/NetSpeed-7.7-experimental.26.apk",
   "apkSize": 22794895,
-  "sha256": "233a8a9aad7392ea2dd7b16a2b498fe0d7bf9ba932854cf39696e13b3a89ab30",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-291",
+  "sha256": "8faef2fe69c3f2eb2ee9c3936deebff767cca3fb24bb8a155bd0ef5a630dc751",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-293",
   "notes": [
-    "Improved: Update status cards now use neutral surfaces while action buttons follow Android’s system accent."
+    "Changed: On-demand daily usage counters are validated and ranked in a single Rust batch."
   ]
 }
