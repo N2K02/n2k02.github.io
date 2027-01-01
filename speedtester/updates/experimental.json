@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-466",
-  "versionName": "experimental-pr-69-run-466",
-  "versionCode": 100466,
-  "apkName": "SpeedTester-11.1-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-466/SpeedTester-11.1-experimental.11.apk",
-  "apkSize": 4932685,
-  "sha256": "3c71519f2229602a07cda048e9822622ba275ac75f0c69e8002a2aa6a3acf4b7",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-466",
+  "tag": "experimental-pr-69-run-467",
+  "versionName": "experimental-pr-69-run-467",
+  "versionCode": 100467,
+  "apkName": "SpeedTester-11.1-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-467/SpeedTester-11.1-experimental.12.apk",
+  "apkSize": 4998566,
+  "sha256": "10f6bc10f4dc4d1738dc326b326f395a10c55a3d3f2fd3a2c19e29342a722463",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-467",
   "notes": [
+    "Group settings and unify measured diagnostic UI; pin Rust updater",
     "Modernize measured speed dashboard with shared responsive panels",
     "Batch Wi-Fi spectral survey in Rust and avoid duplicate recomputation",
     "Move TCP quality and overall HTTPS scoring into bounded Rust kernel",
@@ -17,7 +18,6 @@
     "feat: pin verified ARNE experimental updater and exact NetworkCore artifact",
     "fix: preserve Start and Stop position while ARNE controls are disabled",
     "feat: opt-in ARNE per-link measurement with verified network core",
-    "Pin published shared updater 0.1.54",
-    "Add bounded Rust throughput summaries and native parity benchmarks"
+    "Pin published shared updater 0.1.54"
   ]
 }

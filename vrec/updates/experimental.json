@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1524",
-  "versionName": "9.6-experimental.15",
-  "versionCode": 101524,
-  "apkName": "VREC-9.6-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1524/VREC-9.6-experimental.15.apk",
-  "apkSize": 22524095,
-  "sha256": "c0a9a0afa124b6149fae4250ddcc80011f4c5b61cce79e8daebaef87c59981b1",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1524",
+  "tag": "experimental-pr-124-run-1526",
+  "versionName": "9.6-experimental.16",
+  "versionCode": 101526,
+  "apkName": "VREC-9.6-experimental.16.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1526/VREC-9.6-experimental.16.apk",
+  "apkSize": 22532335,
+  "sha256": "53e8c495e2ed304779a54626f018d98e90b1a76d37530a5c1127e5c5533a49aa",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1526",
   "notes": [
+    "Keep Settings navigation and no-Logs contracts on the shared dashboard headers",
+    "Modernize VREC dashboard with verified shared theme and responsive library controls",
     "Verify synthetic backup password delivery and enabled action on slow emulator",
     "Index immutable recording library snapshots with bounded Rust ranks and filters",
     "Treat XML leaf controls as valid signed backup UI matches",
@@ -16,9 +18,7 @@
     "Move encrypted backup metadata preflight to Rust",
     "build: pin verified ARNE successor updater and ordinary NetworkCore",
     "feat: bounded Rust extractive ranking with private numeric bridge and exact pin guard",
-    "perf: optimize offline extractive call insights and exact updater release guard",
-    "feat: pin verified ARNE experimental updater and exact NetworkCore artifact",
-    "Pin verified experimental Rust ADB parser and gate exact native consumer APKs"
+    "perf: optimize offline extractive call insights and exact updater release guard"
   ],
   "backends": [
     "adb",

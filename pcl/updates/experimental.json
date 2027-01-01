@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-672",
-  "versionName": "experimental-pr-100-run-672",
-  "versionCode": 100672,
-  "apkName": "PCL-8.7-experimental.14.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-672/PCL-8.7-experimental.14.apk",
-  "apkSize": 22944811,
-  "sha256": "17aaded53826337f1cc91566add043ec7603b72026bc6bef10a5fb4f4880d763",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-672",
+  "tag": "experimental-pr-100-run-675",
+  "versionName": "experimental-pr-100-run-675",
+  "versionCode": 100675,
+  "apkName": "PCL-8.7-experimental.15.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-675/PCL-8.7-experimental.15.apk",
+  "apkSize": 22977575,
+  "sha256": "ea43a81b8c1b385e5e74cc433750104b2ceb25c0239f2b231135029256f65818",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-675",
   "notes": [
+    "Verify haptic feedback still wraps the dashboard theme",
+    "Keep call actions reachable in compact and large-text layouts",
+    "Modernize app dashboard with verified shared theme and release UI checks",
     "Correct signed dial-search fixture local name collision",
     "Move indexed dialpad search and deduplication into Rust",
     "Port bounded contact snapshot row framing to Rust",
     "Pin verified adaptive NetworkCore through successor updater",
     "Move bounded local call predictor scoring to Rust",
     "Pin verified experimental updater and transitive ARNE core",
-    "Verify signer certificate digest across apksigner output formats",
-    "Verify instrumentation target from binary Android manifest",
-    "Run JNI assertions from isolated no-dependency release smoke harness",
-    "Fix Android instrumentation test dependencies and preserve native crash evidence"
+    "Verify signer certificate digest across apksigner output formats"
   ]
 }

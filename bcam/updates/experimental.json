@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-289",
-  "versionName": "experimental-pr-59-run-289",
-  "versionCode": 100289,
-  "apkName": "BCam-7.3-experimental.17.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-289/BCam-7.3-experimental.17.apk",
-  "apkSize": 32146357,
-  "sha256": "def1db38d4bb603b0b54d08dc8fd514e844eb937e6f1a153f7bbf38628b9833f",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-289",
+  "tag": "experimental-pr-59-run-290",
+  "versionName": "experimental-pr-59-run-290",
+  "versionCode": 100290,
+  "apkName": "BCam-7.3-experimental.18.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-290/BCam-7.3-experimental.18.apk",
+  "apkSize": 32171111,
+  "sha256": "4185f9685ea04686c3684bb6e56543bcf5449bb1a4c5e273bd7a1f8bd8defa85",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-290",
   "notes": [
+    "Unify BCam settings groups with shared Theme and verified Rust Updater",
     "Match BCam system status bar icons to the visible dashboard background",
     "Modernize BCam dashboard with verified shared N2K02 Theme",
     "Prepare opaque sRGB model tensors directly from locked Android bitmap in Rust",
@@ -17,7 +18,6 @@
     "Validate LiteRT detections in Rust and cancel incomplete frame scans",
     "Pin verified experimental updater and transitive ARNE core",
     "Verify signer certificate digest across apksigner output formats",
-    "Verify instrumentation target from binary Android manifest",
-    "Run JNI assertions from isolated no-dependency release smoke harness"
+    "Verify instrumentation target from binary Android manifest"
   ]
 }
