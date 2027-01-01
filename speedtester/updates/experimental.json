@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-478",
-  "versionName": "experimental-pr-69-run-478",
-  "versionCode": 100478,
-  "apkName": "SpeedTester-11.1-experimental.19.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-478/SpeedTester-11.1-experimental.19.apk",
-  "apkSize": 5086727,
-  "sha256": "e9f54470a2e676ed259e594b0598aa172bef2b6964441defdd306afb118bf42d",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-478",
+  "tag": "experimental-pr-69-run-479",
+  "versionName": "experimental-pr-69-run-479",
+  "versionCode": 100479,
+  "apkName": "SpeedTester-11.1-experimental.20.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-479/SpeedTester-11.1-experimental.20.apk",
+  "apkSize": 5094919,
+  "sha256": "9d8a48209ebf34334577bfb390f8a61285e68cbf21ef3cd110ea90ff94fefa28",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-479",
   "notes": [
-    "Improved: Update status cards now use neutral surfaces while action buttons follow Android’s system accent."
+    "Changed: Automatic server choice and estimated mobile data usage use bounded Rust processing, with the same historical selection and rounding rules."
   ]
 }

@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-294",
-  "versionName": "experimental-pr-58-run-294",
-  "versionCode": 100336,
-  "apkName": "HFreebuds-7.9-experimental.20.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-294/HFreebuds-7.9-experimental.20.apk",
+  "tag": "experimental-pr-58-run-295",
+  "versionName": "experimental-pr-58-run-295",
+  "versionCode": 100337,
+  "apkName": "HFreebuds-7.9-experimental.21.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-295/HFreebuds-7.9-experimental.21.apk",
   "apkSize": 22991430,
-  "sha256": "fc5fb23c4fb4e63ff7cf95e4e6a8cf614c90be5fb63b57f39afad26e1691c051",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-294",
+  "sha256": "88d20ea1f67e7781352fcea78400d18a2f4471184b6ebd4e8613ee2a5ffaf6c3",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-295",
   "notes": [
-    "Improved: Update status cards now use neutral surfaces while action buttons follow Android’s system accent."
+    "Changed: Find My Earbuds generates its existing stereo chirp in bounded Rust PCM batches, retaining the same volume and selected-device routing safeguards."
   ]
 }

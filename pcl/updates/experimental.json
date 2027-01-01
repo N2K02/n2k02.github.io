@@ -1,16 +1,18 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-687",
-  "versionName": "experimental-pr-100-run-687",
-  "versionCode": 100687,
-  "apkName": "PCL-8.7-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-687/PCL-8.7-experimental.23.apk",
-  "apkSize": 22986013,
-  "sha256": "fbd3f4cc85c9577b9f207f22e34e37b300f4a47a77e84b5b1fd13d560554a693",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-687",
+  "tag": "experimental-pr-100-run-694",
+  "versionName": "experimental-pr-100-run-694",
+  "versionCode": 100694,
+  "apkName": "PCL-8.7-experimental.24.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-694/PCL-8.7-experimental.24.apk",
+  "apkSize": 27246381,
+  "sha256": "d7f9e2380fea3855950a3b31d6227765fe19019f4440447d056666f1c3b1168d",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-694",
   "notes": [
-    "Added: Test connection on Home reports a correlated round trip to the paired phone.",
-    "Improved: Contact sync yields sooner when call commands are waiting.",
-    "Improved: Rust reconnect timing and bounded outgoing command queue."
+    "Added: Optional authenticated Rust Noise encryption over Bluetooth using an explicitly shared pairing key.",
+    "Added: Secure pairing controls and authenticated connection status on Home.",
+    "Improved: Call and contact information is sent only after the peer confirms a compatible protocol.",
+    "Added: Local microphone and output tests using the Rust DSP and Opus codec; ordinary call control needs no microphone permission.",
+    "Added: Optional Gateway phone app authorization enables per-call hold, resume, swap, conference and DTMF over secure Bluetooth."
   ]
 }
