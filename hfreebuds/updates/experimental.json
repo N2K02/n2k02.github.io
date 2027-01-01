@@ -1,16 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-302",
-  "versionName": "experimental-pr-58-run-302",
-  "versionCode": 100341,
-  "apkName": "HFreebuds-7.9-experimental.25.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-302/HFreebuds-7.9-experimental.25.apk",
-  "apkSize": 3404701,
-  "sha256": "2b30049289cd5d5c7674d186e70f3ecc50f3a3a28c994726b72647a8e82c700d",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-302",
+  "tag": "experimental-pr-58-run-303",
+  "versionName": "experimental-pr-58-run-303",
+  "versionCode": 100342,
+  "apkName": "HFreebuds-7.9-experimental.26.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-303/HFreebuds-7.9-experimental.26.apk",
+  "apkSize": 3318340,
+  "sha256": "ffab5e8e9ce7f7eeb3d0dd37c22a2c3a1c7ed73242b166f9071258403a860099",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-303",
   "notes": [
-    "Improved: Rust Bluetooth decoding writes compact parameter records directly, removing a second temporary indexing table.",
-    "Added: Regression coverage for partially malformed parameter records and subsequent valid frames.",
-    "Changed: Emulator startup checks are optional for experimental APK builds."
+    "Improved: Verified manual-only shared updater removes obsolete privileged installation and metadata JNI code.",
+    "Improved: Updated full Rust NetworkCore retains official product-image networking."
   ]
 }
