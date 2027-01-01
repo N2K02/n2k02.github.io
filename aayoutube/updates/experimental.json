@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1246",
-  "versionName": "experimental-pr-74-run-1246",
-  "versionCode": 101246,
-  "apkName": "AAYoutube-10.5-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1246/AAYoutube-10.5-experimental.23.apk",
-  "apkSize": 26690150,
-  "sha256": "e04abd71c7094f4069f3422db55e804790edbdcacae92150fc09bfd9537c1b56",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1246",
+  "tag": "experimental-pr-74-run-1248",
+  "versionName": "experimental-pr-74-run-1248",
+  "versionCode": 101248,
+  "apkName": "AAYoutube-10.5-experimental.24.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1248/AAYoutube-10.5-experimental.24.apk",
+  "apkSize": 26743398,
+  "sha256": "4978e9e1917e16278a9fd18caa599523110f67f6a8eda35e73ae3ca3a4c7c314",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1248",
   "notes": [
+    "Migrate library filtering, history packing, audio interruption and WebView lifecycle decisions to Rust",
+    "Add reversible phone audio compatibility preference with native support checks",
     "Port queue normalization, transport selection, preferences and reset transitions to Rust",
     "Move media timing, notification coalescing and cache sizing policies into Rust",
     "Port media recovery, network resume and session state decisions to Rust",
@@ -16,8 +18,6 @@
     "Add read-only Android Auto native media compatibility diagnostics and tests",
     "Keep CI exact immutable artifact gate synchronized with verified Theme and Updater",
     "Apply verified neutral charcoal theme and updater while preserving recovery tests",
-    "Deliver stale synthetic frame callbacks once, matching WebView semantics",
-    "Extend recovery source contract to cover defer, hold and guarded automatic play",
-    "Fix uncertain playback recovery holds and fresh HD picture return"
+    "Deliver stale synthetic frame callbacks once, matching WebView semantics"
   ]
 }
