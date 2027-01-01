@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-475",
-  "versionName": "experimental-pr-50-run-475",
-  "versionCode": 100505,
-  "apkName": "LocalAdb-4.9-experimental.19.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-475/LocalAdb-4.9-experimental.19.apk",
-  "apkSize": 44396358,
-  "sha256": "11b26b9fb8fc7ce77fb3d372f7378ff79d245b204fb09cf2534fb7052300127a",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-475",
+  "tag": "experimental-pr-50-run-478",
+  "versionName": "experimental-pr-50-run-478",
+  "versionCode": 100506,
+  "apkName": "LocalAdb-4.9-experimental.20.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-478/LocalAdb-4.9-experimental.20.apk",
+  "apkSize": 44412742,
+  "sha256": "fc98d3ae5ac5a53b38e913c6960d0d6b3a664fba09b2b30f1466d806473f3f0a",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-478",
   "notes": [
+    "Record Home APK install outcomes and keep history outside Android backups",
+    "Fence stale install progress callbacks and retain installation history for 72 hours",
+    "Recover interrupted Shizuku launches after exact stop proof",
     "Consolidate ADB recovery route and retry scheduling into Rust",
     "Pin exact four ABI digests from validated Rust ADB core",
     "Align exact ADB core regression assertions with verified package",
     "Pin verified Rust ADB shell marker classification engine",
     "Expire advisory readbacks on Binder changes and reuse the existing short-lived dashboard cache",
     "Keep lifecycle sentinel opcode invalid and exercise shell snapshot through JNI",
-    "Audit ten shell permissions on dashboard connection using existing Rust lifecycle and pinned Binder",
-    "Simplify automatic APK installer to one primary action and contextual controls",
-    "Prefer authorized Shizuku confirmation automatically and resume installation after permission approval",
-    "Add Android Auto APK inspection, streamlined installation and host settings diagnostics"
+    "Audit ten shell permissions on dashboard connection using existing Rust lifecycle and pinned Binder"
   ]
 }
