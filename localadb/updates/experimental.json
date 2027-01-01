@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-459",
-  "versionName": "experimental-pr-50-run-459",
-  "versionCode": 100500,
-  "apkName": "LocalAdb-4.9-experimental.14.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-459/LocalAdb-4.9-experimental.14.apk",
-  "apkSize": 44347206,
-  "sha256": "f690fcf04a8e4e73a2d21e41be7a9180525caca856ec3d2242efbc27e7d5da02",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-459",
+  "tag": "experimental-pr-50-run-463",
+  "versionName": "experimental-pr-50-run-463",
+  "versionCode": 100501,
+  "apkName": "LocalAdb-4.9-experimental.15.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-463/LocalAdb-4.9-experimental.15.apk",
+  "apkSize": 44363590,
+  "sha256": "92431b089d2a93b0834e5fc74d04e2964fbb2962c68b9aebf7b644cca1cf555d",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-463",
   "notes": [
+    "Keep boot report live and reconcile verified ADB-only recovery",
+    "Align main-tab navigation regression with remembered tab list",
+    "Capture minified-release navigation frame metrics in CI",
+    "Optimize page retention, dashboard scan reuse and animation layout",
     "Reduce Compose main-thread ranking and dashboard package scan work",
     "Hide redundant ADB onboarding and make Home installer actions state-aware",
     "Fix live emulator test navigation for redesigned Shizuku dashboard",
     "Match approved LocalADB dashboard mockup with dark palette and compact live cards",
     "Modernize LocalAdb dashboard, controls and settings with adaptive Material 3 colors",
-    "Move offline command suggestion ranking into bounded Rust kernel",
-    "Run verified original Rust shell supervisor with generation-bound cancellation",
-    "Bind one-use consent confirmations to original request and monotonic freshness",
-    "Verify updater transitive NetworkCore on the actual runtime graph",
-    "Add bounded Rust helper recovery and verified shared updater successor"
+    "Move offline command suggestion ranking into bounded Rust kernel"
   ]
 }
