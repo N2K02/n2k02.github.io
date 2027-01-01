@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-457",
-  "versionName": "experimental-pr-50-run-457",
-  "versionCode": 100498,
-  "apkName": "LocalAdb-4.9-experimental.12.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-457/LocalAdb-4.9-experimental.12.apk",
+  "tag": "experimental-pr-50-run-458",
+  "versionName": "experimental-pr-50-run-458",
+  "versionCode": 100499,
+  "apkName": "LocalAdb-4.9-experimental.13.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-458/LocalAdb-4.9-experimental.13.apk",
   "apkSize": 44347206,
-  "sha256": "2efd69dd8a9d99632ddc825a535d6b85c868484af29f5095ba2ec906e61174d9",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-457",
+  "sha256": "08118649920cf7bd1967a43be20a266fe87985a6a415fe0ded6e876c13f4a9cf",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-458",
   "notes": [
+    "Hide redundant ADB onboarding and make Home installer actions state-aware",
     "Fix live emulator test navigation for redesigned Shizuku dashboard",
     "Match approved LocalADB dashboard mockup with dark palette and compact live cards",
     "Modernize LocalAdb dashboard, controls and settings with adaptive Material 3 colors",
@@ -17,7 +18,6 @@
     "Bind one-use consent confirmations to original request and monotonic freshness",
     "Verify updater transitive NetworkCore on the actual runtime graph",
     "Add bounded Rust helper recovery and verified shared updater successor",
-    "Test actual toggle ancestor for Shizuku consent verification",
-    "Align permission toggle accessibility with real state and verify fresh consent precondition"
+    "Test actual toggle ancestor for Shizuku consent verification"
   ]
 }
