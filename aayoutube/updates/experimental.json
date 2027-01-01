@@ -1,23 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1250",
-  "versionName": "experimental-pr-74-run-1250",
-  "versionCode": 101250,
-  "apkName": "AAYoutube-10.5-experimental.25.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1250/AAYoutube-10.5-experimental.25.apk",
+  "tag": "experimental-pr-74-run-1254",
+  "versionName": "experimental-pr-74-run-1254",
+  "versionCode": 101254,
+  "apkName": "AAYoutube-10.5-experimental.27.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1254/AAYoutube-10.5-experimental.27.apk",
   "apkSize": 26743398,
-  "sha256": "18bc9a9db2c0f1cd8a979ebda2900c64401943d6b795b0541e651e18f19063db",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1250",
+  "sha256": "9e22f816547327854e3852de8d9c3588c60499ac45add45f8c0768eadf45f15e",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1254",
   "notes": [
-    "Wait for actual AAC and Opus decode completion and test native recovery budget",
-    "Introduce instance-scoped Rust application engine for transport, session and playback state",
-    "Migrate library filtering, history packing, audio interruption and WebView lifecycle decisions to Rust",
-    "Add reversible phone audio compatibility preference with native support checks",
-    "Port queue normalization, transport selection, preferences and reset transitions to Rust",
-    "Move media timing, notification coalescing and cache sizing policies into Rust",
-    "Port media recovery, network resume and session state decisions to Rust",
-    "Migrate media diagnostic validation to bounded Rust JNI with native tests",
-    "Add read-only Android Auto native media compatibility diagnostics and tests",
-    "Keep CI exact immutable artifact gate synchronized with verified Theme and Updater"
+    "Added: Playback diagnostics list hardware support for AVC, HEVC, VP9 and AV1 on Android 10 and later.",
+    "Changed: The decoder check runs once per app process after sustained frame drops.",
+    "Improved: The check runs off the playback thread without changing video quality or selecting a decoder."
   ]
 }

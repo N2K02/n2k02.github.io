@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-470",
-  "versionName": "experimental-pr-65-run-470",
-  "versionCode": 100514,
-  "apkName": "MRadio-8.5-experimental.17.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-470/MRadio-8.5-experimental.17.apk",
+  "tag": "experimental-pr-65-run-472",
+  "versionName": "experimental-pr-65-run-472",
+  "versionCode": 100515,
+  "apkName": "MRadio-8.5-experimental.18.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-472/MRadio-8.5-experimental.18.apk",
   "apkSize": 27729198,
-  "sha256": "992d6afaa8836489e5fefa0a7c444f08488d5f09bc3e1a356b6e9d1584725900",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-470",
+  "sha256": "3a2d2f27acbbfc591f62f889474577f148f4428c146d5594a934a5d7aa12826f",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-472",
   "notes": [
-    "Changed: On-device listening habits and station recommendations use native processing.",
-    "Changed: Genre filtering uses a bounded native station index with the existing Unicode fallback.",
-    "Changed: Removed an unnecessary direct graphics dependency."
+    "Improved: Live radio checks whether to catch up after a temporary audio interruption ends.",
+    "Fixed: Switching stations or pausing clears pending focus recovery.",
+    "Improved: The player checks for another interruption before restarting a live stream."
   ]
 }

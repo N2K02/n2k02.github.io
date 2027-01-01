@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-285",
-  "versionName": "experimental-pr-63-run-285",
-  "versionCode": 100285,
-  "apkName": "NetSpeed-7.7-experimental.20.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-285/NetSpeed-7.7-experimental.20.apk",
-  "apkSize": 22651535,
-  "sha256": "a146908a5d023cf5f273197e774e542a3fee903560ce4a0af3423c14260aa331",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-285",
+  "tag": "experimental-pr-63-run-288",
+  "versionName": "experimental-pr-63-run-288",
+  "versionCode": 100288,
+  "apkName": "NetSpeed-7.7-experimental.22.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-288/NetSpeed-7.7-experimental.22.apk",
+  "apkSize": 22725263,
+  "sha256": "82be7f2f19faa55833d51c7705125a1677515b39f079cdd7ab7047489e958ad1",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-288",
   "notes": [
-    "Changed: Release notes now show only changes since the previous experimental APK; meter behavior is unchanged."
+    "Improved: The live speed meter stays visible over ordinary fullscreen videos and games without intercepting touches.",
+    "Fixed: The meter remains inside the display when rotating or moving near a cutout, while screen-off sampling stays paused."
   ]
 }

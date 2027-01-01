@@ -1,17 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1535",
-  "versionName": "9.6-experimental.21",
-  "versionCode": 101535,
-  "apkName": "VREC-9.6-experimental.21.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1535/VREC-9.6-experimental.21.apk",
-  "apkSize": 22555857,
-  "sha256": "8632f165ad1c3a6e62d2d961e5265175036c435f2d468a64b1a078e88d2a1113",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1535",
+  "tag": "experimental-pr-124-run-1537",
+  "versionName": "9.6-experimental.22",
+  "versionCode": 101537,
+  "apkName": "VREC-9.6-experimental.22.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1537/VREC-9.6-experimental.22.apk",
+  "apkSize": 22556201,
+  "sha256": "dee5dbb23acf0a305a2392b527790d6028f8ae19d7a508f0577b7c186b8c4921",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1537",
   "notes": [
-    "Improved: Speech transcription converts and resamples decoded audio with less managed memory allocation.",
-    "Improved: Recording details calculate waveform peaks using the new native audio processing.",
-    "Changed: Release notes now describe only the changes in the new APK."
+    "Added: A diagnostic can flag near-silence in the sampled parts of a recording preview.",
+    "Improved: The check requires decoded audio from all 72 preview windows, so missing windows alone cannot trigger a warning.",
+    "Changed: The diagnostic records a short status without names, recording metadata or audio samples."
   ],
   "backends": [
     "adb",
