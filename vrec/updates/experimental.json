@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1526",
-  "versionName": "9.6-experimental.16",
-  "versionCode": 101526,
-  "apkName": "VREC-9.6-experimental.16.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1526/VREC-9.6-experimental.16.apk",
-  "apkSize": 22532335,
-  "sha256": "53e8c495e2ed304779a54626f018d98e90b1a76d37530a5c1127e5c5533a49aa",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1526",
+  "tag": "experimental-pr-124-run-1527",
+  "versionName": "9.6-experimental.17",
+  "versionCode": 101527,
+  "apkName": "VREC-9.6-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1527/VREC-9.6-experimental.17.apk",
+  "apkSize": 22532331,
+  "sha256": "b3e1baf066af8bed48d4e321cbf7974843b4574c09b7805b677de09b84a0e7bc",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1527",
   "notes": [
+    "Retry real emulator backup Save only while verified document picker remains foreground",
     "Keep Settings navigation and no-Logs contracts on the shared dashboard headers",
     "Modernize VREC dashboard with verified shared theme and responsive library controls",
     "Verify synthetic backup password delivery and enabled action on slow emulator",
@@ -17,8 +18,7 @@
     "Fix signed backup UI fixture after keyboard relayout",
     "Move encrypted backup metadata preflight to Rust",
     "build: pin verified ARNE successor updater and ordinary NetworkCore",
-    "feat: bounded Rust extractive ranking with private numeric bridge and exact pin guard",
-    "perf: optimize offline extractive call insights and exact updater release guard"
+    "feat: bounded Rust extractive ranking with private numeric bridge and exact pin guard"
   ],
   "backends": [
     "adb",

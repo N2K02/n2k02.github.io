@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-467",
-  "versionName": "experimental-pr-69-run-467",
-  "versionCode": 100467,
-  "apkName": "SpeedTester-11.1-experimental.12.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-467/SpeedTester-11.1-experimental.12.apk",
+  "tag": "experimental-pr-69-run-468",
+  "versionName": "experimental-pr-69-run-468",
+  "versionCode": 100468,
+  "apkName": "SpeedTester-11.1-experimental.13.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-468/SpeedTester-11.1-experimental.13.apk",
   "apkSize": 4998566,
-  "sha256": "10f6bc10f4dc4d1738dc326b326f395a10c55a3d3f2fd3a2c19e29342a722463",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-467",
+  "sha256": "116d26b82200bd0d81ed11bdaff9c6b0b19e5193cb6c29a11c9433fcdeac3e76",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-468",
   "notes": [
+    "Preserve dashboard navigation on Activity recreation",
     "Group settings and unify measured diagnostic UI; pin Rust updater",
     "Modernize measured speed dashboard with shared responsive panels",
     "Batch Wi-Fi spectral survey in Rust and avoid duplicate recomputation",
@@ -17,7 +18,6 @@
     "feat: Rust adaptive ramp, shared upload ceiling and exact updater release guard",
     "feat: pin verified ARNE experimental updater and exact NetworkCore artifact",
     "fix: preserve Start and Stop position while ARNE controls are disabled",
-    "feat: opt-in ARNE per-link measurement with verified network core",
-    "Pin published shared updater 0.1.54"
+    "feat: opt-in ARNE per-link measurement with verified network core"
   ]
 }

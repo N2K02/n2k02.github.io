@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-284",
-  "versionName": "experimental-pr-58-run-284",
-  "versionCode": 100329,
-  "apkName": "HFreebuds-7.9-experimental.13.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-284/HFreebuds-7.9-experimental.13.apk",
-  "apkSize": 22814957,
-  "sha256": "b75bd39cb875c9b8e6e1a702e11f5ac9b7087477e32138a93b73e37e82c12771",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-284",
+  "tag": "experimental-pr-58-run-285",
+  "versionName": "experimental-pr-58-run-285",
+  "versionCode": 100330,
+  "apkName": "HFreebuds-7.9-experimental.14.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-285/HFreebuds-7.9-experimental.14.apk",
+  "apkSize": 22905414,
+  "sha256": "9b82999a1898ea32754ea6b2de16b6b5ecd86acacdc112ccbf62a0ed162de14d",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-285",
   "notes": [
+    "Unify grouped earbud settings and accessible controls; pin Rust updater",
     "Modernize earbud tiles and real connection battery dashboard",
     "Consolidate production RFCOMM frame and parameter decoding into Rust batch",
     "Decode bounded Huawei TLV parameter ranges in Rust",
@@ -17,7 +18,6 @@
     "Improve smart-noise habit recency using bounded Rust learning",
     "Pin verified shared ARNE updater and exact transitive NetworkCore",
     "Validate unique signer digest across apksigner output variants",
-    "Use real JSON parser for JVM catalogue regression fixture",
-    "Verify native probe target from binary manifest and installed instrumentation"
+    "Use real JSON parser for JVM catalogue regression fixture"
   ]
 }

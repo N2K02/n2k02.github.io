@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-279",
-  "versionName": "experimental-pr-63-run-279",
-  "versionCode": 100280,
-  "apkName": "NetSpeed-7.7-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-279/NetSpeed-7.7-experimental.15.apk",
+  "tag": "experimental-pr-63-run-280",
+  "versionName": "experimental-pr-63-run-280",
+  "versionCode": 100281,
+  "apkName": "NetSpeed-7.7-experimental.16.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-280/NetSpeed-7.7-experimental.16.apk",
   "apkSize": 22647439,
-  "sha256": "1b7122d34d7abf6f97e085fd2534da1ce7c0e6f78bea065f52c4e972290b0c2e",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-279",
+  "sha256": "db7eec3917a09dbeb9e207e6a449db20eef1ff6ab19159f3f4a6e654a3fbb835",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-280",
   "notes": [
+    "Verify updater JNI independently and diagnose real update switch",
     "Group network settings and responsive controls; pin Rust updater",
     "Verify real dark large-font Home rates in signed emulator (test only)",
     "Modernize live rate and usage dashboard with accessible responsive panels",
@@ -17,7 +18,6 @@
     "Pin verified successor updater and NetworkCore experimental graph",
     "Make passive adaptive cadence elapsed-time aware",
     "Pin verified shared ARNE updater and exact transitive NetworkCore",
-    "Use shared Rust passive network meter with exact Android counter parity",
-    "docs: prefer Rust across all suitable Android components [skip ci]"
+    "Use shared Rust passive network meter with exact Android counter parity"
   ]
 }

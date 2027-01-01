@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-245",
-  "versionName": "experimental-pr-58-run-245",
-  "versionCode": 100294,
-  "apkName": "PixelCast-7.2-experimental.14.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-245/PixelCast-7.2-experimental.14.apk",
-  "apkSize": 32818813,
-  "sha256": "ab6b8fedda3364924bba241e21be7fdb514702dcdf88d29e2e94613cce7ab4d4",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-245",
+  "tag": "experimental-pr-58-run-247",
+  "versionName": "experimental-pr-58-run-247",
+  "versionCode": 100295,
+  "apkName": "PixelCast-7.2-experimental.15.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-247/PixelCast-7.2-experimental.15.apk",
+  "apkSize": 32851844,
+  "sha256": "8d1d7624b94ea8dc179096e92bf63e45fdde34a7e108a0d5cbd4b8a6ae56b2fb",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-247",
   "notes": [
+    "Verify grouped subtitle screen capture in synthetic orchestration test",
+    "Unify grouped Settings and dark surfaces with verified Rust updater",
     "Modernize app dashboard with verified shared theme and release UI checks",
     "Port fractional rate streaming speech resampler to Rust",
     "Test the required native subtitle marker in the fixture",
@@ -16,8 +18,6 @@
     "Pin verified successor updater and NetworkCore experimental graph",
     "Use bounded Rust PCM front-end for local speech recognition",
     "Pin verified ARNE updater experimental artifact",
-    "Use shared optional ARNE LAN range parser (experimental)",
-    "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin published shared updater 0.1.54"
+    "Use shared optional ARNE LAN range parser (experimental)"
   ]
 }

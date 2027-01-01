@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-461",
-  "versionName": "experimental-pr-65-run-461",
-  "versionCode": 100509,
-  "apkName": "MRadio-8.5-experimental.12.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-461/MRadio-8.5-experimental.12.apk",
-  "apkSize": 27560917,
-  "sha256": "161b4eeca9731da6bfede11667c26a8de93be65813b4239a38f96fbaccaa5536",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-461",
+  "tag": "experimental-pr-65-run-464",
+  "versionName": "experimental-pr-65-run-464",
+  "versionCode": 100511,
+  "apkName": "MRadio-8.5-experimental.14.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-464/MRadio-8.5-experimental.14.apk",
+  "apkSize": 27647278,
+  "sha256": "357a97595955799926a9349b1b07e5653dbfcd77d82fac88dc7420b5e72ceb5f",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-464",
   "notes": [
+    "Manually refresh updater in signed in-place smoke test",
+    "Exercise both native ABI families in APK verifier fixtures",
+    "Group phone settings and adopt verified native updater metadata",
     "Modernize radio home and settings with verified shared dashboard theme",
     "Scan local M3U playlists in bounded Rust with platform validation",
     "Provide abort-only Android core personality for lean PCM static linkage",
     "Migrate linked PCM station normalization to original Rust engine",
     "Pin verified successor updater and NetworkCore experimental graph",
     "Pin verified ARNE updater experimental artifact",
-    "Integrate shared ARNE single-network live recovery (experimental)",
-    "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin published shared updater 0.1.54",
-    "Keep standardized experimental version in the signed MRadio manifest"
+    "Integrate shared ARNE single-network live recovery (experimental)"
   ]
 }

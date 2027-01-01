@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-87-run-298",
-  "versionName": "experimental-pr-87-run-298",
-  "versionCode": 100298,
-  "apkName": "PBar-8.9-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-298/PBar-8.9-experimental.15.apk",
-  "apkSize": 22831556,
-  "sha256": "757794e1bf30bc4217b0e7742218041582885ebd621bb364e01ce36ba4cfcca4",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-298",
+  "tag": "experimental-pr-87-run-301",
+  "versionName": "experimental-pr-87-run-301",
+  "versionCode": 100301,
+  "apkName": "PBar-8.9-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-301/PBar-8.9-experimental.17.apk",
+  "apkSize": 22905629,
+  "sha256": "9abf614b24b05678d3b637831380baa60210c5ca20d7d2f8fac8e5165c25156b",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-301",
   "notes": [
+    "Select actual installed app card in large-font release UI smoke",
+    "Verify the real shared settings row rather than obsolete inlined UI literal",
+    "Unify PBar settings groups with shared Theme and verified Rust Updater",
     "Modernize PBar dashboard with verified shared N2K02 Theme",
     "Plan complete overlay progress frame and redraw pacing in Rust",
     "Port bounded notification progress inference to Rust",
     "Pin verified adaptive NetworkCore through successor updater",
     "Harden adaptive Rust progress ETA input and clock state",
     "Pin verified experimental updater and transitive ARNE core",
-    "Verify signer certificate digest across apksigner output formats",
-    "Verify instrumentation target from binary Android manifest",
-    "Run JNI assertions from isolated no-dependency release smoke harness",
-    "Fix Android instrumentation test dependencies and preserve native crash evidence"
+    "Verify signer certificate digest across apksigner output formats"
   ]
 }
