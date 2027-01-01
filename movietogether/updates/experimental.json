@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-203",
-  "versionName": "experimental-pr-46-run-203",
-  "versionCode": 100203,
-  "apkName": "MovieTogether-4.8-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-203/MovieTogether-4.8-experimental.11.apk",
-  "apkSize": 39423230,
-  "sha256": "796aed39becc3fbdefbc217fe27791baa3a879ab78d7d1308f970eecc19a8acb",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-203",
+  "tag": "experimental-pr-46-run-204",
+  "versionName": "experimental-pr-46-run-204",
+  "versionCode": 100204,
+  "apkName": "MovieTogether-4.8-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-204/MovieTogether-4.8-experimental.12.apk",
+  "apkSize": 39460094,
+  "sha256": "3d38fad4ff383de072841a729341a9f670d5f2d1f0f5de1f8af597510279bc54",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-204",
   "notes": [
+    "Modernize app dashboard with verified shared theme and release UI checks",
     "Port fractional rate streaming speech resampler to Rust",
     "Port recognized word-to-cue segmentation to Rust",
     "Pin verified successor updater and NetworkCore experimental graph",
@@ -17,7 +18,6 @@
     "Use shared optional ARNE LAN range parser (experimental)",
     "docs: prefer Rust across all suitable Android components [skip ci]",
     "Pin published shared updater 0.1.54",
-    "Keep standardized experimental version in the signed APK manifest",
-    "Implement experimental Rust HTTP range parser and comparison tests"
+    "Keep standardized experimental version in the signed APK manifest"
   ]
 }

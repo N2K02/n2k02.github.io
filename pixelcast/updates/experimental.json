@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-244",
-  "versionName": "experimental-pr-58-run-244",
-  "versionCode": 100293,
-  "apkName": "PixelCast-7.2-experimental.13.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-244/PixelCast-7.2-experimental.13.apk",
-  "apkSize": 32790141,
-  "sha256": "aaa8b2d2838cff1d9151d982a7232c0f808483f5c6844b2a7341dcd236a58cc7",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-244",
+  "tag": "experimental-pr-58-run-245",
+  "versionName": "experimental-pr-58-run-245",
+  "versionCode": 100294,
+  "apkName": "PixelCast-7.2-experimental.14.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-245/PixelCast-7.2-experimental.14.apk",
+  "apkSize": 32818813,
+  "sha256": "ab6b8fedda3364924bba241e21be7fdb514702dcdf88d29e2e94613cce7ab4d4",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-245",
   "notes": [
+    "Modernize app dashboard with verified shared theme and release UI checks",
     "Port fractional rate streaming speech resampler to Rust",
     "Test the required native subtitle marker in the fixture",
     "Port recognized word-to-cue segmentation to Rust",
@@ -17,7 +18,6 @@
     "Pin verified ARNE updater experimental artifact",
     "Use shared optional ARNE LAN range parser (experimental)",
     "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin published shared updater 0.1.54",
-    "Label subtitle fixtures with the current emulator app context"
+    "Pin published shared updater 0.1.54"
   ]
 }

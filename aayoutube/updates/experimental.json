@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1229",
-  "versionName": "experimental-pr-74-run-1229",
-  "versionCode": 101229,
-  "apkName": "AAYoutube-10.5-experimental.13.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1229/AAYoutube-10.5-experimental.13.apk",
-  "apkSize": 26521869,
-  "sha256": "d7d5db789de790712035219a79223cb87e1c8dd0bedda06f88d5d9ac8f8cd5db",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1229",
+  "tag": "experimental-pr-74-run-1231",
+  "versionName": "experimental-pr-74-run-1231",
+  "versionCode": 101231,
+  "apkName": "AAYoutube-10.5-experimental.15.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1231/AAYoutube-10.5-experimental.15.apk",
+  "apkSize": 26554637,
+  "sha256": "b5e5eb29f415f5fffd7901752fb2aa49636e8ddcb29c443d1286adcd78143422",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1231",
   "notes": [
+    "Refresh phone system bar contrast during live theme changes",
+    "Modernize native settings and About with verified shared dashboard theme",
     "Move smart playback decisions and return learning to bounded Rust",
     "Move adaptive playback pressure and recovery policy into Rust",
     "Pin verified successor updater and NetworkCore experimental graph",
@@ -16,8 +18,6 @@
     "Pin verified shared ARNE updater and exact transitive NetworkCore",
     "Use verified shared ARNE for bounded metadata artwork",
     "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin independently validated Updater 0.1.54 and guard resolution regression",
-    "Profile same-source and same-signer disposable Android memory controls",
-    "Resolve no_std Android loader symbol and compare matched app baselines"
+    "Pin independently validated Updater 0.1.54 and guard resolution regression"
   ]
 }

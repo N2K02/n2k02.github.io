@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-460",
-  "versionName": "experimental-pr-65-run-460",
-  "versionCode": 100508,
-  "apkName": "MRadio-8.5-experimental.11.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-460/MRadio-8.5-experimental.11.apk",
-  "apkSize": 27528149,
-  "sha256": "8928cdb6a357502b9b233b973578b451daa1a0501d5996293493193fb94a4f84",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-460",
+  "tag": "experimental-pr-65-run-461",
+  "versionName": "experimental-pr-65-run-461",
+  "versionCode": 100509,
+  "apkName": "MRadio-8.5-experimental.12.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-461/MRadio-8.5-experimental.12.apk",
+  "apkSize": 27560917,
+  "sha256": "161b4eeca9731da6bfede11667c26a8de93be65813b4239a38f96fbaccaa5536",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-461",
   "notes": [
+    "Modernize radio home and settings with verified shared dashboard theme",
     "Scan local M3U playlists in bounded Rust with platform validation",
     "Provide abort-only Android core personality for lean PCM static linkage",
     "Migrate linked PCM station normalization to original Rust engine",
@@ -17,7 +18,6 @@
     "Integrate shared ARNE single-network live recovery (experimental)",
     "docs: prefer Rust across all suitable Android components [skip ci]",
     "Pin published shared updater 0.1.54",
-    "Keep standardized experimental version in the signed MRadio manifest",
-    "Exercise atomic M3U import through the release SAF UI"
+    "Keep standardized experimental version in the signed MRadio manifest"
   ]
 }

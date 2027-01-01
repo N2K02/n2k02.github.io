@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-276",
-  "versionName": "experimental-pr-63-run-276",
-  "versionCode": 100277,
-  "apkName": "NetSpeed-7.7-experimental.12.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-276/NetSpeed-7.7-experimental.12.apk",
-  "apkSize": 22516022,
-  "sha256": "4f9c4db0047c29bdbd54f0b86b589d2e61e9442a9b22be516b17df4c3846abae",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-276",
+  "tag": "experimental-pr-63-run-278",
+  "versionName": "experimental-pr-63-run-278",
+  "versionCode": 100279,
+  "apkName": "NetSpeed-7.7-experimental.14.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-278/NetSpeed-7.7-experimental.14.apk",
+  "apkSize": 22565174,
+  "sha256": "fc7d3592788dc31abac0235ebb3aa20e51ac648c480abea4a4c7e43863fd7941",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-278",
   "notes": [
+    "Verify real dark large-font Home rates in signed emulator (test only)",
+    "Modernize live rate and usage dashboard with accessible responsive panels",
     "Prepare visible history graph and peak in bounded Rust snapshot",
     "Port meter pacing and screen-off anomaly learning to Rust",
     "Pin verified successor updater and NetworkCore experimental graph",
@@ -16,7 +18,6 @@
     "Pin verified shared ARNE updater and exact transitive NetworkCore",
     "Use shared Rust passive network meter with exact Android counter parity",
     "docs: prefer Rust across all suitable Android components [skip ci]",
-    "Pin published shared updater 0.1.54",
-    "Avoid redundant traffic accounting and preserve sample windows"
+    "Pin published shared updater 0.1.54"
   ]
 }
