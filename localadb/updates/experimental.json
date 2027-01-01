@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-452",
-  "versionName": "experimental-pr-50-run-452",
-  "versionCode": 100495,
-  "apkName": "LocalAdb-4.9-experimental.9.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-452/LocalAdb-4.9-experimental.9.apk",
-  "apkSize": 43494160,
-  "sha256": "f2a58487ce16bff6dd53f19e727e19f5734ce9883a6195dbc4e94e134cd9190f",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-452",
+  "tag": "experimental-pr-50-run-453",
+  "versionName": "experimental-pr-50-run-453",
+  "versionCode": 100496,
+  "apkName": "LocalAdb-4.9-experimental.10.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-453/LocalAdb-4.9-experimental.10.apk",
+  "apkSize": 44330822,
+  "sha256": "41f9e20392f625722b6a73c3b449b42a3b6e59a97052bee47f5cbbb924bcbc79",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-453",
   "notes": [
+    "Run verified original Rust shell supervisor with generation-bound cancellation",
     "Bind one-use consent confirmations to original request and monotonic freshness",
     "Verify updater transitive NetworkCore on the actual runtime graph",
     "Add bounded Rust helper recovery and verified shared updater successor",
@@ -17,7 +18,6 @@
     "Preserve exact fixture accessible button labels for real consent smoke",
     "Fix release R8 approval model rule comments and add regression",
     "Stage 2: Rust exact permission readback and stale Binder/identity consent guards",
-    "Keep compact Home metrics regression aligned with accurate eligible-app label",
-    "Add original Rust Shizuku lifecycle policy with verified Next compatibility foundation"
+    "Keep compact Home metrics regression aligned with accurate eligible-app label"
   ]
 }
