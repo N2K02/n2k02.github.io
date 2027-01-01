@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-481",
-  "versionName": "experimental-pr-65-run-481",
-  "versionCode": 100522,
-  "apkName": "MRadio-8.5-experimental.25.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-481/MRadio-8.5-experimental.25.apk",
+  "tag": "experimental-pr-65-run-482",
+  "versionName": "experimental-pr-65-run-482",
+  "versionCode": 100523,
+  "apkName": "MRadio-8.5-experimental.26.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-482/MRadio-8.5-experimental.26.apk",
   "apkSize": 27815214,
-  "sha256": "185b4d6a1fd7f0d0160657701eada8510e0f3ef5e777c56c0b0d5c5f0c350979",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-481",
+  "sha256": "dd7892e2ef8aafe0511474fae87b0788d9a8291fe7e1fa82fd3f39860dcf42cb",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-482",
   "notes": [
-    "Changed: Shared HTTP and HTTPS stream links are scanned by the existing Rust engine.",
-    "Changed: Shared mRadio deep links use the same bounded native text scanner, with existing URL handling unchanged.",
-    "Added: Regression coverage for mixed-case links, punctuation, Unicode fallback and native/managed parity."
+    "Improved: Rust validates station directory records and returns fixed scalar field offsets and integer values directly.",
+    "Changed: Station selection no longer reconstructs and reparses JSON objects on the supported native path.",
+    "Added: Regression tests for escaped text, missing fields, integer limits and noncanonical fallback."
   ]
 }

@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-297",
-  "versionName": "experimental-pr-58-run-297",
-  "versionCode": 100338,
-  "apkName": "HFreebuds-7.9-experimental.22.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-297/HFreebuds-7.9-experimental.22.apk",
-  "apkSize": 22991430,
-  "sha256": "96684dc319805a557fca24e27c16dba89772abdaf460d80ae02b89046167d60d",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-297",
+  "tag": "experimental-pr-58-run-298",
+  "versionName": "experimental-pr-58-run-298",
+  "versionCode": 100339,
+  "apkName": "HFreebuds-7.9-experimental.23.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-298/HFreebuds-7.9-experimental.23.apk",
+  "apkSize": 3404701,
+  "sha256": "09e4c00cff9bd19c1c349650ee4f2197506be812945dd8d0411ae27b34124af4",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-298",
   "notes": [
-    "Changed: Earbud model recognition uses bounded Rust matching against the existing device catalog, preserving longest-match selection and Unicode compatibility."
+    "Changed: Experimental APKs now use the signed, shrunk release build that is exercised by startup tests."
   ]
 }
