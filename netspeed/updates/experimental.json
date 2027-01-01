@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-293",
-  "versionName": "experimental-pr-63-run-293",
-  "versionCode": 100293,
-  "apkName": "NetSpeed-7.7-experimental.26.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-293/NetSpeed-7.7-experimental.26.apk",
-  "apkSize": 22794895,
-  "sha256": "8faef2fe69c3f2eb2ee9c3936deebff767cca3fb24bb8a155bd0ef5a630dc751",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-293",
+  "tag": "experimental-pr-63-run-296",
+  "versionName": "experimental-pr-63-run-296",
+  "versionCode": 100296,
+  "apkName": "NetSpeed-7.7-experimental.27.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-296/NetSpeed-7.7-experimental.27.apk",
+  "apkSize": 22815375,
+  "sha256": "62d658ce8554597861e085a6621486723b4e8a832fa52071edfdcbe11f802fec",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-296",
   "notes": [
-    "Changed: On-demand daily usage counters are validated and ranked in a single Rust batch."
+    "Changed: Speed overlay positioning uses the existing Rust engine for screen bounds, insets and cutouts, preserving the existing touch-through window behavior."
   ]
 }

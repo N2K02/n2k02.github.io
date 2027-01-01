@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-479",
-  "versionName": "experimental-pr-69-run-479",
-  "versionCode": 100479,
-  "apkName": "SpeedTester-11.1-experimental.20.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-479/SpeedTester-11.1-experimental.20.apk",
-  "apkSize": 5094919,
-  "sha256": "9d8a48209ebf34334577bfb390f8a61285e68cbf21ef3cd110ea90ff94fefa28",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-479",
+  "tag": "experimental-pr-69-run-481",
+  "versionName": "experimental-pr-69-run-481",
+  "versionCode": 100481,
+  "apkName": "SpeedTester-11.1-experimental.21.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-481/SpeedTester-11.1-experimental.21.apk",
+  "apkSize": 5156359,
+  "sha256": "79b7424ba88696be6d170fbbcd35b316b4d8ebfe9e6ea204053fcef18a154448",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-481",
   "notes": [
-    "Changed: Automatic server choice and estimated mobile data usage use bounded Rust processing, with the same historical selection and rounding rules."
+    "Changed: Wi-Fi scan lists use the Rust engine to filter access points by band and sort by signal strength, preserving the original order for equal signals."
   ]
 }

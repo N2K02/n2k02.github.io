@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-479",
-  "versionName": "experimental-pr-65-run-479",
-  "versionCode": 100520,
-  "apkName": "MRadio-8.5-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-479/MRadio-8.5-experimental.23.apk",
-  "apkSize": 27798830,
-  "sha256": "85c23d9f56a699eb75ee117dc4bae00113669b12a36519a07a6b229e87c0859d",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-479",
+  "tag": "experimental-pr-65-run-481",
+  "versionName": "experimental-pr-65-run-481",
+  "versionCode": 100522,
+  "apkName": "MRadio-8.5-experimental.25.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-481/MRadio-8.5-experimental.25.apk",
+  "apkSize": 27815214,
+  "sha256": "185b4d6a1fd7f0d0160657701eada8510e0f3ef5e777c56c0b0d5c5f0c350979",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-481",
   "notes": [
-    "Changed: Live radio buffering and start deadlines are evaluated by the existing Rust engine.",
-    "Changed: The decision to reconnect after a long pause uses Rust while preserving the 30-second threshold and transient interruption rules.",
-    "Added: Native and managed playback-policy parity tests cover synthetic timing and buffer conditions."
+    "Changed: Shared HTTP and HTTPS stream links are scanned by the existing Rust engine.",
+    "Changed: Shared mRadio deep links use the same bounded native text scanner, with existing URL handling unchanged.",
+    "Added: Regression coverage for mixed-case links, punctuation, Unicode fallback and native/managed parity."
   ]
 }

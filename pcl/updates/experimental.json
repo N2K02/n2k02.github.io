@@ -1,18 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-694",
-  "versionName": "experimental-pr-100-run-694",
-  "versionCode": 100694,
-  "apkName": "PCL-8.7-experimental.24.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-694/PCL-8.7-experimental.24.apk",
-  "apkSize": 27246381,
-  "sha256": "d7f9e2380fea3855950a3b31d6227765fe19019f4440447d056666f1c3b1168d",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-694",
+  "tag": "experimental-pr-100-run-696",
+  "versionName": "experimental-pr-100-run-696",
+  "versionCode": 100696,
+  "apkName": "PCL-8.7-experimental.25.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-696/PCL-8.7-experimental.25.apk",
+  "apkSize": 27246377,
+  "sha256": "d94c4b3e129f3d29f552b4fb25b7a257a0dc93bc69832deb7a4ff53596625160",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-696",
   "notes": [
-    "Added: Optional authenticated Rust Noise encryption over Bluetooth using an explicitly shared pairing key.",
-    "Added: Secure pairing controls and authenticated connection status on Home.",
-    "Improved: Call and contact information is sent only after the peer confirms a compatible protocol.",
-    "Added: Local microphone and output tests using the Rust DSP and Opus codec; ordinary call control needs no microphone permission.",
-    "Added: Optional Gateway phone app authorization enables per-call hold, resume, swap, conference and DTMF over secure Bluetooth."
+    "Improved: Remote cellular audio requires one verified active non-conference call, including all unfiltered Telecom call states.",
+    "Fixed: Call audio consent and active sessions are tied to the exact call snapshot revision; changes revoke consent.",
+    "Improved: Privileged cellular audio authorization is blocked while the phone is locked."
   ]
 }
