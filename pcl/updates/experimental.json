@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-669",
-  "versionName": "experimental-pr-100-run-669",
-  "versionCode": 100669,
-  "apkName": "PCL-8.7-experimental.12.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-669/PCL-8.7-experimental.12.apk",
+  "tag": "experimental-pr-100-run-670",
+  "versionName": "experimental-pr-100-run-670",
+  "versionCode": 100670,
+  "apkName": "PCL-8.7-experimental.13.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-670/PCL-8.7-experimental.13.apk",
   "apkSize": 22944807,
-  "sha256": "fb425a0fded4a331e5e0045b317396e3786f68fb7f63a75ee69ab6967fa3f2b5",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-669",
+  "sha256": "adad32fd50053fca2b0272dd0c9a62af72fe13bcd389c4298b6a4c736ecb6b16",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-670",
   "notes": [
+    "Port bounded contact snapshot row framing to Rust",
     "Pin verified adaptive NetworkCore through successor updater",
     "Move bounded local call predictor scoring to Rust",
     "Pin verified experimental updater and transitive ARNE core",
@@ -17,7 +18,6 @@
     "Run JNI assertions from isolated no-dependency release smoke harness",
     "Fix Android instrumentation test dependencies and preserve native crash evidence",
     "Resolve generated JNI directory to a concrete Gradle SourceSet file",
-    "Move bounded contact snapshot counting to Rust",
-    "docs: prefer Rust across all suitable Android components [skip ci]"
+    "Move bounded contact snapshot counting to Rust"
   ]
 }

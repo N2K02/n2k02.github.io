@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-241",
-  "versionName": "experimental-pr-58-run-241",
-  "versionCode": 100290,
-  "apkName": "PixelCast-7.2-experimental.10.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-241/PixelCast-7.2-experimental.10.apk",
-  "apkSize": 32777853,
-  "sha256": "6c44e89ee502f87085090347b429d50402b2e3eab09e1702293d839542d65cef",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-241",
+  "tag": "experimental-pr-58-run-242",
+  "versionName": "experimental-pr-58-run-242",
+  "versionCode": 100291,
+  "apkName": "PixelCast-7.2-experimental.11.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-242/PixelCast-7.2-experimental.11.apk",
+  "apkSize": 32781949,
+  "sha256": "48907df7009542d1d924dba8de82ce9a9994aa434b47e9ab31828abb8dd762cc",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-242",
   "notes": [
+    "Port recognized word-to-cue segmentation to Rust",
     "Pin verified successor updater and NetworkCore experimental graph",
     "Use bounded Rust PCM front-end for local speech recognition",
     "Pin verified ARNE updater experimental artifact",
@@ -17,7 +18,6 @@
     "Pin published shared updater 0.1.54",
     "Label subtitle fixtures with the current emulator app context",
     "Relabel synthetic emulator media for the currently installed app UID",
-    "Use concrete JNI source directory and host-portable test linkage",
-    "Implement experimental Rust HTTP range parser and comparison tests"
+    "Use concrete JNI source directory and host-portable test linkage"
   ]
 }
