@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-248",
-  "versionName": "experimental-pr-58-run-248",
-  "versionCode": 100296,
-  "apkName": "PixelCast-7.2-experimental.16.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-248/PixelCast-7.2-experimental.16.apk",
-  "apkSize": 32864132,
-  "sha256": "b163f04e4979e06a4d8fc2532f824757e18af128355d614e5f8f82af31a82196",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-248",
+  "tag": "experimental-pr-58-run-250",
+  "versionName": "experimental-pr-58-run-250",
+  "versionCode": 100297,
+  "apkName": "PixelCast-7.2-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-250/PixelCast-7.2-experimental.17.apk",
+  "apkSize": 32868228,
+  "sha256": "5cd37570e44c62cb5415e2991feb0f37e4e35db363bf938dd7eb61d09f7b88e7",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-250",
   "notes": [
+    "Preserve API26 night window compatibility",
+    "Use shared neutral charcoal theme and verified improved Rust updater",
     "Resample direct decoded PCM buffers in Rust without input copies",
     "Verify grouped subtitle screen capture in synthetic orchestration test",
     "Unify grouped Settings and dark surfaces with verified Rust updater",
@@ -16,8 +18,6 @@
     "Port fractional rate streaming speech resampler to Rust",
     "Test the required native subtitle marker in the fixture",
     "Port recognized word-to-cue segmentation to Rust",
-    "Pin verified successor updater and NetworkCore experimental graph",
-    "Use bounded Rust PCM front-end for local speech recognition",
-    "Pin verified ARNE updater experimental artifact"
+    "Pin verified successor updater and NetworkCore experimental graph"
   ]
 }

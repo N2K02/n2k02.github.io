@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1239",
-  "versionName": "experimental-pr-74-run-1239",
-  "versionCode": 101239,
-  "apkName": "AAYoutube-10.5-experimental.20.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1239/AAYoutube-10.5-experimental.20.apk",
-  "apkSize": 26673766,
-  "sha256": "f241c5ec2fbd28c1e0ecf752592a9d4794f1780c9be16c0491255029e0097b44",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1239",
+  "tag": "experimental-pr-74-run-1245",
+  "versionName": "experimental-pr-74-run-1245",
+  "versionCode": 101245,
+  "apkName": "AAYoutube-10.5-experimental.22.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1245/AAYoutube-10.5-experimental.22.apk",
+  "apkSize": 26690150,
+  "sha256": "342408de486cb96cbae81e261bbd088026c4e60ea310f41b53f1d5cf76671247",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1245",
   "notes": [
+    "Move media timing, notification coalescing and cache sizing policies into Rust",
+    "Port media recovery, network resume and session state decisions to Rust",
+    "Migrate media diagnostic validation to bounded Rust JNI with native tests",
+    "Add read-only Android Auto native media compatibility diagnostics and tests",
+    "Keep CI exact immutable artifact gate synchronized with verified Theme and Updater",
+    "Apply verified neutral charcoal theme and updater while preserving recovery tests",
     "Deliver stale synthetic frame callbacks once, matching WebView semantics",
     "Extend recovery source contract to cover defer, hold and guarded automatic play",
     "Fix uncertain playback recovery holds and fresh HD picture return",
-    "Verify intentional Pause across extracted native and managed state decoders",
-    "Parse bounded canonical player state metadata in Rust",
-    "Select actual mobile quality row without overscrolling grouped settings",
-    "Guard existing installer guidance in grouped settings layout",
-    "Group app settings and adopt verified Rust updater metadata",
-    "Refresh phone system bar contrast during live theme changes",
-    "Modernize native settings and About with verified shared dashboard theme"
+    "Verify intentional Pause across extracted native and managed state decoders"
   ]
 }

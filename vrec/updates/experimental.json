@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1531",
-  "versionName": "9.6-experimental.19",
-  "versionCode": 101531,
-  "apkName": "VREC-9.6-experimental.19.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1531/VREC-9.6-experimental.19.apk",
-  "apkSize": 22548517,
-  "sha256": "bd9984d1f477d429e7c6c21192171ab7f46fab362c313e59cfa8e3b1c99924fc",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1531",
+  "tag": "experimental-pr-124-run-1533",
+  "versionName": "9.6-experimental.20",
+  "versionCode": 101533,
+  "apkName": "VREC-9.6-experimental.20.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1533/VREC-9.6-experimental.20.apk",
+  "apkSize": 22548197,
+  "sha256": "37972691ff0499aa66cd9a4d2cd89c061d07009cd712ced98ad8a511af2f8ed6",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1533",
   "notes": [
+    "Refresh exact updater compatibility guards without widening policy",
+    "Use neutral charcoal dashboard palette and verified updater refresh",
     "Use valid R8 comment syntax for inventory JNI keep rule",
     "Move bounded numeric inventory and advisory retention planning to Rust; retain managed file authority",
     "Pin verified post-package Updater native bytes and retain exact public/version allowlists",
@@ -16,9 +18,7 @@
     "Retry real emulator backup Save only while verified document picker remains foreground",
     "Keep Settings navigation and no-Logs contracts on the shared dashboard headers",
     "Modernize VREC dashboard with verified shared theme and responsive library controls",
-    "Verify synthetic backup password delivery and enabled action on slow emulator",
-    "Index immutable recording library snapshots with bounded Rust ranks and filters",
-    "Treat XML leaf controls as valid signed backup UI matches"
+    "Verify synthetic backup password delivery and enabled action on slow emulator"
   ],
   "backends": [
     "adb",

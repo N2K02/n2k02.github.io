@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-33-run-193",
-  "versionName": "experimental-pr-33-run-193",
-  "versionCode": 100193,
-  "apkName": "ChargeWatt-3.5-experimental.14.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-193/ChargeWatt-3.5-experimental.14.apk",
+  "tag": "experimental-pr-33-run-196",
+  "versionName": "experimental-pr-33-run-196",
+  "versionCode": 100196,
+  "apkName": "ChargeWatt-3.5-experimental.15.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-196/ChargeWatt-3.5-experimental.15.apk",
   "apkSize": 3283605,
-  "sha256": "ca28e308cfac2dff83177715266d74cda3d44cd08b76d9c0de89d404c4042e8f",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-193",
+  "sha256": "2f7c773fcccd7b33ad914c3a38a41d4059a045f17db45f42eec2398d67e9ebf9",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-196",
   "notes": [
-    "Merge 519f4426f15eb6db1ba93fc3ee3900e069c1bece into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Merge 81a9f86d329558c6c31142c7b1fdb5749fafc8c0 into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Recognize verified neutral Android system scrim in screenshot test",
+    "Update exact experimental updater release and compatibility guard pins",
+    "Use neutral dark shared theme and verify actual app chrome RGB",
     "Coalesce visually identical widget sensor jitter in Rust",
     "Assert grouped Widget destination and reachable refresh controls in UI tour contract",
     "Verify the real shared settings row rather than obsolete inlined UI literal",
     "Unify ChargeWatt settings groups with shared Theme and verified Rust Updater",
     "Modernize ChargeWatt dashboard with verified shared N2K02 Theme",
-    "Normalize battery snapshots in Rust and coalesce exact widget visuals",
-    "Require settings-only destination after real Back in widget UI tour",
-    "Port charging minute accumulation and temporal reset policy to Rust",
-    "Pin verified adaptive NetworkCore through successor updater"
+    "Normalize battery snapshots in Rust and coalesce exact widget visuals"
   ]
 }

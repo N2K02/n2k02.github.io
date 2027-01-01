@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-286",
-  "versionName": "experimental-pr-58-run-286",
-  "versionCode": 100331,
-  "apkName": "HFreebuds-7.9-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-286/HFreebuds-7.9-experimental.15.apk",
+  "tag": "experimental-pr-58-run-287",
+  "versionName": "experimental-pr-58-run-287",
+  "versionCode": 100332,
+  "apkName": "HFreebuds-7.9-experimental.16.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-287/HFreebuds-7.9-experimental.16.apk",
   "apkSize": 22905414,
-  "sha256": "c63eb79d86e179837ecd0c66b33fccbbdfd1025730a3e1762e10a38b6c1a666d",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-286",
+  "sha256": "6cae7565cf1fa137abb3442379ec27c49b0226fe704795294b9cefcc15a61b8e",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-287",
   "notes": [
+    "Neutral dark shared tile theme and verified Rust updater",
     "Complete bounded outgoing Huawei frames in Rust",
     "Unify grouped earbud settings and accessible controls; pin Rust updater",
     "Modernize earbud tiles and real connection battery dashboard",
@@ -17,7 +18,6 @@
     "Pin verified adaptive NetworkCore through successor updater",
     "Cancel queued smart-noise writes when opt-in is withdrawn",
     "Improve smart-noise habit recency using bounded Rust learning",
-    "Pin verified shared ARNE updater and exact transitive NetworkCore",
-    "Validate unique signer digest across apksigner output variants"
+    "Pin verified shared ARNE updater and exact transitive NetworkCore"
   ]
 }

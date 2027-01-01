@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-87-run-302",
-  "versionName": "experimental-pr-87-run-302",
-  "versionCode": 100302,
-  "apkName": "PBar-8.9-experimental.18.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-302/PBar-8.9-experimental.18.apk",
+  "tag": "experimental-pr-87-run-305",
+  "versionName": "experimental-pr-87-run-305",
+  "versionCode": 100305,
+  "apkName": "PBar-8.9-experimental.19.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-305/PBar-8.9-experimental.19.apk",
   "apkSize": 22922013,
-  "sha256": "3ecd5c10468da3312531a1c8a59fea0dfd20d8d5f3b50a02cd1e98806af7596d",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-302",
+  "sha256": "08397f7e958eb6b6c6944b25667dfc17fb8408d298075edf17128546c8f7814b",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-305",
   "notes": [
+    "Recognize verified neutral Android system scrim in screenshot test",
+    "Update exact experimental updater release and compatibility guard pins",
+    "Use neutral dark shared theme and verify actual app chrome RGB",
     "Move checked timer parsing and tick planning into Rust",
     "Select actual installed app card in large-font release UI smoke",
     "Verify the real shared settings row rather than obsolete inlined UI literal",
     "Unify PBar settings groups with shared Theme and verified Rust Updater",
     "Modernize PBar dashboard with verified shared N2K02 Theme",
     "Plan complete overlay progress frame and redraw pacing in Rust",
-    "Port bounded notification progress inference to Rust",
-    "Pin verified adaptive NetworkCore through successor updater",
-    "Harden adaptive Rust progress ETA input and clock state",
-    "Pin verified experimental updater and transitive ARNE core"
+    "Port bounded notification progress inference to Rust"
   ]
 }
