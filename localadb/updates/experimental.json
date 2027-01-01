@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-481",
-  "versionName": "experimental-pr-50-run-481",
-  "versionCode": 100507,
-  "apkName": "LocalAdb-4.9-experimental.21.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-481/LocalAdb-4.9-experimental.21.apk",
+  "tag": "experimental-pr-50-run-484",
+  "versionName": "experimental-pr-50-run-484",
+  "versionCode": 100508,
+  "apkName": "LocalAdb-4.9-experimental.22.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-484/LocalAdb-4.9-experimental.22.apk",
   "apkSize": 44412742,
-  "sha256": "504439f0299569fa25620e75e4ea8fa537610b5685623550cbc28a7fa49a43d6",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-481",
+  "sha256": "6c1832a18ae1a04119aa69855dd5c1b430eb1cda62b10ca364ebee0b22a04302",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-484",
   "notes": [
+    "Make emulator smoke testing opt-in and preserve mandatory APK verification",
+    "Keep fixed directory repair commands within authenticated ADB console limits",
+    "Repair verified shell-owned directory modes and report precise startup failures",
     "Preserve deferred Shizuku restart semantics and retry unresolved stop on reconnect",
     "Align lifecycle regression checks with verified shutdown and deferred restart",
     "Preserve verified Shizuku stop state across reboot and restore shared N2K02 theme",
     "Record Home APK install outcomes and keep history outside Android backups",
     "Fence stale install progress callbacks and retain installation history for 72 hours",
     "Recover interrupted Shizuku launches after exact stop proof",
-    "Consolidate ADB recovery route and retry scheduling into Rust",
-    "Pin exact four ABI digests from validated Rust ADB core",
-    "Align exact ADB core regression assertions with verified package",
-    "Pin verified Rust ADB shell marker classification engine"
+    "Consolidate ADB recovery route and retry scheduling into Rust"
   ]
 }

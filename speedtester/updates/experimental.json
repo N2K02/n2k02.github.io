@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-482",
-  "versionName": "experimental-pr-69-run-482",
-  "versionCode": 100482,
-  "apkName": "SpeedTester-11.1-experimental.22.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-482/SpeedTester-11.1-experimental.22.apk",
-  "apkSize": 5176839,
-  "sha256": "2bddda09b8276860be1a6a176cddf297063fc4f00e48739a2a1153a836f0eb69",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-482",
+  "tag": "experimental-pr-69-run-483",
+  "versionName": "experimental-pr-69-run-483",
+  "versionCode": 100483,
+  "apkName": "SpeedTester-11.1-experimental.23.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-483/SpeedTester-11.1-experimental.23.apk",
+  "apkSize": 5094574,
+  "sha256": "cfec7f6a2066cc0b96df41486405a5ef4a320cab59ca1ee25317772fcd45aa65",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-483",
   "notes": [
-    "Improved: Rust latency summaries select the upper median without sorting every sample; Wi-Fi surveys skip nonoverlapping channels while preserving exact congestion scores."
+    "Changed: Verified manual-only updater and hardened full Rust NetworkCore; active speed tests and pending requests still block manual installation."
   ]
 }

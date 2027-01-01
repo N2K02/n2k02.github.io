@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1268",
-  "versionName": "experimental-pr-74-run-1268",
-  "versionCode": 101268,
-  "apkName": "AAYoutube-10.5-experimental.31.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1268/AAYoutube-10.5-experimental.31.apk",
-  "apkSize": 26800681,
-  "sha256": "ede9a7704acea04d7e240936ab615b6c4ba95ce9e73dae8b45882d30ffca6832",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1268",
+  "tag": "experimental-gecko-pr-74-run-1294",
+  "versionName": "experimental-gecko-pr-74-run-1294",
+  "versionCode": 101294,
+  "apkName": "AAYoutube-gecko-10.5-experimental.32.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-gecko-pr-74-run-1294/AAYoutube-gecko-10.5-experimental.32.apk",
+  "apkSize": 95617840,
+  "sha256": "a75f332b9a3d9a41f889abb287c5d4f4f3be08bf53d6e1b8240ae3f841acd81a",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-gecko-pr-74-run-1294",
   "notes": [
-    "Fixed: Leaving the app or coming back loads no other stream, so the sound goes on without a cut.",
-    "Fixed: No 144p picture when you come back. Videos that start in the background load in up to 720p.",
-    "Changed: On mobile data those videos load in 480p, and what already plays is never made smaller."
+    "Improved: Frequent playback-intent and focus reads now use lightweight Android state, without direct-buffer JNI copies.",
+    "Improved: Typed session-reset and terminal-command state keeps stale callback rejection and recovery limits.",
+    "Changed: Removed the unused native application-state ABI while retaining the Rust media and timed-text processing engines."
   ]
 }

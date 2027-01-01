@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-300",
-  "versionName": "experimental-pr-58-run-300",
-  "versionCode": 100340,
-  "apkName": "HFreebuds-7.9-experimental.24.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-300/HFreebuds-7.9-experimental.24.apk",
+  "tag": "experimental-pr-58-run-302",
+  "versionName": "experimental-pr-58-run-302",
+  "versionCode": 100341,
+  "apkName": "HFreebuds-7.9-experimental.25.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-302/HFreebuds-7.9-experimental.25.apk",
   "apkSize": 3404701,
-  "sha256": "b49f9753b5dec20c901a1597c9081e5ddd8819a072199584ffd3d8bcbf1973de",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-300",
+  "sha256": "2b30049289cd5d5c7674d186e70f3ecc50f3a3a28c994726b72647a8e82c700d",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-302",
   "notes": [
-    "Improved: The Rust Bluetooth receiver indexes parameters during frame traversal, without an intermediate frame table.",
-    "Added: Regression coverage for fragmented, malformed and duplicate-parameter frames."
+    "Improved: Rust Bluetooth decoding writes compact parameter records directly, removing a second temporary indexing table.",
+    "Added: Regression coverage for partially malformed parameter records and subsequent valid frames.",
+    "Changed: Emulator startup checks are optional for experimental APK builds."
   ]
 }
