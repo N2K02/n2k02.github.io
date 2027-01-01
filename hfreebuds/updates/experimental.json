@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-298",
-  "versionName": "experimental-pr-58-run-298",
-  "versionCode": 100339,
-  "apkName": "HFreebuds-7.9-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-298/HFreebuds-7.9-experimental.23.apk",
+  "tag": "experimental-pr-58-run-300",
+  "versionName": "experimental-pr-58-run-300",
+  "versionCode": 100340,
+  "apkName": "HFreebuds-7.9-experimental.24.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-300/HFreebuds-7.9-experimental.24.apk",
   "apkSize": 3404701,
-  "sha256": "09e4c00cff9bd19c1c349650ee4f2197506be812945dd8d0411ae27b34124af4",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-298",
+  "sha256": "b49f9753b5dec20c901a1597c9081e5ddd8819a072199584ffd3d8bcbf1973de",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-300",
   "notes": [
-    "Changed: Experimental APKs now use the signed, shrunk release build that is exercised by startup tests."
+    "Improved: The Rust Bluetooth receiver indexes parameters during frame traversal, without an intermediate frame table.",
+    "Added: Regression coverage for fragmented, malformed and duplicate-parameter frames."
   ]
 }

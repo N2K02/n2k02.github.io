@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-296",
-  "versionName": "experimental-pr-63-run-296",
-  "versionCode": 100296,
-  "apkName": "NetSpeed-7.7-experimental.27.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-296/NetSpeed-7.7-experimental.27.apk",
-  "apkSize": 22815375,
-  "sha256": "62d658ce8554597861e085a6621486723b4e8a832fa52071edfdcbe11f802fec",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-296",
+  "tag": "experimental-pr-63-run-297",
+  "versionName": "experimental-pr-63-run-297",
+  "versionCode": 100297,
+  "apkName": "NetSpeed-7.7-experimental.28.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-297/NetSpeed-7.7-experimental.28.apk",
+  "apkSize": 22819471,
+  "sha256": "aa25808a1775315009a9cc5ae230132793ce3126cf02c7fa94b8e93304710dcb",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-297",
   "notes": [
-    "Changed: Speed overlay positioning uses the existing Rust engine for screen bounds, insets and cutouts, preserving the existing touch-through window behavior."
+    "Improved: Native daily app usage selects the five highest-usage apps without sorting every aggregated UID twice; ties retain the same ordering."
   ]
 }
