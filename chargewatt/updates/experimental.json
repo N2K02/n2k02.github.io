@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-33-run-185",
-  "versionName": "experimental-pr-33-run-185",
-  "versionCode": 100185,
-  "apkName": "ChargeWatt-3.5-experimental.9.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-185/ChargeWatt-3.5-experimental.9.apk",
+  "tag": "experimental-pr-33-run-187",
+  "versionName": "experimental-pr-33-run-187",
+  "versionCode": 100187,
+  "apkName": "ChargeWatt-3.5-experimental.10.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-187/ChargeWatt-3.5-experimental.10.apk",
   "apkSize": 3209532,
-  "sha256": "8328b5f00e5537530cd051b1259305ced63e9b302fdeafa006c9f3ef3a6befff",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-185",
+  "sha256": "c3fc19deb3846eb0e640afa1d30c97821642da96844167375dbd240a93187aac",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-187",
   "notes": [
-    "Merge 293382ff62c8612cf27ee328d9144b930b7297d4 into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Merge 9999ad4784652152a5c8fce06fa9af29674ad350 into e24435365d7d0920d2855f7d563b152e97c0a5ab",
+    "Require settings-only destination after real Back in widget UI tour",
+    "Port charging minute accumulation and temporal reset policy to Rust",
     "Pin verified adaptive NetworkCore through successor updater",
     "Harden adaptive charging learner and verify update-page transitions",
     "Pin verified experimental updater and transitive ARNE core",
     "Verify signer certificate digest across apksigner output formats",
     "Verify instrumentation target from binary Android manifest",
     "Run JNI assertions from isolated no-dependency release smoke harness",
-    "Fix Android instrumentation test dependencies and preserve native crash evidence",
-    "Resolve generated JNI directory to a concrete Gradle SourceSet file",
-    "Move charging learner numerical core to Rust"
+    "Fix Android instrumentation test dependencies and preserve native crash evidence"
   ]
 }

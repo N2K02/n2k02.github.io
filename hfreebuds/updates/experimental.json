@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-281",
-  "versionName": "experimental-pr-58-run-281",
-  "versionCode": 100326,
-  "apkName": "HFreebuds-7.9-experimental.10.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-281/HFreebuds-7.9-experimental.10.apk",
+  "tag": "experimental-pr-58-run-282",
+  "versionName": "experimental-pr-58-run-282",
+  "versionCode": 100327,
+  "apkName": "HFreebuds-7.9-experimental.11.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-282/HFreebuds-7.9-experimental.11.apk",
   "apkSize": 22782189,
-  "sha256": "4e0aaed2b8c33a34f8625446a90ff772221123aa970ec405737173dbef565cd3",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-281",
+  "sha256": "2236b0be90aa7c697e54e8048d369b86d41e5c838ea403e77c9b080b3d2d969c",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-282",
   "notes": [
+    "Decode bounded Huawei TLV parameter ranges in Rust",
     "Pin verified adaptive NetworkCore through successor updater",
     "Cancel queued smart-noise writes when opt-in is withdrawn",
     "Improve smart-noise habit recency using bounded Rust learning",
@@ -17,7 +18,6 @@
     "Use real JSON parser for JVM catalogue regression fixture",
     "Verify native probe target from binary manifest and installed instrumentation",
     "Fix release native smoke fixture R8 failure without product changes",
-    "Integrate shared ARNE catalog GET and own Rust Bluetooth frame scanner",
-    "docs: prefer Rust across all suitable Android components [skip ci]"
+    "Integrate shared ARNE catalog GET and own Rust Bluetooth frame scanner"
   ]
 }
