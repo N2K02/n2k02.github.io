@@ -1,14 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-297",
-  "versionName": "experimental-pr-63-run-297",
-  "versionCode": 100297,
-  "apkName": "NetSpeed-7.7-experimental.28.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-297/NetSpeed-7.7-experimental.28.apk",
-  "apkSize": 22819471,
-  "sha256": "aa25808a1775315009a9cc5ae230132793ce3126cf02c7fa94b8e93304710dcb",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-297",
+  "tag": "experimental-pr-63-run-300",
+  "versionName": "experimental-pr-63-run-300",
+  "versionCode": 100300,
+  "apkName": "NetSpeed-7.7-experimental.29.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-300/NetSpeed-7.7-experimental.29.apk",
+  "apkSize": 22815375,
+  "sha256": "37efb072b49f3e4984839bc0ba4fc0e5510ccc1a0b226ced428f3816a6a8a7d2",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-300",
   "notes": [
-    "Improved: Native daily app usage selects the five highest-usage apps without sorting every aggregated UID twice; ties retain the same ordering."
+    "Improved: Removed redundant native calls for counter arithmetic and overlay positioning while preserving checked results and cutout handling."
   ]
 }

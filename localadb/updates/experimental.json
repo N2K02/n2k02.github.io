@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-478",
-  "versionName": "experimental-pr-50-run-478",
-  "versionCode": 100506,
-  "apkName": "LocalAdb-4.9-experimental.20.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-478/LocalAdb-4.9-experimental.20.apk",
+  "tag": "experimental-pr-50-run-481",
+  "versionName": "experimental-pr-50-run-481",
+  "versionCode": 100507,
+  "apkName": "LocalAdb-4.9-experimental.21.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-481/LocalAdb-4.9-experimental.21.apk",
   "apkSize": 44412742,
-  "sha256": "fc98d3ae5ac5a53b38e913c6960d0d6b3a664fba09b2b30f1466d806473f3f0a",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-478",
+  "sha256": "504439f0299569fa25620e75e4ea8fa537610b5685623550cbc28a7fa49a43d6",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-481",
   "notes": [
+    "Preserve deferred Shizuku restart semantics and retry unresolved stop on reconnect",
+    "Align lifecycle regression checks with verified shutdown and deferred restart",
+    "Preserve verified Shizuku stop state across reboot and restore shared N2K02 theme",
     "Record Home APK install outcomes and keep history outside Android backups",
     "Fence stale install progress callbacks and retain installation history for 72 hours",
     "Recover interrupted Shizuku launches after exact stop proof",
     "Consolidate ADB recovery route and retry scheduling into Rust",
     "Pin exact four ABI digests from validated Rust ADB core",
     "Align exact ADB core regression assertions with verified package",
-    "Pin verified Rust ADB shell marker classification engine",
-    "Expire advisory readbacks on Binder changes and reuse the existing short-lived dashboard cache",
-    "Keep lifecycle sentinel opcode invalid and exercise shell snapshot through JNI",
-    "Audit ten shell permissions on dashboard connection using existing Rust lifecycle and pinned Binder"
+    "Pin verified Rust ADB shell marker classification engine"
   ]
 }
