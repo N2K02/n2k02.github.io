@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-288",
-  "versionName": "experimental-pr-63-run-288",
-  "versionCode": 100288,
-  "apkName": "NetSpeed-7.7-experimental.22.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-288/NetSpeed-7.7-experimental.22.apk",
+  "tag": "experimental-pr-63-run-289",
+  "versionName": "experimental-pr-63-run-289",
+  "versionCode": 100289,
+  "apkName": "NetSpeed-7.7-experimental.23.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-289/NetSpeed-7.7-experimental.23.apk",
   "apkSize": 22725263,
-  "sha256": "82be7f2f19faa55833d51c7705125a1677515b39f079cdd7ab7047489e958ad1",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-288",
+  "sha256": "9f9561fa746f98ba04d0e2b538aecea010c1de89ecae8fab5f951e7a77f2d1eb",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-289",
   "notes": [
-    "Improved: The live speed meter stays visible over ordinary fullscreen videos and games without intercepting touches.",
-    "Fixed: The meter remains inside the display when rotating or moving near a cutout, while screen-off sampling stays paused."
+    "Changed: Completed Android 8/8.1 compatibility verification for display cutouts; fullscreen meter and touch-through behavior are unchanged."
   ]
 }

@@ -1,17 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1537",
-  "versionName": "9.6-experimental.22",
-  "versionCode": 101537,
-  "apkName": "VREC-9.6-experimental.22.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1537/VREC-9.6-experimental.22.apk",
-  "apkSize": 22556201,
-  "sha256": "dee5dbb23acf0a305a2392b527790d6028f8ae19d7a508f0577b7c186b8c4921",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1537",
+  "tag": "experimental-pr-124-run-1538",
+  "versionName": "9.6-experimental.23",
+  "versionCode": 101538,
+  "apkName": "VREC-9.6-experimental.23.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1538/VREC-9.6-experimental.23.apk",
+  "apkSize": 22570813,
+  "sha256": "1056d2e6577b8d59cbc5ba437798515c2602f71e5cb1dfc40a759e53d8f0304a",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1538",
   "notes": [
-    "Added: A diagnostic can flag near-silence in the sampled parts of a recording preview.",
-    "Improved: The check requires decoded audio from all 72 preview windows, so missing windows alone cannot trigger a warning.",
-    "Changed: The diagnostic records a short status without names, recording metadata or audio samples."
+    "Improved: Ordinary controls use Android's system accent while dark app surfaces stay neutral.",
+    "Fixed: System bar icons remain readable when switching light and dark mode.",
+    "Improved: The shared update page displays concise release changes."
   ],
   "backends": [
     "adb",

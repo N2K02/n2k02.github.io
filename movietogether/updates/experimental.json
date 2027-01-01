@@ -1,16 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-209",
-  "versionName": "experimental-pr-46-run-209",
-  "versionCode": 100209,
-  "apkName": "MovieTogether-4.8-experimental.16.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-209/MovieTogether-4.8-experimental.16.apk",
-  "apkSize": 39513605,
-  "sha256": "be62a8add9bc7cd64d41b29caa988b71a57259d44effd34779189d0aac60e09b",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-209",
+  "tag": "experimental-pr-46-run-210",
+  "versionName": "experimental-pr-46-run-210",
+  "versionCode": 100210,
+  "apkName": "MovieTogether-4.8-experimental.17.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-210/MovieTogether-4.8-experimental.17.apk",
+  "apkSize": 39587333,
+  "sha256": "6fa1b4b273e6cdc7d6eefd6a3adc3b3a308b37d7cb102ca057c7763f47a9f4a4",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-210",
   "notes": [
-    "Changed: Watch-party playback and revision decisions now use the native Rust room engine.",
-    "Changed: Viewer synchronization, latency tracking and repeated-stall handling use bounded native state.",
-    "Improved: Release notes now describe only useful changes since the previous experimental build."
+    "Changed: Controls automatically use the Android system wallpaper accent colors.",
+    "Changed: Dark mode keeps charcoal panels and near-black backgrounds while using system accent colors.",
+    "Improved: Native Android controls follow the system accent on Android 12 and newer.",
+    "Added: Optional Shizuku updates when fully idle; active or pending playback and device sessions require manual installation."
   ]
 }

@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-296",
-  "versionName": "experimental-pr-59-run-296",
-  "versionCode": 100296,
-  "apkName": "BCam-7.3-experimental.21.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-296/BCam-7.3-experimental.21.apk",
-  "apkSize": 32183399,
-  "sha256": "0b91e0d962ff11986f61b88960ee5842cb6f72c225f09738d08d414f86d0949e",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-296",
+  "tag": "experimental-pr-59-run-298",
+  "versionName": "experimental-pr-59-run-298",
+  "versionCode": 100298,
+  "apkName": "BCam-7.3-experimental.22.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-298/BCam-7.3-experimental.22.apk",
+  "apkSize": 32257203,
+  "sha256": "2bd1b774838c4b094111e927e7d0e7b23594a812994cf7175c5dfcc4a46e3721",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-298",
   "notes": [
-    "Changed: Recording safety and automatic quality decisions now run through the Rust recorder engine.",
-    "Improved: Encoder bitrate and file size limits are calculated consistently by the same engine.",
-    "Fixed: Extreme storage and recording time values cannot overflow the recording limits."
+    "Changed: App controls and opaque Settings/Updates screens follow the system light, dark and accent colors.",
+    "Improved: Floating recording controls adapt their colors without interrupting capture or changing their position.",
+    "Improved: Recording-state indicators and floating action icons retain accessible contrast."
   ]
 }

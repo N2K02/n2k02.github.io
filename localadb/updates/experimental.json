@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-468",
-  "versionName": "experimental-pr-50-run-468",
-  "versionCode": 100503,
-  "apkName": "LocalAdb-4.9-experimental.17.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-468/LocalAdb-4.9-experimental.17.apk",
+  "tag": "experimental-pr-50-run-471",
+  "versionName": "experimental-pr-50-run-471",
+  "versionCode": 100504,
+  "apkName": "LocalAdb-4.9-experimental.18.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-471/LocalAdb-4.9-experimental.18.apk",
   "apkSize": 44379974,
-  "sha256": "bd908b82661438d1ca9d659c293533300722f39a8fecd7be7ad8419db700184a",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-468",
+  "sha256": "8f9bb1ac88400d7936b43e10c90ffc70adf1c66fe16d859c323cfd01be9c4ba8",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-471",
   "notes": [
+    "Expire advisory readbacks on Binder changes and reuse the existing short-lived dashboard cache",
+    "Keep lifecycle sentinel opcode invalid and exercise shell snapshot through JNI",
+    "Audit ten shell permissions on dashboard connection using existing Rust lifecycle and pinned Binder",
     "Simplify automatic APK installer to one primary action and contextual controls",
     "Prefer authorized Shizuku confirmation automatically and resume installation after permission approval",
     "Add Android Auto APK inspection, streamlined installation and host settings diagnostics",
     "Verify immutable APK identity and fresh install source; bound pending installer lifecycle",
     "Improve Android Auto assisted installer Binder compatibility and source diagnostics",
     "Keep boot report live and reconcile verified ADB-only recovery",
-    "Align main-tab navigation regression with remembered tab list",
-    "Capture minified-release navigation frame metrics in CI",
-    "Optimize page retention, dashboard scan reuse and animation layout",
-    "Reduce Compose main-thread ranking and dashboard package scan work"
+    "Align main-tab navigation regression with remembered tab list"
   ]
 }

@@ -1,16 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-251",
-  "versionName": "experimental-pr-58-run-251",
-  "versionCode": 100298,
-  "apkName": "PixelCast-7.2-experimental.18.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-251/PixelCast-7.2-experimental.18.apk",
-  "apkSize": 32876420,
-  "sha256": "a4d4f956934b9def5ace93c6dad86a106466143426ff8b7e009f5264336b6714",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-251",
+  "tag": "experimental-pr-58-run-252",
+  "versionName": "experimental-pr-58-run-252",
+  "versionCode": 100299,
+  "apkName": "PixelCast-7.2-experimental.19.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-252/PixelCast-7.2-experimental.19.apk",
+  "apkSize": 32950148,
+  "sha256": "a65457d1c4942c68f306526e3ef12ad448e7da4b0def225ebc4c0b0a44b29633",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-252",
   "notes": [
-    "Changed: TV playback, pause, stop, queue and recovery decisions now use the Rust session engine.",
-    "Changed: Paused-cast sleep coordination and playback resume decisions use bounded native logic.",
-    "Improved: UPnP response handling avoids repeated regular-expression processing."
+    "Changed: Controls automatically use the Android system wallpaper accent colors.",
+    "Changed: Dark mode keeps charcoal panels and near-black backgrounds while using system accent colors.",
+    "Improved: Native Android controls follow the system accent on Android 12 and newer.",
+    "Added: Optional Shizuku updates when fully idle; active or pending playback and device sessions require manual installation."
   ]
 }

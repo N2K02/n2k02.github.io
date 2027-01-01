@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-87-run-308",
-  "versionName": "experimental-pr-87-run-308",
-  "versionCode": 100308,
-  "apkName": "PBar-8.9-experimental.22.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-308/PBar-8.9-experimental.22.apk",
-  "apkSize": 22922013,
-  "sha256": "b196386257e22946b414696b00610e403554361941fc384f21df733acdb796f1",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-308",
+  "tag": "experimental-pr-87-run-310",
+  "versionName": "experimental-pr-87-run-310",
+  "versionCode": 100310,
+  "apkName": "PBar-8.9-experimental.23.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-310/PBar-8.9-experimental.23.apk",
+  "apkSize": 22991721,
+  "sha256": "f8a246899cd8a934c56613380b1bbbd208088e33bdf4bce4c0e7aa16f13a9c49",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-310",
   "notes": [
-    "Changed: Download ETA tracking, confidence checks and completion learning use one Rust session engine.",
-    "Improved: Progress tracking avoids allocating boxed speed values for repeated notifications.",
-    "Fixed: Extreme estimated finish times no longer overflow the saved deadline."
+    "Changed: Default progress overlays and the in-app preview use the same system accent colors.",
+    "Improved: Progress track and active marker use matching readable colors in the preview and overlay.",
+    "Changed: App controls and startup screens adapt to the system palette without changing personal progress colors."
   ]
 }

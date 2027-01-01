@@ -1,16 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-288",
-  "versionName": "experimental-pr-58-run-288",
-  "versionCode": 100333,
-  "apkName": "HFreebuds-7.9-experimental.17.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-288/HFreebuds-7.9-experimental.17.apk",
+  "tag": "experimental-pr-58-run-291",
+  "versionName": "experimental-pr-58-run-291",
+  "versionCode": 100334,
+  "apkName": "HFreebuds-7.9-experimental.18.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-291/HFreebuds-7.9-experimental.18.apk",
   "apkSize": 22905414,
-  "sha256": "a8fa730056116ed789ebe58b46556b55ac87892a4765ec38b8138bd3f728c886",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-288",
+  "sha256": "d9c0e1a18e73434bf0c36b19b4aa6a8b4d893cc09ddaca1cc60c1655622e00c7",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-291",
   "notes": [
-    "Improved: Native battery reports preserve unreported earbuds and charging state.",
-    "Improved: ANC and gesture reports retain signed options and distinguish missing values.",
-    "Improved: Smart Noise uses native decision logic while preserving manual choices and opt-in consent."
+    "Improved: Bluetooth diagnostics distinguish links that closed before receiving data, incomplete replies and read errors without exposing raw error details."
   ]
 }

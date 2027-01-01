@@ -1,16 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-472",
-  "versionName": "experimental-pr-65-run-472",
-  "versionCode": 100515,
-  "apkName": "MRadio-8.5-experimental.18.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-472/MRadio-8.5-experimental.18.apk",
-  "apkSize": 27729198,
-  "sha256": "3a2d2f27acbbfc591f62f889474577f148f4428c146d5594a934a5d7aa12826f",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-472",
+  "tag": "experimental-pr-65-run-473",
+  "versionName": "experimental-pr-65-run-473",
+  "versionCode": 100516,
+  "apkName": "MRadio-8.5-experimental.19.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-473/MRadio-8.5-experimental.19.apk",
+  "apkSize": 27798830,
+  "sha256": "8993d03ff5e8b2c2443b2190486c507f6fe9dba9347f5d3ce6467d3804518bbb",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-473",
   "notes": [
-    "Improved: Live radio checks whether to catch up after a temporary audio interruption ends.",
-    "Fixed: Switching stations or pausing clears pending focus recovery.",
-    "Improved: The player checks for another interruption before restarting a live stream."
+    "Improved: Ordinary interface controls use Android's system accent with neutral dark surfaces.",
+    "Fixed: System bar icons stay readable when switching light and dark mode.",
+    "Improved: Radio widget follows the current Android light, dark and accent colors.",
+    "Improved: The shared update page displays concise release changes."
   ]
 }
