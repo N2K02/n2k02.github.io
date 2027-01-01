@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-470",
-  "versionName": "experimental-pr-69-run-470",
-  "versionCode": 100470,
-  "apkName": "SpeedTester-11.1-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-470/SpeedTester-11.1-experimental.15.apk",
+  "tag": "experimental-pr-69-run-471",
+  "versionName": "experimental-pr-69-run-471",
+  "versionCode": 100471,
+  "apkName": "SpeedTester-11.1-experimental.16.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-471/SpeedTester-11.1-experimental.16.apk",
   "apkSize": 5002662,
-  "sha256": "03efd9de2a136ed52bd85f915529485098bc9b0eb6206e3aa4320a497a2998bf",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-470",
+  "sha256": "b14c95f9d2b5e1914756a5a18c8afeeec6220ace481eadda19e73364b23d1423",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-471",
   "notes": [
+    "Neutral dark diagnostic surfaces and verified Rust updater",
     "Navigate actual result history card across responsive scroll layouts",
     "Move bounded historical insight aggregation to Rust",
     "Preserve dashboard navigation on Activity recreation",
@@ -17,7 +18,6 @@
     "Batch Wi-Fi spectral survey in Rust and avoid duplicate recomputation",
     "Move TCP quality and overall HTTPS scoring into bounded Rust kernel",
     "build: pin verified ARNE successor updater and ordinary NetworkCore",
-    "feat: Rust adaptive ramp, shared upload ceiling and exact updater release guard",
-    "feat: pin verified ARNE experimental updater and exact NetworkCore artifact"
+    "feat: Rust adaptive ramp, shared upload ceiling and exact updater release guard"
   ]
 }

@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-74-run-1236",
-  "versionName": "experimental-pr-74-run-1236",
-  "versionCode": 101236,
-  "apkName": "AAYoutube-10.5-experimental.18.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1236/AAYoutube-10.5-experimental.18.apk",
+  "tag": "experimental-pr-74-run-1239",
+  "versionName": "experimental-pr-74-run-1239",
+  "versionCode": 101239,
+  "apkName": "AAYoutube-10.5-experimental.20.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-pr-74-run-1239/AAYoutube-10.5-experimental.20.apk",
   "apkSize": 26673766,
-  "sha256": "babeb5fc7f5f4bb9ffc230471df08903a647eae5a0d0218cea5f66395257a785",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1236",
+  "sha256": "f241c5ec2fbd28c1e0ecf752592a9d4794f1780c9be16c0491255029e0097b44",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-pr-74-run-1239",
   "notes": [
+    "Deliver stale synthetic frame callbacks once, matching WebView semantics",
+    "Extend recovery source contract to cover defer, hold and guarded automatic play",
+    "Fix uncertain playback recovery holds and fresh HD picture return",
     "Verify intentional Pause across extracted native and managed state decoders",
     "Parse bounded canonical player state metadata in Rust",
     "Select actual mobile quality row without overscrolling grouped settings",
     "Guard existing installer guidance in grouped settings layout",
     "Group app settings and adopt verified Rust updater metadata",
     "Refresh phone system bar contrast during live theme changes",
-    "Modernize native settings and About with verified shared dashboard theme",
-    "Move smart playback decisions and return learning to bounded Rust",
-    "Move adaptive playback pressure and recovery policy into Rust",
-    "Pin verified successor updater and NetworkCore experimental graph"
+    "Modernize native settings and About with verified shared dashboard theme"
   ]
 }
