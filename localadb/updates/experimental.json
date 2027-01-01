@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-463",
-  "versionName": "experimental-pr-50-run-463",
-  "versionCode": 100501,
-  "apkName": "LocalAdb-4.9-experimental.15.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-463/LocalAdb-4.9-experimental.15.apk",
-  "apkSize": 44363590,
-  "sha256": "92431b089d2a93b0834e5fc74d04e2964fbb2962c68b9aebf7b644cca1cf555d",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-463",
+  "tag": "experimental-pr-50-run-467",
+  "versionName": "experimental-pr-50-run-467",
+  "versionCode": 100502,
+  "apkName": "LocalAdb-4.9-experimental.16.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-467/LocalAdb-4.9-experimental.16.apk",
+  "apkSize": 44379974,
+  "sha256": "4b6697be69889bae3ee139db364428c009ead4f58416c0dc994f00597e803c63",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-467",
   "notes": [
+    "Prefer authorized Shizuku confirmation automatically and resume installation after permission approval",
+    "Add Android Auto APK inspection, streamlined installation and host settings diagnostics",
+    "Verify immutable APK identity and fresh install source; bound pending installer lifecycle",
+    "Improve Android Auto assisted installer Binder compatibility and source diagnostics",
     "Keep boot report live and reconcile verified ADB-only recovery",
     "Align main-tab navigation regression with remembered tab list",
     "Capture minified-release navigation frame metrics in CI",
     "Optimize page retention, dashboard scan reuse and animation layout",
     "Reduce Compose main-thread ranking and dashboard package scan work",
-    "Hide redundant ADB onboarding and make Home installer actions state-aware",
-    "Fix live emulator test navigation for redesigned Shizuku dashboard",
-    "Match approved LocalADB dashboard mockup with dark palette and compact live cards",
-    "Modernize LocalAdb dashboard, controls and settings with adaptive Material 3 colors",
-    "Move offline command suggestion ranking into bounded Rust kernel"
+    "Hide redundant ADB onboarding and make Home installer actions state-aware"
   ]
 }
