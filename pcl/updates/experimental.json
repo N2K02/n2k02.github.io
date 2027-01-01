@@ -1,18 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-683",
-  "versionName": "experimental-pr-100-run-683",
-  "versionCode": 100683,
-  "apkName": "PCL-8.7-experimental.20.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-683/PCL-8.7-experimental.20.apk",
+  "tag": "experimental-pr-100-run-685",
+  "versionName": "experimental-pr-100-run-685",
+  "versionCode": 100685,
+  "apkName": "PCL-8.7-experimental.21.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-685/PCL-8.7-experimental.21.apk",
   "apkSize": 22986013,
-  "sha256": "9ca9854fa2444dda959853862cf2a32a4d9ad4c4776b590ede8078ed8080bf90",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-683",
+  "sha256": "9ed4a21b83b9a7383df2e8926293de86c7fa0b1aa3566d41b0021ee0a692db18",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-685",
   "notes": [
-    "Changed: Controls automatically use the Android system wallpaper accent colors.",
-    "Changed: Dark mode keeps charcoal panels and near-black backgrounds while using system accent colors.",
-    "Improved: Native Android controls follow the system accent on Android 12 and newer.",
-    "Fixed: Dashboard call controls keep clear answer, reject and hang-up colors with readable labels.",
-    "Improved: Updated shared updater; installation remains manual while call/link activity is protected."
+    "Changed: Call authorization decisions use the native Rust engine when available.",
+    "Changed: Remote call ownership and acknowledgement timing use the same native policy.",
+    "Changed: Call waiting and ambiguous-call safeguards use native state decisions with the existing fallback."
   ]
 }

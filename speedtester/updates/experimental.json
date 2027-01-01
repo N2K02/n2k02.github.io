@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-477",
-  "versionName": "experimental-pr-69-run-477",
-  "versionCode": 100477,
-  "apkName": "SpeedTester-11.1-experimental.18.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-477/SpeedTester-11.1-experimental.18.apk",
+  "tag": "experimental-pr-69-run-478",
+  "versionName": "experimental-pr-69-run-478",
+  "versionCode": 100478,
+  "apkName": "SpeedTester-11.1-experimental.19.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-478/SpeedTester-11.1-experimental.19.apk",
   "apkSize": 5086727,
-  "sha256": "359d6ba453b5eec54fa1ea7e11b339d594c86877ea8277133549d7fa96e08a1c",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-477",
+  "sha256": "e9f54470a2e676ed259e594b0598aa172bef2b6964441defdd306afb118bf42d",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-478",
   "notes": [
-    "Improved: Controls and selection colors follow Android's current system theme, with neutral dark panels.",
-    "Added: Optional verified Shizuku automatic updates when the app is not in use; pending and active tests require manual updates."
+    "Improved: Update status cards now use neutral surfaces while action buttons follow Android’s system accent."
   ]
 }

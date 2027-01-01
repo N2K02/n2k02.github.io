@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-299",
-  "versionName": "experimental-pr-59-run-299",
-  "versionCode": 100299,
-  "apkName": "BCam-7.3-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-299/BCam-7.3-experimental.23.apk",
+  "tag": "experimental-pr-59-run-300",
+  "versionName": "experimental-pr-59-run-300",
+  "versionCode": 100300,
+  "apkName": "BCam-7.3-experimental.24.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-300/BCam-7.3-experimental.24.apk",
   "apkSize": 32257203,
-  "sha256": "918dfab6edb50300de91ba236f6900a7472a8bf3e3e00740b6c622e7b9dcc856",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-299",
+  "sha256": "2621c4f1958a4e079d8f4b7c60a302db3eb1c5bfb8879d9d7a3ee7b54e07050b",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-300",
   "notes": [
-    "Changed: App controls and opaque Settings/Updates screens follow the system light, dark and accent colors.",
-    "Improved: Floating recording controls adapt their colors without interrupting capture or changing their position.",
-    "Improved: Recording-state indicators and floating action icons retain accessible contrast."
+    "Improved: Update status cards keep neutral backgrounds when checking, available, current or awaiting installation.",
+    "Improved: Error details use a neutral panel instead of a large colored warning background.",
+    "Improved: Status icons keep meaningful system accents while the text uses readable theme-matched colors."
   ]
 }

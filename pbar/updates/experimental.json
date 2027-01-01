@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-87-run-311",
-  "versionName": "experimental-pr-87-run-311",
-  "versionCode": 100311,
-  "apkName": "PBar-8.9-experimental.24.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-311/PBar-8.9-experimental.24.apk",
+  "tag": "experimental-pr-87-run-312",
+  "versionName": "experimental-pr-87-run-312",
+  "versionCode": 100312,
+  "apkName": "PBar-8.9-experimental.25.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-312/PBar-8.9-experimental.25.apk",
   "apkSize": 22991721,
-  "sha256": "519af2c50895d42c360dafb0c9aa629222885c5d26dedc92b89d56e3191a55d9",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-311",
+  "sha256": "ca479270bda710d6ce2e62528f6aceb57bf05bf8ff518c846fd83d540d71e91a",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-312",
   "notes": [
-    "Changed: Default progress overlays and the in-app preview use the same system accent colors.",
-    "Improved: Progress track and active marker use matching readable colors in the preview and overlay.",
-    "Changed: App controls and startup screens adapt to the system palette without changing personal progress colors."
+    "Improved: Update status cards keep neutral backgrounds when checking, available, current or awaiting installation.",
+    "Improved: Error details use a neutral panel instead of a large colored warning background.",
+    "Improved: Status icons keep meaningful system accents while the text uses readable theme-matched colors."
   ]
 }

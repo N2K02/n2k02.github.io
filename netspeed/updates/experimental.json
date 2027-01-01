@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-290",
-  "versionName": "experimental-pr-63-run-290",
-  "versionCode": 100290,
-  "apkName": "NetSpeed-7.7-experimental.24.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-290/NetSpeed-7.7-experimental.24.apk",
+  "tag": "experimental-pr-63-run-291",
+  "versionName": "experimental-pr-63-run-291",
+  "versionCode": 100291,
+  "apkName": "NetSpeed-7.7-experimental.25.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-291/NetSpeed-7.7-experimental.25.apk",
   "apkSize": 22794895,
-  "sha256": "a1b650120c122e6a02880bd2a5cee4e7685b7293dbd262c7a4198b421aba5447",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-290",
+  "sha256": "233a8a9aad7392ea2dd7b16a2b498fe0d7bf9ba932854cf39696e13b3a89ab30",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-291",
   "notes": [
-    "Improved: Android system accent and selected-state colors adapt to the current theme, with neutral dark cards and unchanged customizable floating meter.",
-    "Added: Optional verified Shizuku automatic updates only when NetSpeed's meter, service and pending work are stopped."
+    "Improved: Update status cards now use neutral surfaces while action buttons follow Android’s system accent."
   ]
 }
