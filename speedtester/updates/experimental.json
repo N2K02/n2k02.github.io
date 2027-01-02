@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-488",
-  "versionName": "experimental-pr-69-run-488",
-  "versionCode": 100488,
-  "apkName": "SpeedTester-11.1-experimental.26.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-488/SpeedTester-11.1-experimental.26.apk",
+  "tag": "experimental-pr-69-run-489",
+  "versionName": "experimental-pr-69-run-489",
+  "versionCode": 100489,
+  "apkName": "SpeedTester-11.1-experimental.27.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-489/SpeedTester-11.1-experimental.27.apk",
   "apkSize": 5041326,
-  "sha256": "4bad623d789718bdf3e865bd730ccde93caf19c0a50a8541120f9cb2be617dff",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-488",
+  "sha256": "c64fe41c6ed1c9d6a1c655f6d966f514be0b198412acd57f86e19bf72d62f3fe",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-489",
   "notes": [
-    "Improved: Shared Rust networking and manual updater now use the latest verified measurement-ledger release.",
-    "Added: Exact artifact and dependency pin checks retain regression coverage for retired versions."
+    "Improved: Rust latency analysis validates samples in one pass.",
+    "Improved: Jitter sums use exact bounded integer accumulation before conversion."
   ]
 }
