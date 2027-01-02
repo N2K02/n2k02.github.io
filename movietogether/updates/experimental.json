@@ -1,19 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-220",
-  "versionName": "experimental-pr-46-run-220",
-  "versionCode": 100220,
-  "apkName": "MovieTogether-4.8-experimental.24.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-220/MovieTogether-4.8-experimental.24.apk",
+  "tag": "experimental-pr-46-run-221",
+  "versionName": "experimental-pr-46-run-221",
+  "versionCode": 100221,
+  "apkName": "MovieTogether-4.8-experimental.25.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-221/MovieTogether-4.8-experimental.25.apk",
   "apkSize": 39509246,
-  "sha256": "eec747392b56d33b7943b02c59d7d7b6e86b414bb0cfdb4ac3e39d2830dde32b",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-220",
+  "sha256": "04274b7a877d0b268243ead6d5d4f3e7d6903ff02e2bf0a0cf28613d35715cf4",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-221",
   "notes": [
-    "Improved: Rust speech PCM bypasses redundant averaging of target-rate mono samples while preserving streaming lookahead.",
-    "Changed: Controls automatically use the Android system wallpaper accent colors.",
-    "Changed: Dark mode keeps charcoal panels and near-black backgrounds while using system accent colors.",
-    "Improved: Native Android controls follow the system accent on Android 12 and newer.",
-    "Changed: Updated verified Rust networking; app updates are manual-only, with active playback and pending sessions protected.",
-    "Improved: Update status cards remain neutral charcoal in dark mode; the main Download action follows the system accent."
+    "Fixed: APK release metadata uses the verified installer format.",
+    "Improved: Automatic update verification recognizes the published build commit.",
+    "Added: Regression coverage for release metadata compatibility."
   ]
 }

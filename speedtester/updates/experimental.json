@@ -1,15 +1,14 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-489",
-  "versionName": "experimental-pr-69-run-489",
-  "versionCode": 100489,
-  "apkName": "SpeedTester-11.1-experimental.27.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-489/SpeedTester-11.1-experimental.27.apk",
+  "tag": "experimental-pr-69-run-490",
+  "versionName": "experimental-pr-69-run-490",
+  "versionCode": 100490,
+  "apkName": "SpeedTester-11.1-experimental.28.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-490/SpeedTester-11.1-experimental.28.apk",
   "apkSize": 5041326,
-  "sha256": "c64fe41c6ed1c9d6a1c655f6d966f514be0b198412acd57f86e19bf72d62f3fe",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-489",
+  "sha256": "20a2749f2e138f16faad27cfa2ce0000e7b1e7da38467b06db6d219e35445539",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-490",
   "notes": [
-    "Improved: Rust latency analysis validates samples in one pass.",
-    "Improved: Jitter sums use exact bounded integer accumulation before conversion."
+    "Fixed: Automatic APK installation recognizes the published build commit."
   ]
 }
