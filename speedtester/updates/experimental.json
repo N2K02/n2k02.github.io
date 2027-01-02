@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-483",
-  "versionName": "experimental-pr-69-run-483",
-  "versionCode": 100483,
-  "apkName": "SpeedTester-11.1-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-483/SpeedTester-11.1-experimental.23.apk",
+  "tag": "experimental-pr-69-run-484",
+  "versionName": "experimental-pr-69-run-484",
+  "versionCode": 100484,
+  "apkName": "SpeedTester-11.1-experimental.24.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-484/SpeedTester-11.1-experimental.24.apk",
   "apkSize": 5094574,
-  "sha256": "cfec7f6a2066cc0b96df41486405a5ef4a320cab59ca1ee25317772fcd45aa65",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-483",
+  "sha256": "4295bf42f7998d8067165d98a43b8ac5f522b15585e3e58264c0c80612f99ebf",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-484",
   "notes": [
-    "Changed: Verified manual-only updater and hardened full Rust NetworkCore; active speed tests and pending requests still block manual installation."
+    "Improved: Rust rolling speed gauge validates a proposed sample before compacting retained samples directly, without a second temporary buffer.",
+    "Added: Regression tests for exact gauge rates, state, clock bounds and rejected samples."
   ]
 }
