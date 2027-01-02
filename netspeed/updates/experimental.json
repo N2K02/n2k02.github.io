@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-304",
-  "versionName": "experimental-pr-63-run-304",
-  "versionCode": 100304,
-  "apkName": "NetSpeed-7.7-experimental.32.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-304/NetSpeed-7.7-experimental.32.apk",
+  "tag": "experimental-pr-63-run-305",
+  "versionName": "experimental-pr-63-run-305",
+  "versionCode": 100305,
+  "apkName": "NetSpeed-7.7-experimental.33.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-305/NetSpeed-7.7-experimental.33.apk",
   "apkSize": 22700342,
-  "sha256": "2ee6b363630f51bbcc34dc8207b01a224669356d0d7e795ba034df46e9f998e1",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-304",
+  "sha256": "af0c7b2374df73d9cc37ee7803ab3dc94bd9d48a6a76d75f9e9c58ae5e571d2f",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-305",
   "notes": [
-    "Improved: Rust usage ranking filters inactive and ignored UID rows before sorting.",
-    "Added: Sparse counter and invalid-row regression tests."
+    "Improved: Rust raw Android usage compaction skips inactive and ignored buckets before writing the ranking buffer, while validating every bucket.",
+    "Added: Sparse 8192-bucket parity and invalid ignored-bucket regression tests."
   ]
 }

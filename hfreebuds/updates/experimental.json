@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-305",
-  "versionName": "experimental-pr-58-run-305",
-  "versionCode": 100343,
-  "apkName": "HFreebuds-7.9-experimental.27.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-305/HFreebuds-7.9-experimental.27.apk",
+  "tag": "experimental-pr-58-run-306",
+  "versionName": "experimental-pr-58-run-306",
+  "versionCode": 100344,
+  "apkName": "HFreebuds-7.9-experimental.28.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-306/HFreebuds-7.9-experimental.28.apk",
   "apkSize": 3351108,
-  "sha256": "480ca76fe93831c0fbf8fb3d92a49847809f5c37a271b51e57597bddb7a56d13",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-305",
+  "sha256": "a1bd72cd16041c314b24e1d90bb8490fb5b3044c2a40c12dd65fcb0663207023",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-306",
   "notes": [
-    "Improved: Rust Bluetooth resynchronization consumes already CRC-verified recovery frames without a second CRC pass.",
-    "Added: Regression tests for fragmented, noisy and malformed receive streams."
+    "Improved: Rust diagnostic chirp directly clears fully silent audio blocks without per-sample phase and channel work.",
+    "Added: Exact PCM parity tests around silent boundaries and period wrap."
   ]
 }
