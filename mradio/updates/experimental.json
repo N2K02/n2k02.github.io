@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-492",
-  "versionName": "experimental-pr-65-run-492",
-  "versionCode": 100532,
-  "apkName": "MRadio-8.5-experimental.35.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-492/MRadio-8.5-experimental.35.apk",
+  "tag": "experimental-pr-65-run-494",
+  "versionName": "experimental-pr-65-run-494",
+  "versionCode": 100533,
+  "apkName": "MRadio-8.5-experimental.36.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-494/MRadio-8.5-experimental.36.apk",
   "apkSize": 27700181,
-  "sha256": "eecdcd842af8ae63bbd3e88f687dea32b8e7469b0b0bb58e58775af56a3743dc",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-492",
+  "sha256": "39d1a4ce344bd84d8a72d63939f984a04c50c7fb45697cf1335fee690b060036",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-494",
   "notes": [
-    "Improved: Rust station directory identifies supported metadata fields without repeatedly scanning the field catalog.",
-    "Improved: Preserve exact field matching and fallback behavior for unknown or malformed metadata.",
-    "Added: Exhaustive single-code-unit field mutation tests and existing full projection parity checks."
+    "Improved: Rust station learning counts retained stations and tracks the weakest candidate in one pass.",
+    "Added: Exact previous-reference tests for fading, ties, invalid input and full capacity.",
+    "Improved: Remove the separate weakest-station scan while preserving station ordering."
   ]
 }

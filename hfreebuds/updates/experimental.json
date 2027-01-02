@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-310",
-  "versionName": "experimental-pr-58-run-310",
-  "versionCode": 100346,
-  "apkName": "HFreebuds-7.9-experimental.30.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-310/HFreebuds-7.9-experimental.30.apk",
+  "tag": "experimental-pr-58-run-313",
+  "versionName": "experimental-pr-58-run-313",
+  "versionCode": 100348,
+  "apkName": "HFreebuds-7.9-experimental.32.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-313/HFreebuds-7.9-experimental.32.apk",
   "apkSize": 3322436,
-  "sha256": "9f46408d9a3303a5d4ed69662752a6fb4c0f27c36720f0e9f6f925643c87bbdf",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-310",
+  "sha256": "302c93daebe31d073e3740e41c2ccbd8b9b30ac4c9d6b85020ad9f2c0e1499bf",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-313",
   "notes": [
-    "Improved: Rust Bluetooth frame scanning reuses validated frame lengths instead of decoding the header again.",
-    "Improved: Command-only packets bypass unnecessary TLV indexing while preserving packet boundaries and CRC validation."
+    "Improved: Native earbud profile matching validates and normalizes ASCII names in one pass.",
+    "Improved: Preserve longest-match ordering and managed fallback for unsupported names.",
+    "Added: Reference parity tests across name lengths and malformed Unicode or profile keys."
   ]
 }

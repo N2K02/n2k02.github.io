@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-490",
-  "versionName": "experimental-pr-69-run-490",
-  "versionCode": 100490,
-  "apkName": "SpeedTester-11.1-experimental.28.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-490/SpeedTester-11.1-experimental.28.apk",
-  "apkSize": 5041326,
-  "sha256": "20a2749f2e138f16faad27cfa2ce0000e7b1e7da38467b06db6d219e35445539",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-490",
+  "tag": "experimental-pr-69-run-492",
+  "versionName": "experimental-pr-69-run-492",
+  "versionCode": 100492,
+  "apkName": "SpeedTester-11.1-experimental.30.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-492/SpeedTester-11.1-experimental.30.apk",
+  "apkSize": 5045422,
+  "sha256": "abf5be2c4182667c37bf26c733a479bcbf65d377773e82e56ac6ef31827ea9c0",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-492",
   "notes": [
-    "Fixed: Automatic APK installation recognizes the published build commit."
+    "Improved: Native historical speed analysis shares one fixed time-of-day sample buffer.",
+    "Improved: Remove 160 bytes of redundant sample storage while keeping the same median-based diagnostics.",
+    "Added: Previous-reference parity tests across all history sizes and missing values."
   ]
 }

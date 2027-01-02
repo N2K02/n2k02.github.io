@@ -1,21 +1,21 @@
 {
   "channel": "experimental",
-  "tag": "experimental-gecko-pr-74-run-1343",
-  "versionName": "experimental-gecko-pr-74-run-1343",
-  "versionCode": 101343,
-  "apkName": "AAYoutube-gecko-10.5-experimental.47.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-gecko-pr-74-run-1343/AAYoutube-gecko-10.5-experimental.47.apk",
-  "apkSize": 95889566,
-  "sha256": "113c6303180acf20a352826d1838055a2a125716116d4f1894b81b56e81330c6",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-gecko-pr-74-run-1343",
+  "tag": "experimental-gecko-pr-74-run-1349",
+  "versionName": "experimental-gecko-pr-74-run-1349",
+  "versionCode": 101349,
+  "apkName": "AAYoutube-gecko-10.5-experimental.49.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-gecko-pr-74-run-1349/AAYoutube-gecko-10.5-experimental.49.apk",
+  "apkSize": 95893662,
+  "sha256": "39283ae70d91ea95ae39648b8444dc1ff5477444f0c4c0c2d3449141309751fe",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-gecko-pr-74-run-1349",
   "notes": [
     "Added: Drag the lyrics overlay anywhere on the screen; its place is remembered.",
-    "Fixed: The mini player and picture-in-picture keep playing when YouTube pauses its small player.",
+    "Fixed: The mini player and picture-in-picture keep playing. Tap the mini player to expand it, drag it to move it.",
+    "Added: Playback stops for calls and other players, and comes back after a call.",
+    "Fixed: The video comes back at the same place when Android closes the page to free memory.",
+    "Changed: Auto quality ends at 1080p on the phone, so the sound no longer waits for a 4K stream.",
     "Added: Swipe down on the playing video to open the in-app miniplayer.",
     "Improved: Experimental primary-session continuity during background playback and picture-in-picture.",
-    "Added: Simple Info dashboard with application, device, library and feature details.",
-    "Added: Playback statistics and measured RAM, CPU, network, battery and video frame information.",
-    "Added: Gecko versus WebView comparison and detailed playback diagnostics.",
-    "Fixed: Gecko background visibility compatibility, foreground grace and duplicate audio-focus handling."
+    "Added: Info dashboard with playback statistics, device measurements, WebView comparison and diagnostics."
   ]
 }
