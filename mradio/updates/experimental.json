@@ -1,20 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-489",
-  "versionName": "experimental-pr-65-run-489",
-  "versionCode": 100530,
-  "apkName": "MRadio-8.5-experimental.33.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-489/MRadio-8.5-experimental.33.apk",
+  "tag": "experimental-pr-65-run-491",
+  "versionName": "experimental-pr-65-run-491",
+  "versionCode": 100531,
+  "apkName": "MRadio-8.5-experimental.34.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-491/MRadio-8.5-experimental.34.apk",
   "apkSize": 27700181,
-  "sha256": "65f53e0ef1f3771c63cd294e493fa05fa13acd80b9bfcb76433d0ce4fe0d0f0f",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-489",
+  "sha256": "9770805794753c167c84e18a25bc821ca5f227211abe79a58c46af29486b4267",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-491",
   "notes": [
-    "Improved: Rust station-tag filtering rejects mismatched prefixes before scanning trailing whitespace, with exhaustive trimmed-tag parity tests.",
-    "Improved: Rust station-directory projection uses its known-field bitmask to detect repeated fields, avoiding redundant key comparisons while keeping unknown-field validation.",
-    "Improved: Latest verified manual-only updater and full Rust measurement-ledger NetworkCore preserve live radio buffering and recovery, without obsolete updater JNI.",
-    "Improved: Rust audio gain selects the PCM format once per block, preserving bit-exact output and bypass behavior.",
-    "Improved: Rust validates station directory records and returns fixed scalar field offsets and integer values directly.",
-    "Changed: Station selection no longer reconstructs and reparses JSON objects on the supported native path.",
-    "Added: Regression tests for escaped text, missing fields, integer limits and noncanonical fallback."
+    "Improved: Rust listening recommendations reuse the three neighboring hour indices across stations.",
+    "Improved: Station scoring preserves existing weekday/weekend weighting and tie ordering.",
+    "Added: Exact prediction parity tests cover all hours, eligibility and invalid input."
   ]
 }

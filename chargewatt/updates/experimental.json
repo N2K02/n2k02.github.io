@@ -1,18 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-33-run-206",
-  "versionName": "experimental-pr-33-run-206",
-  "versionCode": 100206,
-  "apkName": "ChargeWatt-3.5-experimental.21.apk",
-  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-206/ChargeWatt-3.5-experimental.21.apk",
+  "tag": "experimental-pr-33-run-207",
+  "versionName": "experimental-pr-33-run-207",
+  "versionCode": 100207,
+  "apkName": "ChargeWatt-3.5-experimental.22.apk",
+  "apkUrl": "https://github.com/N2K02/ChargeWatt/releases/download/experimental-pr-33-run-207/ChargeWatt-3.5-experimental.22.apk",
   "apkSize": 2800010,
-  "sha256": "cc4ad013b5f3f1f64597f026377af6070042707c98554193d60c8b2d515473c9",
-  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-206",
+  "sha256": "716d1950dc5b233a848a373d512be759142f13e058571993fcf66cee1f3e6db4",
+  "pageUrl": "https://github.com/N2K02/ChargeWatt/releases/tag/experimental-pr-33-run-207",
   "notes": [
-    "Improved: Verified lightweight Rust update networking replaces the full network engine and obsolete automatic updater code.",
-    "Changed: App controls and selected navigation use shared system accent colors.",
-    "Added: System widget appearance follows the phone by default when no style has been selected.",
-    "Improved: The default widget adapts its colors without changing the chosen Dark, Transparent or Compact styles.",
-    "Improved: Update status and error panels use neutral surfaces with readable system-colored controls."
+    "Improved: Rust widget comparisons reject current and power unit changes before rounding work.",
+    "Improved: Voltage and temperature comparisons run only when the primary reading can still be reused.",
+    "Added: Regression tests for unit boundaries, missing readings and small changes."
   ]
 }

@@ -1,21 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-711",
-  "versionName": "experimental-pr-100-run-711",
-  "versionCode": 100711,
-  "apkName": "PCL-8.7-experimental.36.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-711/PCL-8.7-experimental.36.apk",
+  "tag": "experimental-pr-100-run-712",
+  "versionName": "experimental-pr-100-run-712",
+  "versionCode": 100712,
+  "apkName": "PCL-8.7-experimental.37.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-712/PCL-8.7-experimental.37.apk",
   "apkSize": 26699742,
-  "sha256": "755c4fd4a9c59ee48aaa9755bb6d2a852f0208645c847601bc2b30604ce64d82",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-711",
+  "sha256": "227a646c151f83397583d1d10f3e380d59d7f4aedbc810749029a9e0f60e838e",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-712",
   "notes": [
-    "Improved: Rust echo adaptation measures RMS only, and frozen adaptation skips unused reference power calculations; bit-exact regression coverage retained.",
-    "Improved: Fixed-size Rust voice jitter queue removes per-packet tree allocation and preserves adaptive playout and packet ordering.",
-    "Improved: Latest verified lightweight Rust NetworkCore and manual-only updater; PCL retains independent voice, Bluetooth and call-safety features.",
-    "Improved: Rust voice echo processing traverses the ring directly and avoids unused level calculations when no aligned reference is available.",
-    "Improved: Native contact offset parsing stops as soon as its allocated output capacity is exhausted.",
-    "Improved: Advanced call snapshots decode and validate in the Rust wire engine.",
-    "Fixed: Invalid, ambiguous or overflowing call identifiers and duplicate records fail closed.",
-    "Added: Regression tests for canonical snapshots, malformed records and numeric boundaries."
+    "Improved: Rust echo adaptation calculates bounded PCM16 energy with exact integer accumulation.",
+    "Improved: Voice RMS normalization happens once per frame rather than once per sample.",
+    "Added: Bit-exact regression tests for full-scale samples, partial frames and the larger-input fallback."
   ]
 }

@@ -1,19 +1,20 @@
 {
   "channel": "experimental",
-  "tag": "experimental-gecko-pr-74-run-1331",
-  "versionName": "experimental-gecko-pr-74-run-1331",
-  "versionCode": 101331,
-  "apkName": "AAYoutube-gecko-10.5-experimental.42.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-gecko-pr-74-run-1331/AAYoutube-gecko-10.5-experimental.42.apk",
-  "apkSize": 95864912,
-  "sha256": "6eb32e0925e13097d239a0f458ed1a09de40a9d27b47ba312c2f1a84c965351a",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-gecko-pr-74-run-1331",
+  "tag": "experimental-gecko-pr-74-run-1338",
+  "versionName": "experimental-gecko-pr-74-run-1338",
+  "versionCode": 101338,
+  "apkName": "AAYoutube-gecko-10.5-experimental.44.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-gecko-pr-74-run-1338/AAYoutube-gecko-10.5-experimental.44.apk",
+  "apkSize": 95885470,
+  "sha256": "1bb1034011b9b3a138c132d58dc6a33f8e47798968b2f3246a6b3956a5219f50",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-gecko-pr-74-run-1338",
   "notes": [
-    "Fixed: Gecko PiP lifecycle, rendering stability and media notification controls.",
-    "Added: Browser cache, cookie clearing and local YouTube sign-out controls.",
-    "Improved: Gecko video-only PiP layout and continuity of a single playback session.",
-    "Improved: Floating Home restores the app mini player over a temporary browse-only Gecko surface, keeping the existing playback session.",
-    "Improved: Explicit hardware video decoding preference and low-memory detection.",
-    "Added: Android Auto Gecko media and video integration."
+    "Added: Swipe down on the playing video to open the in-app miniplayer.",
+    "Improved: Keep the original Gecko session active during picture-in-picture transitions.",
+    "Added: Simple Info dashboard with application, device, library and feature details.",
+    "Added: Local playback time, screen-off listening, Android Auto and Music site statistics.",
+    "Added: Measured RAM, CPU, network, battery and video frame information where supported.",
+    "Added: Gecko versus WebView comparison and detailed playback diagnostics.",
+    "Fixed: Gecko background visibility compatibility, foreground grace and duplicate audio-focus handling."
   ]
 }

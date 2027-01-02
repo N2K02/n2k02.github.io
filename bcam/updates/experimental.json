@@ -1,18 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-305",
-  "versionName": "experimental-pr-59-run-305",
-  "versionCode": 100305,
-  "apkName": "BCam-7.3-experimental.29.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-305/BCam-7.3-experimental.29.apk",
-  "apkSize": 31986599,
-  "sha256": "bb05e3f31326d6e0b610dd50345a581c4e59248ea69940d292a3e88e1e942de6",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-305",
+  "tag": "experimental-pr-59-run-306",
+  "versionName": "experimental-pr-59-run-306",
+  "versionCode": 100306,
+  "apkName": "BCam-7.3-experimental.30.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-306/BCam-7.3-experimental.30.apk",
+  "apkSize": 31990695,
+  "sha256": "2617321b00a6a4ce6333e2766d60d101faecda307da6c759aff2e019e1b2cde2",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-306",
   "notes": [
-    "Improved: Lightweight Rust networking and manual-only updater reduce unnecessary networking and installation code in the camera app.",
-    "Improved: Rust video recognition reuses the frame score table and clears only detected classes, preserving stable ranking.",
-    "Improved: Update status cards keep neutral backgrounds when checking, available, current or awaiting installation.",
-    "Improved: Error details use a neutral panel instead of a large colored warning background.",
-    "Improved: Status icons keep meaningful system accents while the text uses readable theme-matched colors."
+    "Improved: Rust image packing calculates brightness once per 16-pixel block.",
+    "Improved: RGB and padded RGBA recognition preserve exact pixel order and opacity validation.",
+    "Added: Regression coverage for sampled brightness, row padding and nonopaque pixels."
   ]
 }
