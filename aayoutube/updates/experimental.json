@@ -1,16 +1,18 @@
 {
   "channel": "experimental",
-  "tag": "experimental-gecko-pr-74-run-1314",
-  "versionName": "experimental-gecko-pr-74-run-1314",
-  "versionCode": 101314,
-  "apkName": "AAYoutube-gecko-10.5-experimental.38.apk",
-  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-gecko-pr-74-run-1314/AAYoutube-gecko-10.5-experimental.38.apk",
-  "apkSize": 95675184,
-  "sha256": "5afca6665f5511b9af20ccabbdf1c58276c3e66cc9541131649ccdf80864254e",
-  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-gecko-pr-74-run-1314",
+  "tag": "experimental-gecko-pr-74-run-1318",
+  "versionName": "experimental-gecko-pr-74-run-1318",
+  "versionCode": 101318,
+  "apkName": "AAYoutube-gecko-10.5-experimental.39.apk",
+  "apkUrl": "https://github.com/N2K02/AAYoutube/releases/download/experimental-gecko-pr-74-run-1318/AAYoutube-gecko-10.5-experimental.39.apk",
+  "apkSize": 95864912,
+  "sha256": "1fecd0b5d8cbe75f95358575d07ee1453ef3956175616556556f92ef67565e5e",
+  "pageUrl": "https://github.com/N2K02/AAYoutube/releases/tag/experimental-gecko-pr-74-run-1318",
   "notes": [
-    "Improved: Frequent playback-intent and focus reads now use lightweight Android state, without direct-buffer JNI copies.",
-    "Improved: Typed session-reset and terminal-command state keeps stale callback rejection and recovery limits.",
-    "Changed: Removed the unused native application-state ABI while retaining the Rust media and timed-text processing engines."
+    "Fixed: Separate YouTube account settings and remove the Logs submenu.",
+    "Improved: Gecko video-only PiP layout and continuity of a single playback session.",
+    "Improved: Floating Home restores the app mini player over a temporary browse-only Gecko surface, keeping the existing playback session.",
+    "Improved: Explicit hardware video decoding preference and low-memory detection.",
+    "Added: Android Auto Gecko media and video integration."
   ]
 }

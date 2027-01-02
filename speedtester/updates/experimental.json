@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-486",
-  "versionName": "experimental-pr-69-run-486",
-  "versionCode": 100486,
-  "apkName": "SpeedTester-11.1-experimental.25.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-486/SpeedTester-11.1-experimental.25.apk",
-  "apkSize": 5074094,
-  "sha256": "900f7135e7c2f4b8460dcc89ad9dc15e02b96be875ec5eebc21182e05b58c4d8",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-486",
+  "tag": "experimental-pr-69-run-488",
+  "versionName": "experimental-pr-69-run-488",
+  "versionCode": 100488,
+  "apkName": "SpeedTester-11.1-experimental.26.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-488/SpeedTester-11.1-experimental.26.apk",
+  "apkSize": 5041326,
+  "sha256": "4bad623d789718bdf3e865bd730ccde93caf19c0a50a8541120f9cb2be617dff",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-488",
   "notes": [
-    "Improved: Rust latency and endpoint-quality median selection avoids sorting all samples.",
-    "Added: Sorted-reference regression coverage for odd, even and missing probe values."
+    "Improved: Shared Rust networking and manual updater now use the latest verified measurement-ledger release.",
+    "Added: Exact artifact and dependency pin checks retain regression coverage for retired versions."
   ]
 }
