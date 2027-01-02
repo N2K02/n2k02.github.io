@@ -1,12 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-87-run-317",
-  "versionName": "experimental-pr-87-run-317",
-  "versionCode": 100317,
-  "apkName": "PBar-8.9-experimental.29.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-317/PBar-8.9-experimental.29.apk",
+  "tag": "experimental-pr-87-run-319",
+  "versionName": "experimental-pr-87-run-319",
+  "versionCode": 100319,
+  "apkName": "PBar-8.9-experimental.30.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-319/PBar-8.9-experimental.30.apk",
   "apkSize": 22991721,
-  "sha256": "7248bccc203cafdf4e0f997ad8a1202a31241257dabf2579f1eeb4ee07bdc0de",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-317",
-  "notes": []
+  "sha256": "c9566f7223c17ee277a215ccaedbafa7764d8a81c16822ab3e79a8b1f18a49f5",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-319",
+  "notes": [
+    "Improved: Overlay drawing avoids a JNI transition on every frame.",
+    "Improved: Timer progress and thermal pacing retain their existing behavior, with regression coverage.",
+    "Improved: Rust notification parsing skips whitespace already examined after a failed percentage candidate."
+  ]
 }
