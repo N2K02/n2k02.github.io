@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-100-run-712",
-  "versionName": "experimental-pr-100-run-712",
-  "versionCode": 100712,
-  "apkName": "PCL-8.7-experimental.37.apk",
-  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-712/PCL-8.7-experimental.37.apk",
-  "apkSize": 26699742,
-  "sha256": "227a646c151f83397583d1d10f3e380d59d7f4aedbc810749029a9e0f60e838e",
-  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-712",
+  "tag": "experimental-pr-100-run-713",
+  "versionName": "experimental-pr-100-run-713",
+  "versionCode": 100713,
+  "apkName": "PCL-8.7-experimental.38.apk",
+  "apkUrl": "https://github.com/N2K02/PCL/releases/download/experimental-pr-100-run-713/PCL-8.7-experimental.38.apk",
+  "apkSize": 26716126,
+  "sha256": "398c463a55027d108c7dc7bfd2b7ff11b2dc0aed6bbe285731bf21c2c1d9cf35",
+  "pageUrl": "https://github.com/N2K02/PCL/releases/tag/experimental-pr-100-run-713",
   "notes": [
-    "Improved: Rust echo adaptation calculates bounded PCM16 energy with exact integer accumulation.",
-    "Improved: Voice RMS normalization happens once per frame rather than once per sample.",
-    "Added: Bit-exact regression tests for full-scale samples, partial frames and the larger-input fallback."
+    "Improved: Rust voice-frame metering uses exact integer energy and peak accumulation.",
+    "Improved: Preserve existing RMS, peak and clipping measurements at full scale and on partial frames.",
+    "Added: Independent regression coverage for voice-meter parity and larger input fallback."
   ]
 }

@@ -1,15 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-307",
-  "versionName": "experimental-pr-63-run-307",
-  "versionCode": 100307,
-  "apkName": "NetSpeed-7.7-experimental.35.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-307/NetSpeed-7.7-experimental.35.apk",
-  "apkSize": 22667574,
-  "sha256": "9f76bf0b797caa068aa83f7af3f985ac020cc469292bcd9640fca6fff1e8f8aa",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-307",
+  "tag": "experimental-pr-63-run-308",
+  "versionName": "experimental-pr-63-run-308",
+  "versionCode": 100308,
+  "apkName": "NetSpeed-7.7-experimental.36.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-308/NetSpeed-7.7-experimental.36.apk",
+  "apkSize": 22642998,
+  "sha256": "7d83badf8f232c9ad9ed03ee5e408a5326aa5036f38b806ea919bf0060e3d29f",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-308",
   "notes": [
-    "Improved: Rust usage ranking reuses validated raw Android traffic buckets without a second filtering pass.",
-    "Improved: Shared checked aggregation preserves overflow rejection and deterministic top-five ranking."
+    "Improved: Rust per-app traffic ranking retains only the five highest usage totals during aggregation.",
+    "Improved: Avoid intermediate ranking passes while preserving checked counters and deterministic ties.",
+    "Added: Regression coverage for large snapshots and overflowing counters."
   ]
 }

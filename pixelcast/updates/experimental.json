@@ -1,19 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-262",
-  "versionName": "experimental-pr-58-run-262",
-  "versionCode": 100306,
-  "apkName": "PixelCast-7.2-experimental.26.apk",
-  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-262/PixelCast-7.2-experimental.26.apk",
-  "apkSize": 32867965,
-  "sha256": "2fc8c2f2556034033bca5055c3b6a82e43cc0b72b8e969cee095efb30147e074",
-  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-262",
+  "tag": "experimental-pr-58-run-264",
+  "versionName": "experimental-pr-58-run-264",
+  "versionCode": 100307,
+  "apkName": "PixelCast-7.2-experimental.27.apk",
+  "apkUrl": "https://github.com/N2K02/PixelCast/releases/download/experimental-pr-58-run-264/PixelCast-7.2-experimental.27.apk",
+  "apkSize": 32613923,
+  "sha256": "28802d7a868cd677f0b8433642c57f6e1e82478328b515e5b9eefe3d46fba459",
+  "pageUrl": "https://github.com/N2K02/PixelCast/releases/tag/experimental-pr-58-run-264",
   "notes": [
-    "Improved: Rust speech PCM bypasses redundant averaging of target-rate mono samples while preserving streaming lookahead.",
-    "Changed: Controls automatically use the Android system wallpaper accent colors.",
-    "Changed: Dark mode keeps charcoal panels and near-black backgrounds while using system accent colors.",
-    "Improved: Native Android controls follow the system accent on Android 12 and newer.",
-    "Changed: Updated verified Rust networking; app updates are manual-only, with active playback and pending sessions protected.",
-    "Improved: Update status cards remain neutral charcoal in dark mode; the main Download action follows the system accent."
+    "Improved: Use the verified slim updater network profile instead of shipping the unused full networking engine.",
+    "Improved: Retain native LAN media transfers and Rust speech processing on all existing architectures.",
+    "Added: Build checks reject duplicate networking engines while preserving native alignment and integrity verification."
   ]
 }

@@ -1,19 +1,17 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1548",
-  "versionName": "9.6-experimental.31",
-  "versionCode": 101548,
-  "apkName": "VREC-9.6-experimental.31.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1548/VREC-9.6-experimental.31.apk",
-  "apkSize": 22472779,
-  "sha256": "31c1c409845730ac5a15b0a5e7ab90c1fd39a43caa1c9b803c0bd9a7509ba899",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1548",
+  "tag": "experimental-pr-124-run-1549",
+  "versionName": "9.6-experimental.32",
+  "versionCode": 101549,
+  "apkName": "VREC-9.6-experimental.32.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1549/VREC-9.6-experimental.32.apk",
+  "apkSize": 22468883,
+  "sha256": "1d4cfbd128eb44bfa1e4d4e2d7d5905018e9b0596f1a85a584b7ceb992cc3c59",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1549",
   "notes": [
-    "Improved: Updated verified Rust networking and manual-only updater, removing obsolete update metadata native code.",
-    "Improved: Rust PCM16 waveform peak measurement reduces integer magnitudes and normalizes only once, preserving exact preview values.",
-    "Changed: Update status cards use neutral backgrounds instead of colored fills.",
-    "Improved: Compact status icons identify available, completed and failed updates.",
-    "Improved: Update error details and current-version messages use readable neutral surfaces."
+    "Improved: Rust recording library derives oldest-first order from the existing timestamp ranking instead of sorting twice.",
+    "Improved: Recording filters validate duplicate indices with a bounded bitset instead of a separate heap allocation.",
+    "Added: Regression coverage for tied timestamps, extreme values and maximum-size recording libraries."
   ],
   "backends": [
     "adb",

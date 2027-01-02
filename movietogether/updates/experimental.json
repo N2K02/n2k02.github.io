@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-46-run-221",
-  "versionName": "experimental-pr-46-run-221",
-  "versionCode": 100221,
-  "apkName": "MovieTogether-4.8-experimental.25.apk",
-  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-221/MovieTogether-4.8-experimental.25.apk",
-  "apkSize": 39509246,
-  "sha256": "04274b7a877d0b268243ead6d5d4f3e7d6903ff02e2bf0a0cf28613d35715cf4",
-  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-221",
+  "tag": "experimental-pr-46-run-223",
+  "versionName": "experimental-pr-46-run-223",
+  "versionCode": 100223,
+  "apkName": "MovieTogether-4.8-experimental.26.apk",
+  "apkUrl": "https://github.com/N2K02/MovieTogether/releases/download/experimental-pr-46-run-223/MovieTogether-4.8-experimental.26.apk",
+  "apkSize": 39255204,
+  "sha256": "eeafb890a98d0712d9ba8d4442dcf5e49605dda43117cd5fd57d42dfce5fa84c",
+  "pageUrl": "https://github.com/N2K02/MovieTogether/releases/tag/experimental-pr-46-run-223",
   "notes": [
-    "Fixed: APK release metadata uses the verified installer format.",
-    "Improved: Automatic update verification recognizes the published build commit.",
-    "Added: Regression coverage for release metadata compatibility."
+    "Improved: Use the verified slim updater network profile instead of shipping the unused full networking engine.",
+    "Improved: Retain native LAN media transfers and Rust speech processing on all existing architectures.",
+    "Added: Build checks reject duplicate networking engines while preserving native alignment and integrity verification."
   ]
 }

@@ -1,16 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-65-run-491",
-  "versionName": "experimental-pr-65-run-491",
-  "versionCode": 100531,
-  "apkName": "MRadio-8.5-experimental.34.apk",
-  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-491/MRadio-8.5-experimental.34.apk",
+  "tag": "experimental-pr-65-run-492",
+  "versionName": "experimental-pr-65-run-492",
+  "versionCode": 100532,
+  "apkName": "MRadio-8.5-experimental.35.apk",
+  "apkUrl": "https://github.com/N2K02/MRadio/releases/download/experimental-pr-65-run-492/MRadio-8.5-experimental.35.apk",
   "apkSize": 27700181,
-  "sha256": "9770805794753c167c84e18a25bc821ca5f227211abe79a58c46af29486b4267",
-  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-491",
+  "sha256": "eecdcd842af8ae63bbd3e88f687dea32b8e7469b0b0bb58e58775af56a3743dc",
+  "pageUrl": "https://github.com/N2K02/MRadio/releases/tag/experimental-pr-65-run-492",
   "notes": [
-    "Improved: Rust listening recommendations reuse the three neighboring hour indices across stations.",
-    "Improved: Station scoring preserves existing weekday/weekend weighting and tie ordering.",
-    "Added: Exact prediction parity tests cover all hours, eligibility and invalid input."
+    "Improved: Rust station directory identifies supported metadata fields without repeatedly scanning the field catalog.",
+    "Improved: Preserve exact field matching and fallback behavior for unknown or malformed metadata.",
+    "Added: Exhaustive single-code-unit field mutation tests and existing full projection parity checks."
   ]
 }
