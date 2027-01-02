@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-58-run-303",
-  "versionName": "experimental-pr-58-run-303",
-  "versionCode": 100342,
-  "apkName": "HFreebuds-7.9-experimental.26.apk",
-  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-303/HFreebuds-7.9-experimental.26.apk",
-  "apkSize": 3318340,
-  "sha256": "ffab5e8e9ce7f7eeb3d0dd37c22a2c3a1c7ed73242b166f9071258403a860099",
-  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-303",
+  "tag": "experimental-pr-58-run-305",
+  "versionName": "experimental-pr-58-run-305",
+  "versionCode": 100343,
+  "apkName": "HFreebuds-7.9-experimental.27.apk",
+  "apkUrl": "https://github.com/N2K02/HFreebuds/releases/download/experimental-pr-58-run-305/HFreebuds-7.9-experimental.27.apk",
+  "apkSize": 3351108,
+  "sha256": "480ca76fe93831c0fbf8fb3d92a49847809f5c37a271b51e57597bddb7a56d13",
+  "pageUrl": "https://github.com/N2K02/HFreebuds/releases/tag/experimental-pr-58-run-305",
   "notes": [
-    "Improved: Verified manual-only shared updater removes obsolete privileged installation and metadata JNI code.",
-    "Improved: Updated full Rust NetworkCore retains official product-image networking."
+    "Improved: Rust Bluetooth resynchronization consumes already CRC-verified recovery frames without a second CRC pass.",
+    "Added: Regression tests for fragmented, noisy and malformed receive streams."
   ]
 }

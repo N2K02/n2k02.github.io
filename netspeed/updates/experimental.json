@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-63-run-301",
-  "versionName": "experimental-pr-63-run-301",
-  "versionCode": 100301,
-  "apkName": "NetSpeed-7.7-experimental.30.apk",
-  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-301/NetSpeed-7.7-experimental.30.apk",
+  "tag": "experimental-pr-63-run-304",
+  "versionName": "experimental-pr-63-run-304",
+  "versionCode": 100304,
+  "apkName": "NetSpeed-7.7-experimental.32.apk",
+  "apkUrl": "https://github.com/N2K02/NetSpeed/releases/download/experimental-pr-63-run-304/NetSpeed-7.7-experimental.32.apk",
   "apkSize": 22700342,
-  "sha256": "83cc07fc30a5d43030a65b5446e507e649dd9f89e602e75dae762d0b67f62599",
-  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-301",
+  "sha256": "2ee6b363630f51bbcc34dc8207b01a224669356d0d7e795ba034df46e9f998e1",
+  "pageUrl": "https://github.com/N2K02/NetSpeed/releases/tag/experimental-pr-63-run-304",
   "notes": [
-    "Changed: Shared updater now uses verified manual installation only and the hardened full NetworkCore; removed obsolete privileged installer integration."
+    "Improved: Rust usage ranking filters inactive and ignored UID rows before sorting.",
+    "Added: Sparse counter and invalid-row regression tests."
   ]
 }

@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-492",
-  "versionName": "experimental-pr-50-run-492",
-  "versionCode": 100509,
-  "apkName": "LocalAdb-4.9-experimental.23.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-492/LocalAdb-4.9-experimental.23.apk",
-  "apkSize": 44433222,
-  "sha256": "815a72f053610761f8941d9cbaaa91914e6af9484c482e67a35426c809fb0563",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-492",
+  "tag": "experimental-pr-50-run-497",
+  "versionName": "experimental-pr-50-run-497",
+  "versionCode": 100510,
+  "apkName": "LocalAdb-4.9-experimental.24.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-497/LocalAdb-4.9-experimental.24.apk",
+  "apkSize": 43523820,
+  "sha256": "7a90671a59f98b395d6a869b4a85b0c85a47ebb3d142128ada13934b77a6edd0",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-497",
   "notes": [
+    "Document mandatory Android lint and regression quality standard",
+    "Cover lightweight JNI profile in synthetic APK verification fixtures",
+    "Fix Gradle ZipFile import in lightweight updater verification",
+    "Use verified lightweight Rust updater engine in LocalADB",
+    "Redesign installation history with compact expandable Material 3 rows",
     "Expire unanswered native installer sessions and discard failed selections",
     "Remove private temporary APKs after terminal installation outcomes and expire abandoned snapshots",
     "Use private APK cache and remove unnecessary all-files storage permission",
     "Apply rustfmt corrections required by supervisor CI",
-    "Diagnose exact Rust supervisor ownership stage and safely normalize legacy server logs",
-    "Integrate shared Downloads access into the existing verified permissions card",
-    "Allow optional shared Downloads access and automatically retry the original APK",
-    "Recover APK imports with missing URI grants through Android Files picker",
-    "Make emulator smoke testing opt-in and preserve mandatory APK verification",
-    "Keep fixed directory repair commands within authenticated ADB console limits"
+    "Diagnose exact Rust supervisor ownership stage and safely normalize legacy server logs"
   ]
 }

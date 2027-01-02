@@ -1,12 +1,12 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-87-run-316",
-  "versionName": "experimental-pr-87-run-316",
-  "versionCode": 100316,
-  "apkName": "PBar-8.9-experimental.28.apk",
-  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-316/PBar-8.9-experimental.28.apk",
+  "tag": "experimental-pr-87-run-317",
+  "versionName": "experimental-pr-87-run-317",
+  "versionCode": 100317,
+  "apkName": "PBar-8.9-experimental.29.apk",
+  "apkUrl": "https://github.com/N2K02/PBar/releases/download/experimental-pr-87-run-317/PBar-8.9-experimental.29.apk",
   "apkSize": 22991721,
-  "sha256": "097bcfe8347403468682ca496f1faa3e85b4f15736369ffd8f03a24a28d6b0f0",
-  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-316",
+  "sha256": "7248bccc203cafdf4e0f997ad8a1202a31241257dabf2579f1eeb4ee07bdc0de",
+  "pageUrl": "https://github.com/N2K02/PBar/releases/tag/experimental-pr-87-run-317",
   "notes": []
 }

@@ -1,15 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-69-run-484",
-  "versionName": "experimental-pr-69-run-484",
-  "versionCode": 100484,
-  "apkName": "SpeedTester-11.1-experimental.24.apk",
-  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-484/SpeedTester-11.1-experimental.24.apk",
-  "apkSize": 5094574,
-  "sha256": "4295bf42f7998d8067165d98a43b8ac5f522b15585e3e58264c0c80612f99ebf",
-  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-484",
+  "tag": "experimental-pr-69-run-486",
+  "versionName": "experimental-pr-69-run-486",
+  "versionCode": 100486,
+  "apkName": "SpeedTester-11.1-experimental.25.apk",
+  "apkUrl": "https://github.com/N2K02/SpeedTester/releases/download/experimental-pr-69-run-486/SpeedTester-11.1-experimental.25.apk",
+  "apkSize": 5074094,
+  "sha256": "900f7135e7c2f4b8460dcc89ad9dc15e02b96be875ec5eebc21182e05b58c4d8",
+  "pageUrl": "https://github.com/N2K02/SpeedTester/releases/tag/experimental-pr-69-run-486",
   "notes": [
-    "Improved: Rust rolling speed gauge validates a proposed sample before compacting retained samples directly, without a second temporary buffer.",
-    "Added: Regression tests for exact gauge rates, state, clock bounds and rejected samples."
+    "Improved: Rust latency and endpoint-quality median selection avoids sorting all samples.",
+    "Added: Sorted-reference regression coverage for odd, even and missing probe values."
   ]
 }
