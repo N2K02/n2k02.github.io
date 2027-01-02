@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-59-run-303",
-  "versionName": "experimental-pr-59-run-303",
-  "versionCode": 100303,
-  "apkName": "BCam-7.3-experimental.27.apk",
-  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-303/BCam-7.3-experimental.27.apk",
+  "tag": "experimental-pr-59-run-304",
+  "versionName": "experimental-pr-59-run-304",
+  "versionCode": 100304,
+  "apkName": "BCam-7.3-experimental.28.apk",
+  "apkUrl": "https://github.com/N2K02/BCam/releases/download/experimental-pr-59-run-304/BCam-7.3-experimental.28.apk",
   "apkSize": 32257203,
-  "sha256": "35e863a15a9fec5515e89315a4b132a236ae3c127d6418c296eea03435766adc",
-  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-303",
+  "sha256": "ca5558d1e3b71d8d49186f30d5d857ca582d50fadd20958d92c458e948f4624a",
+  "pageUrl": "https://github.com/N2K02/BCam/releases/tag/experimental-pr-59-run-304",
   "notes": [
+    "Improved: Rust video recognition reuses the frame score table and clears only detected classes, preserving stable ranking.",
     "Improved: Update status cards keep neutral backgrounds when checking, available, current or awaiting installation.",
     "Improved: Error details use a neutral panel instead of a large colored warning background.",
     "Improved: Status icons keep meaningful system accents while the text uses readable theme-matched colors."

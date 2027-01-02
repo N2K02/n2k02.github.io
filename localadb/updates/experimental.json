@@ -1,23 +1,23 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-501",
-  "versionName": "experimental-pr-50-run-501",
-  "versionCode": 100512,
-  "apkName": "LocalAdb-4.9-experimental.26.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-501/LocalAdb-4.9-experimental.26.apk",
-  "apkSize": 43540204,
-  "sha256": "3f7df28b99f322a51b56aa97cc21435b1daac33414a40b12fe1c83567fad5de5",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-501",
+  "tag": "experimental-pr-50-run-505",
+  "versionName": "experimental-pr-50-run-505",
+  "versionCode": 100513,
+  "apkName": "LocalAdb-4.9-experimental.27.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-505/LocalAdb-4.9-experimental.27.apk",
+  "apkSize": 43556588,
+  "sha256": "519a07c30f92a1198118498bc19196655ebcd2ed9ac6b76242b764c876b529ff",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-505",
   "notes": [
+    "Add shared theme accent border to APK installer popup",
+    "Prevent Android 17 task restoration before direct Shizuku package update",
+    "Keep refined installer width bounded and verified result explicit",
+    "Polish APK installer layout and keep primary actions accessible",
     "Fix installer launch regression test assertion import",
     "Redesign standalone Shizuku APK installer and keep app launch explicit",
     "Sweep abandoned private APK snapshots when clearing installation history",
     "Add safe individual and bulk installation history and APK cleanup",
     "Document mandatory Android lint and regression quality standard",
-    "Cover lightweight JNI profile in synthetic APK verification fixtures",
-    "Fix Gradle ZipFile import in lightweight updater verification",
-    "Use verified lightweight Rust updater engine in LocalADB",
-    "Redesign installation history with compact expandable Material 3 rows",
-    "Expire unanswered native installer sessions and discard failed selections"
+    "Cover lightweight JNI profile in synthetic APK verification fixtures"
   ]
 }
