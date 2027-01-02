@@ -1,14 +1,16 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-50-run-499",
-  "versionName": "experimental-pr-50-run-499",
-  "versionCode": 100511,
-  "apkName": "LocalAdb-4.9-experimental.25.apk",
-  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-499/LocalAdb-4.9-experimental.25.apk",
+  "tag": "experimental-pr-50-run-501",
+  "versionName": "experimental-pr-50-run-501",
+  "versionCode": 100512,
+  "apkName": "LocalAdb-4.9-experimental.26.apk",
+  "apkUrl": "https://github.com/N2K02/LocalAdb/releases/download/experimental-pr-50-run-501/LocalAdb-4.9-experimental.26.apk",
   "apkSize": 43540204,
-  "sha256": "879254cae117a78b7693b6f496dfb46159d2dc6a7cea29e4760b14cfc895da98",
-  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-499",
+  "sha256": "3f7df28b99f322a51b56aa97cc21435b1daac33414a40b12fe1c83567fad5de5",
+  "pageUrl": "https://github.com/N2K02/LocalAdb/releases/tag/experimental-pr-50-run-501",
   "notes": [
+    "Fix installer launch regression test assertion import",
+    "Redesign standalone Shizuku APK installer and keep app launch explicit",
     "Sweep abandoned private APK snapshots when clearing installation history",
     "Add safe individual and bulk installation history and APK cleanup",
     "Document mandatory Android lint and regression quality standard",
@@ -16,8 +18,6 @@
     "Fix Gradle ZipFile import in lightweight updater verification",
     "Use verified lightweight Rust updater engine in LocalADB",
     "Redesign installation history with compact expandable Material 3 rows",
-    "Expire unanswered native installer sessions and discard failed selections",
-    "Remove private temporary APKs after terminal installation outcomes and expire abandoned snapshots",
-    "Use private APK cache and remove unnecessary all-files storage permission"
+    "Expire unanswered native installer sessions and discard failed selections"
   ]
 }

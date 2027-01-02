@@ -1,14 +1,15 @@
 {
   "channel": "experimental",
-  "tag": "experimental-pr-124-run-1542",
-  "versionName": "9.6-experimental.27",
-  "versionCode": 101542,
-  "apkName": "VREC-9.6-experimental.27.apk",
-  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1542/VREC-9.6-experimental.27.apk",
-  "apkSize": 22571505,
-  "sha256": "539d0f588c4716b67a48d95053d66fd96ede16634de0330995cd5cd112bc1d2f",
-  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1542",
+  "tag": "experimental-pr-124-run-1543",
+  "versionName": "9.6-experimental.28",
+  "versionCode": 101543,
+  "apkName": "VREC-9.6-experimental.28.apk",
+  "apkUrl": "https://github.com/N2K02/VREC/releases/download/experimental-pr-124-run-1543/VREC-9.6-experimental.28.apk",
+  "apkSize": 22571569,
+  "sha256": "822e017131abfff8d6d80ff867d2edabe72c3870885e2e8d233a1e9147bbf829",
+  "pageUrl": "https://github.com/N2K02/VREC/releases/tag/experimental-pr-124-run-1543",
   "notes": [
+    "Improved: Rust PCM16 waveform peak measurement reduces integer magnitudes and normalizes only once, preserving exact preview values.",
     "Changed: Update status cards use neutral backgrounds instead of colored fills.",
     "Improved: Compact status icons identify available, completed and failed updates.",
     "Improved: Update error details and current-version messages use readable neutral surfaces."
